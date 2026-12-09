@@ -46,7 +46,7 @@
     "builds",
     "teams"
    ],
-   "portrait": "/assets/cookies/ninja-cookie.png",
+   "portrait": "/assets/cookies/ninja-cookie.webp",
    "releaseOrder": 2
   },
   {
@@ -68,7 +68,7 @@
     "builds",
     "teams"
    ],
-   "portrait": "/assets/cookies/muscle-cookie.png",
+   "portrait": "/assets/cookies/muscle-cookie.webp",
    "releaseOrder": 4
   },
   {
@@ -90,7 +90,7 @@
     "builds",
     "teams"
    ],
-   "portrait": "/assets/cookies/gingerbrave.png",
+   "portrait": "/assets/cookies/gingerbrave.webp",
    "releaseOrder": 1
   },
   {
@@ -113,7 +113,7 @@
     "builds",
     "teams"
    ],
-   "portrait": "/assets/cookies/cherry-cookie.png",
+   "portrait": "/assets/cookies/cherry-cookie.webp",
    "releaseOrder": 7
   },
   {
@@ -135,7 +135,7 @@
     "builds",
     "teams"
    ],
-   "portrait": "/assets/cookies/angel-cookie.png",
+   "portrait": "/assets/cookies/angel-cookie.webp",
    "releaseOrder": 3
   },
   {
@@ -156,7 +156,7 @@
     "builds",
     "teams"
    ],
-   "portrait": "/assets/cookies/mala-sauce-cookie.png",
+   "portrait": "/assets/cookies/mala-sauce-cookie.webp",
    "releaseOrder": 22
   },
   {
@@ -178,7 +178,7 @@
     "builds",
     "teams"
    ],
-   "portrait": "/assets/cookies/werewolf-cookie.png",
+   "portrait": "/assets/cookies/werewolf-cookie.webp",
    "releaseOrder": 10
   },
   {
@@ -200,7 +200,7 @@
     "builds",
     "teams"
    ],
-   "portrait": "/assets/cookies/twisted-donut-cookie.png",
+   "portrait": "/assets/cookies/twisted-donut-cookie.webp",
    "releaseOrder": 16
   },
   {
@@ -222,7 +222,7 @@
     "builds",
     "teams"
    ],
-   "portrait": "/assets/cookies/pistachio-cookie.png",
+   "portrait": "/assets/cookies/pistachio-cookie.webp",
    "releaseOrder": 8
   },
   {
@@ -243,7 +243,7 @@
     "builds",
     "teams"
    ],
-   "portrait": "/assets/cookies/gumball-cookie.png",
+   "portrait": "/assets/cookies/gumball-cookie.webp",
    "releaseOrder": 11
   },
   {
@@ -264,7 +264,7 @@
     "builds",
     "teams"
    ],
-   "portrait": "/assets/cookies/alchemist-cookie.png",
+   "portrait": "/assets/cookies/alchemist-cookie.webp",
    "releaseOrder": 9
   },
   {
@@ -285,7 +285,7 @@
     "builds",
     "teams"
    ],
-   "portrait": "/assets/cookies/opera-cake-cookie.png",
+   "portrait": "/assets/cookies/opera-cake-cookie.webp",
    "releaseOrder": 62
   },
   {
@@ -306,7 +306,7 @@
     "builds",
     "teams"
    ],
-   "portrait": "/assets/cookies/vinaigrette-cookie.png",
+   "portrait": "/assets/cookies/vinaigrette-cookie.webp",
    "releaseOrder": 61
   },
   {
@@ -327,7 +327,7 @@
     "builds",
     "teams"
    ],
-   "portrait": "/assets/cookies/sancho-cookie.png",
+   "portrait": "/assets/cookies/sancho-cookie.webp",
    "releaseOrder": 59
   },
   {
@@ -348,7 +348,7 @@
     "builds",
     "teams"
    ],
-   "portrait": "/assets/cookies/jackfruit-cookie.png",
+   "portrait": "/assets/cookies/jackfruit-cookie.webp",
    "releaseOrder": 58
   },
   {
@@ -369,7 +369,7 @@
     "builds",
     "teams"
    ],
-   "portrait": "/assets/cookies/stardust-cookie.png",
+   "portrait": "/assets/cookies/stardust-cookie.webp",
    "releaseOrder": 57
   },
   {
@@ -390,7 +390,7 @@
     "builds",
     "teams"
    ],
-   "portrait": "/assets/cookies/milky-way-cookie.png",
+   "portrait": "/assets/cookies/milky-way-cookie.webp",
    "releaseOrder": 56
   },
   {
@@ -411,7 +411,7 @@
     "builds",
     "teams"
    ],
-   "portrait": "/assets/cookies/blue-mallow-cookie.png",
+   "portrait": "/assets/cookies/blue-mallow-cookie.webp",
    "releaseOrder": 54
   },
   {
@@ -432,7 +432,7 @@
     "builds",
     "teams"
    ],
-   "portrait": "/assets/cookies/cherry-cola-cookie.png",
+   "portrait": "/assets/cookies/cherry-cola-cookie.webp",
    "releaseOrder": 53
   },
   {
@@ -453,7 +453,7 @@
     "builds",
     "teams"
    ],
-   "portrait": "/assets/cookies/mala-longxia-cookie.png",
+   "portrait": "/assets/cookies/mala-longxia-cookie.webp",
    "releaseOrder": 52
   },
   {
@@ -474,7 +474,7 @@
     "builds",
     "teams"
    ],
-   "portrait": "/assets/cookies/neon-danish-cookie.png",
+   "portrait": "/assets/cookies/neon-danish-cookie.webp",
    "releaseOrder": 50
   },
   {
@@ -495,7 +495,7 @@
     "builds",
     "teams"
    ],
-   "portrait": "/assets/cookies/shiningberry-cookie.png",
+   "portrait": "/assets/cookies/shiningberry-cookie.webp",
    "releaseOrder": 49
   },
   {
@@ -516,7 +516,7 @@
     "builds",
     "teams"
    ],
-   "portrait": "/assets/cookies/shallot-cookie.png",
+   "portrait": "/assets/cookies/shallot-cookie.webp",
    "releaseOrder": 48
   },
   {
@@ -537,7 +537,7 @@
     "builds",
     "teams"
    ],
-   "portrait": "/assets/cookies/stained-nougat-cookie.png",
+   "portrait": "/assets/cookies/stained-nougat-cookie.webp",
    "releaseOrder": 46
   },
   {
@@ -558,7 +558,7 @@
     "builds",
     "teams"
    ],
-   "portrait": "/assets/cookies/black-barley-cookie.png",
+   "portrait": "/assets/cookies/black-barley-cookie.webp",
    "releaseOrder": 45
   },
   {
@@ -579,7 +579,7 @@
     "builds",
     "teams"
    ],
-   "portrait": "/assets/cookies/roasted-bacon-cookie.png",
+   "portrait": "/assets/cookies/roasted-bacon-cookie.webp",
    "releaseOrder": 44
   },
   {
@@ -600,7 +600,7 @@
     "builds",
     "teams"
    ],
-   "portrait": "/assets/cookies/dew-cookie.png",
+   "portrait": "/assets/cookies/dew-cookie.webp",
    "releaseOrder": 42
   },
   {
@@ -621,7 +621,7 @@
     "builds",
     "teams"
    ],
-   "portrait": "/assets/cookies/iris-cookie.png",
+   "portrait": "/assets/cookies/iris-cookie.webp",
    "releaseOrder": 41
   },
   {
@@ -642,7 +642,7 @@
     "builds",
     "teams"
    ],
-   "portrait": "/assets/cookies/buttermilk-cookie.png",
+   "portrait": "/assets/cookies/buttermilk-cookie.webp",
    "releaseOrder": 40
   },
   {
@@ -663,7 +663,7 @@
     "builds",
     "teams"
    ],
-   "portrait": "/assets/cookies/banana-roti-cookie.png",
+   "portrait": "/assets/cookies/banana-roti-cookie.webp",
    "releaseOrder": 39
   },
   {
@@ -684,7 +684,7 @@
     "builds",
     "teams"
    ],
-   "portrait": "/assets/cookies/sundae-cookie.png",
+   "portrait": "/assets/cookies/sundae-cookie.webp",
    "releaseOrder": 38
   },
   {
@@ -705,7 +705,7 @@
     "builds",
     "teams"
    ],
-   "portrait": "/assets/cookies/sonic-water-cookie.png",
+   "portrait": "/assets/cookies/sonic-water-cookie.webp",
    "releaseOrder": 37
   },
   {
@@ -726,7 +726,7 @@
     "builds",
     "teams"
    ],
-   "portrait": "/assets/cookies/strawberry-mochi-cookie.png",
+   "portrait": "/assets/cookies/strawberry-mochi-cookie.webp",
    "releaseOrder": 36
   },
   {
@@ -747,7 +747,7 @@
     "builds",
     "teams"
    ],
-   "portrait": "/assets/cookies/greenbell-cookie.png",
+   "portrait": "/assets/cookies/greenbell-cookie.webp",
    "releaseOrder": 35
   },
   {
@@ -768,7 +768,7 @@
     "builds",
     "teams"
    ],
-   "portrait": "/assets/cookies/marbleberry-cookie.png",
+   "portrait": "/assets/cookies/marbleberry-cookie.webp",
    "releaseOrder": 34
   },
   {
@@ -789,7 +789,7 @@
     "builds",
     "teams"
    ],
-   "portrait": "/assets/cookies/honeybear-cookie.png",
+   "portrait": "/assets/cookies/honeybear-cookie.webp",
    "releaseOrder": 33
   },
   {
@@ -810,7 +810,7 @@
     "builds",
     "teams"
    ],
-   "portrait": "/assets/cookies/frostrock-cookie.png",
+   "portrait": "/assets/cookies/frostrock-cookie.webp",
    "releaseOrder": 32
   },
   {
@@ -831,7 +831,7 @@
     "builds",
     "teams"
    ],
-   "portrait": "/assets/cookies/ice-mint-cookie.png",
+   "portrait": "/assets/cookies/ice-mint-cookie.webp",
    "releaseOrder": 31
   },
   {
@@ -852,7 +852,7 @@
     "builds",
     "teams"
    ],
-   "portrait": "/assets/cookies/peach-cookie.png",
+   "portrait": "/assets/cookies/peach-cookie.webp",
    "releaseOrder": 30
   },
   {
@@ -873,7 +873,7 @@
     "builds",
     "teams"
    ],
-   "portrait": "/assets/cookies/sugar-globe-cookie.png",
+   "portrait": "/assets/cookies/sugar-globe-cookie.webp",
    "releaseOrder": 29
   },
   {
@@ -894,7 +894,7 @@
     "builds",
     "teams"
    ],
-   "portrait": "/assets/cookies/basil-pesto-cookie.png",
+   "portrait": "/assets/cookies/basil-pesto-cookie.webp",
    "releaseOrder": 28
   },
   {
@@ -915,7 +915,7 @@
     "builds",
     "teams"
    ],
-   "portrait": "/assets/cookies/lemon-cookie.png",
+   "portrait": "/assets/cookies/lemon-cookie.webp",
    "releaseOrder": 27
   },
   {
@@ -937,7 +937,7 @@
     "builds",
     "teams"
    ],
-   "portrait": "/assets/cookies/jalapeno-cookie.png",
+   "portrait": "/assets/cookies/jalapeno-cookie.webp",
    "releaseOrder": 26
   },
   {
@@ -959,7 +959,7 @@
     "builds",
     "teams"
    ],
-   "portrait": "/assets/cookies/candy-drop-cookie.png",
+   "portrait": "/assets/cookies/candy-drop-cookie.webp",
    "conflicts": [
     "rôle : source publique « support », valeur de l'éditeur « tagger » — à vérifier"
    ],
@@ -983,7 +983,7 @@
     "builds",
     "teams"
    ],
-   "portrait": "/assets/cookies/blackberry-cookie.png",
+   "portrait": "/assets/cookies/blackberry-cookie.webp",
    "releaseOrder": 24
   },
   {
@@ -1005,7 +1005,7 @@
     "builds",
     "teams"
    ],
-   "portrait": "/assets/cookies/kohlrabi-cookie.png",
+   "portrait": "/assets/cookies/kohlrabi-cookie.webp",
    "releaseOrder": 23
   },
   {
@@ -1028,7 +1028,7 @@
     "builds",
     "teams"
    ],
-   "portrait": "/assets/cookies/lemon-zest-cookie.png",
+   "portrait": "/assets/cookies/lemon-zest-cookie.webp",
    "releaseOrder": 21
   },
   {
@@ -1050,7 +1050,7 @@
     "builds",
     "teams"
    ],
-   "portrait": "/assets/cookies/wizard-cookie.png",
+   "portrait": "/assets/cookies/wizard-cookie.webp",
    "releaseOrder": 5
   },
   {
@@ -1071,7 +1071,7 @@
     "builds",
     "teams"
    ],
-   "portrait": "/assets/cookies/sting-durian-cookie.png",
+   "portrait": "/assets/cookies/sting-durian-cookie.webp",
    "releaseOrder": 19
   },
   {
@@ -1093,7 +1093,7 @@
     "builds",
     "teams"
    ],
-   "portrait": "/assets/cookies/rye-cookie.png",
+   "portrait": "/assets/cookies/rye-cookie.webp",
    "conflicts": [
     "élément : le wiki (playtest de 2023) indique Feu ; l'éditeur indique Vent, ce que confirme GameLeap (juin 2024, équipe Vent). Valeur retenue : Vent."
    ],
@@ -1119,7 +1119,7 @@
     "builds",
     "teams"
    ],
-   "portrait": "/assets/cookies/rockstar-cookie.png",
+   "portrait": "/assets/cookies/rockstar-cookie.webp",
    "releaseOrder": 6
   },
   {
@@ -1142,7 +1142,7 @@
     "builds",
     "teams"
    ],
-   "portrait": "/assets/cookies/plantain-cookie.png",
+   "portrait": "/assets/cookies/plantain-cookie.webp",
    "releaseOrder": 15
   },
   {
@@ -1164,7 +1164,7 @@
     "builds",
     "teams"
    ],
-   "portrait": "/assets/cookies/dark-choco-cookie.png",
+   "portrait": "/assets/cookies/dark-choco-cookie.webp",
    "releaseOrder": 12
   },
   {
@@ -1186,7 +1186,7 @@
     "builds",
     "teams"
    ],
-   "portrait": "/assets/cookies/crushed-pepper-cookie.png",
+   "portrait": "/assets/cookies/crushed-pepper-cookie.webp",
    "releaseOrder": 17
   },
   {
@@ -1208,7 +1208,7 @@
     "builds",
     "teams"
    ],
-   "portrait": "/assets/cookies/cream-soda-cookie.png",
+   "portrait": "/assets/cookies/cream-soda-cookie.webp",
    "releaseOrder": 20
   },
   {
@@ -1230,7 +1230,7 @@
     "builds",
     "teams"
    ],
-   "portrait": "/assets/cookies/chili-pepper-cookie.png",
+   "portrait": "/assets/cookies/chili-pepper-cookie.webp",
    "releaseOrder": 13
   },
   {
@@ -1251,7 +1251,7 @@
     "builds",
     "teams"
    ],
-   "portrait": "/assets/cookies/chamomile-cookie.png",
+   "portrait": "/assets/cookies/chamomile-cookie.webp",
    "releaseDate": "2024-06-26",
    "releaseOrder": 18
   },
@@ -1273,7 +1273,7 @@
     "builds",
     "teams"
    ],
-   "portrait": "/assets/cookies/mad-syrup-cookie.png",
+   "portrait": "/assets/cookies/mad-syrup-cookie.webp",
    "releaseOrder": 60
   },
   {
@@ -1295,7 +1295,7 @@
     "builds",
     "teams"
    ],
-   "portrait": "/assets/cookies/moonlight-cookie.png",
+   "portrait": "/assets/cookies/moonlight-cookie.webp",
    "releaseOrder": 55
   },
   {
@@ -1316,7 +1316,7 @@
     "builds",
     "teams"
    ],
-   "portrait": "/assets/cookies/phoenix-pepper-cookie.png",
+   "portrait": "/assets/cookies/phoenix-pepper-cookie.webp",
    "releaseOrder": 51
   },
   {
@@ -1337,7 +1337,7 @@
     "builds",
     "teams"
    ],
-   "portrait": "/assets/cookies/Melanchream.webp",
+   "portrait": "/assets/cookies/melanchream-cookie.webp",
    "releaseOrder": 47
   },
   {
@@ -1358,7 +1358,7 @@
     "builds",
     "teams"
    ],
-   "portrait": "/assets/cookies/wind-asparagus-cookie.png",
+   "portrait": "/assets/cookies/wind-asparagus-cookie.webp",
    "releaseOrder": 43
   }
  ]
