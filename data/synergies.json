@@ -1,0 +1,7 @@
+{"meta":{"note":"Effets d'équipe vérifiés uniquement. scope : 'all' = bénéficie à tout élément ; {elements:[…]} = limité à ces éléments ; 'unknown' = portée non documentée (non comptée comme avantage)."},
+"effects":{
+"chamomile-cookie":[{"kind":"heal","scope":"all","text":"Théière de soin (0,8 % PV max) et Chamomile Breeze (soin d'équipe sur 10 s) ; ressuscite un allié à 10 % de PV à ★4.","source":"src-wiki-chamomile"}],
+"moonlight-cookie":[{"kind":"shield","scope":"all","text":"Halo lunaire : bouclier aux alliés.","source":"src-inven-anniv2"},{"kind":"debuff","scope":"all","text":"Ultime : zone qui réduit la Défense ennemie.","source":"src-inven-anniv2"}],
+"rockstar-cookie":[{"kind":"buff","scope":"unknown","text":"Classé « Buffer » (soutien) : bonus exacts non vérifiés.","source":"src-pockettactics-tier"}],
+"candy-drop-cookie":[{"kind":"debuff","scope":"unknown","text":"Classé « Debuffer » (soutien) : affaiblissements exacts non vérifiés.","source":"src-pockettactics-tier"}]
+}}

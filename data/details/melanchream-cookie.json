@@ -1,0 +1,132 @@
+{
+ "source": "src-user-sheets-5-6",
+ "updated": "2026-12-08",
+ "overview": {
+  "quote": "« I'll bring death to all living things! »",
+  "usage": "Fighter Ombre (Légendaire) : build critique.",
+  "usageKind": "recommandation",
+  "strengths": [],
+  "limits": []
+ },
+ "stats": [],
+ "skills": null,
+ "skillLevels": null,
+ "skillPlan": {
+  "firstTarget": "Niveau 8 : choix alternatif marqué d'un pouce levé sur la fiche.",
+  "investMore": "Niveau 12 : marqué « Best » sur la fiche. Le gain chiffré n'est pas indiqué.",
+  "kind": "recommandation"
+ },
+ "promotions": [
+  {
+   "star": 2,
+   "text": "Effet non lisible sur la fiche (icône : manette)."
+  },
+  {
+   "star": 3,
+   "text": "Effet non lisible sur la fiche (icône : ailes)."
+  },
+  {
+   "star": 4,
+   "text": "Effet non lisible sur la fiche (icône : sceptre).",
+   "rating": "meilleur"
+  },
+  {
+   "star": 5,
+   "text": "Effet non lisible sur la fiche (icône : silhouette + flèche)."
+  }
+ ],
+ "affection": {
+  "current": null,
+  "favorites": [
+   "objet 1 (icône : pierre sombre) — nom à fournir",
+   "objet 2 (icône : parchemin) — nom à fournir",
+   "objet 3 (icône : tissu violet) — nom à fournir"
+  ],
+  "likes": [],
+  "dislikes": [
+   "objet (icône : pierre violette) — nom à fournir"
+  ],
+  "bonuses": [],
+  "title": null
+ },
+ "sesamites": {
+  "kind": "recommandation",
+  "usable": [
+   "Blanche",
+   "Rouge",
+   "Jaune"
+  ],
+  "preferred": [
+   {
+    "name": "Blanche",
+    "why": "Marquée « BEST » sur la fiche ; pierre affichée en gris translucide (symbole Z : à confirmer).",
+    "stats": null,
+    "ids": [
+     "sea-70"
+    ]
+   }
+  ],
+  "alternatives": [
+   {
+    "name": "Rouge",
+    "why": "Listée sur la fiche sans précision.",
+    "ids": []
+   },
+   {
+    "name": "Jaune",
+    "why": "Listée sur la fiche sans précision.",
+    "ids": []
+   }
+  ],
+  "note": "Symboles affichés : Z, ⊗ et ◁."
+ },
+ "builds": [
+  {
+   "name": "Build",
+   "setLabel": "Set sombre vert et or (nom à fournir)",
+   "weaponLabel": "Faux turquoise (nom à fournir)",
+   "seasonite": "Blanche",
+   "seasoniteId": "sea-70",
+   "stats": [
+    "2 attaque Ombre",
+    "1 attaque %",
+    "3 taux critique",
+    "2 dégâts critiques"
+   ],
+   "kind": "recommandation"
+  }
+ ],
+ "artifacts": [
+  {
+   "id": "never-ending-night-of-death",
+   "rating": "meilleur"
+  },
+  {
+   "id": "start-of-operation"
+  }
+ ],
+ "buildNote": "Les stats viennent des builds de la fiche (le chiffre est le nombre de lignes de sous-stats visées). Noms d'armes et de sets non lisibles : décrits par leur icône, à fournir. Pierres rattachées au catalogue d'après leur symbole : à confirmer.",
+ "teams": [
+  {
+   "mode": null,
+   "label": "Équipe de la fiche",
+   "members": [
+    "melanchream-cookie",
+    "shallot-cookie"
+   ],
+   "role": "Composition de la fiche : le Cookie présenté tient son propre slot, les autres sont les choix « BEST ».",
+   "synergies": [
+    "Synergies non précisées sur la fiche."
+   ],
+   "substitutes": [],
+   "why": "Équipe identifiée par comparaison d’icônes : à confirmer. Le Tagger (masque bleu) n’est pas identifié. Une seconde rangée (GVG) est listée : non intégrée.",
+   "kind": "recommandation",
+   "sources": [
+    "src-user-sheets-5-6"
+   ]
+  }
+ ],
+ "theme": {
+  "fx": "mist"
+ }
+}

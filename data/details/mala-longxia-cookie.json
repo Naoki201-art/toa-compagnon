@@ -1,0 +1,143 @@
+{
+ "source": "src-user-sheets-5-6",
+ "updated": "2026-12-08",
+ "overview": {
+  "quote": "« Have you ever felt a burning passion? »",
+  "usage": "Tagger Feu : builds Build et Multi Build.",
+  "usageKind": "recommandation",
+  "strengths": [],
+  "limits": []
+ },
+ "stats": [],
+ "skills": null,
+ "skillLevels": null,
+ "skillPlan": {
+  "firstTarget": "Niveau 10 : choix alternatif marqué d'un pouce levé sur la fiche.",
+  "investMore": "Niveau 12 : marqué « Best » sur la fiche. Le gain chiffré n'est pas indiqué.",
+  "kind": "recommandation"
+ },
+ "promotions": [
+  {
+   "star": 2,
+   "text": "Effet non lisible sur la fiche (icône : crâne)."
+  },
+  {
+   "star": 3,
+   "text": "Effet non lisible sur la fiche (icône : spirale)."
+  },
+  {
+   "star": 4,
+   "text": "Effet non lisible sur la fiche (icône : éventail).",
+   "rating": "meilleur"
+  },
+  {
+   "star": 5,
+   "text": "Effet non lisible sur la fiche (icône : silhouette + flèche)."
+  }
+ ],
+ "affection": {
+  "current": null,
+  "favorites": [
+   "objet 1 (icône : brioche à la cannelle) — nom à fournir",
+   "objet 2 (icône : tampon brun) — nom à fournir",
+   "objet 3 (icône : biscuit en forme de singe) — nom à fournir"
+  ],
+  "likes": [],
+  "dislikes": [
+   "objet (icône : tube vert) — nom à fournir"
+  ],
+  "bonuses": [],
+  "title": null
+ },
+ "sesamites": {
+  "kind": "recommandation",
+  "usable": [
+   "Rose",
+   "Bleue",
+   "Jaune"
+  ],
+  "preferred": [
+   {
+    "name": "Rose",
+    "why": "Marquée « BEST » sur la fiche ; symbole Σ.",
+    "stats": null,
+    "ids": [
+     "sea-41"
+    ]
+   }
+  ],
+  "alternatives": [
+   {
+    "name": "Bleue",
+    "why": "Listée sur la fiche sans précision.",
+    "ids": []
+   },
+   {
+    "name": "Jaune",
+    "why": "Listée sur la fiche sans précision.",
+    "ids": []
+   }
+  ],
+  "note": "Symboles affichés : Σ, Ψ et ω."
+ },
+ "builds": [
+  {
+   "name": "Build",
+   "setLabel": "Set couronne dorée à gemmes (nom à fournir)",
+   "weaponLabel": "Anneau doré (nom à fournir)",
+   "seasonite": "Rose",
+   "seasoniteId": "sea-41",
+   "stats": [
+    "2 attaque Feu",
+    "2 attaque %",
+    "1 taux critique",
+    "3 dégâts critiques"
+   ],
+   "kind": "recommandation"
+  },
+  {
+   "name": "Multi Build",
+   "setLabel": "Set chapeau de sorcier bleu étoilé (nom à fournir)",
+   "weaponLabel": "Anneau doré (nom à fournir)",
+   "seasonite": "Rose",
+   "seasoniteId": "sea-41",
+   "stats": [
+    "2 attaque Feu",
+    "1 attaque %",
+    "2 taux critique",
+    "3 dégâts critiques"
+   ],
+   "kind": "recommandation"
+  }
+ ],
+ "artifacts": [
+  {
+   "id": "charging-is-timing"
+  }
+ ],
+ "buildNote": "Les stats viennent des builds de la fiche (le chiffre est le nombre de lignes de sous-stats visées). Noms d'armes et de sets non lisibles : décrits par leur icône, à fournir. Pierres rattachées au catalogue d'après leur symbole : à confirmer.",
+ "teams": [
+  {
+   "mode": null,
+   "label": "Équipe de la fiche",
+   "members": [
+    "phoenix-pepper-cookie",
+    "mala-longxia-cookie",
+    "peach-cookie"
+   ],
+   "role": "Composition de la fiche : le Cookie présenté tient son propre slot, les autres sont les choix « BEST ».",
+   "synergies": [
+    "Synergies non précisées sur la fiche."
+   ],
+   "substitutes": [],
+   "why": "Équipe identifiée par comparaison d’icônes : à confirmer. Le Fighter « BEST » (Phoénix poivré) est un rapprochement probable. Une seconde rangée (GVG) est listée : non intégrée. L’artefact « BEST » n’a pas pu être identifié dans le catalogue (visuel propre au Cookie) : à fournir.",
+   "kind": "recommandation",
+   "sources": [
+    "src-user-sheets-5-6"
+   ]
+  }
+ ],
+ "theme": {
+  "fx": "embers"
+ }
+}

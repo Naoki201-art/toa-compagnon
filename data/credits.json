@@ -1,0 +1,403 @@
+{
+ "assets": [
+  {
+   "file": "/assets/cookies/ninja-cookie.png",
+   "subject": "Ninja Cookie (icône)",
+   "owner": "Devsisters / OvenGames",
+   "provided": "fourni par l'utilisateur du site (origine annoncée : NamuWiki), agrandi 4× par rééchantillonnage",
+   "license": "non vérifiée"
+  },
+  {
+   "file": "/assets/cookies/muscle-cookie.png",
+   "subject": "Muscle Cookie (icône)",
+   "owner": "Devsisters / OvenGames",
+   "provided": "fourni par l'utilisateur du site (origine annoncée : NamuWiki), agrandi 4× par rééchantillonnage",
+   "license": "non vérifiée"
+  },
+  {
+   "file": "/assets/cookies/gingerbrave.png",
+   "subject": "GingerBrave (icône)",
+   "owner": "Devsisters / OvenGames",
+   "provided": "fourni par l'utilisateur du site (origine annoncée : NamuWiki), agrandi 4× par rééchantillonnage",
+   "license": "non vérifiée"
+  },
+  {
+   "file": "/assets/cookies/cherry-cookie.png",
+   "subject": "Cherry Cookie (icône)",
+   "owner": "Devsisters / OvenGames",
+   "provided": "fourni par l'utilisateur du site (origine annoncée : NamuWiki), agrandi 4× par rééchantillonnage",
+   "license": "non vérifiée"
+  },
+  {
+   "file": "/assets/cookies/angel-cookie.png",
+   "subject": "Angel Cookie (icône)",
+   "owner": "Devsisters / OvenGames",
+   "provided": "fourni par l'utilisateur du site (origine annoncée : NamuWiki), agrandi 4× par rééchantillonnage",
+   "license": "non vérifiée"
+  },
+  {
+   "file": "/assets/cookies/mala-sauce-cookie.png",
+   "subject": "Mala Sauce Cookie (icône)",
+   "owner": "Devsisters / OvenGames",
+   "provided": "fourni par l'utilisateur du site (origine annoncée : NamuWiki), agrandi 4× par rééchantillonnage",
+   "license": "non vérifiée"
+  },
+  {
+   "file": "/assets/cookies/werewolf-cookie.png",
+   "subject": "Werewolf Cookie (icône)",
+   "owner": "Devsisters / OvenGames",
+   "provided": "fourni par l'utilisateur du site (origine annoncée : NamuWiki), agrandi 4× par rééchantillonnage",
+   "license": "non vérifiée"
+  },
+  {
+   "file": "/assets/cookies/twisted-donut-cookie.png",
+   "subject": "Twisted Donut Cookie (icône)",
+   "owner": "Devsisters / OvenGames",
+   "provided": "fourni par l'utilisateur du site (origine annoncée : NamuWiki), agrandi 4× par rééchantillonnage",
+   "license": "non vérifiée"
+  },
+  {
+   "file": "/assets/cookies/pistachio-cookie.png",
+   "subject": "Pistachio Cookie (icône)",
+   "owner": "Devsisters / OvenGames",
+   "provided": "fourni par l'utilisateur du site (origine annoncée : NamuWiki), agrandi 4× par rééchantillonnage",
+   "license": "non vérifiée"
+  },
+  {
+   "file": "/assets/cookies/gumball-cookie.png",
+   "subject": "Gumball Cookie (icône)",
+   "owner": "Devsisters / OvenGames",
+   "provided": "fourni par l'utilisateur du site (origine annoncée : NamuWiki), agrandi 4× par rééchantillonnage",
+   "license": "non vérifiée"
+  },
+  {
+   "file": "/assets/cookies/alchemist-cookie.png",
+   "subject": "Alchemist Cookie (icône)",
+   "owner": "Devsisters / OvenGames",
+   "provided": "fourni par l'utilisateur du site (origine annoncée : NamuWiki), agrandi 4× par rééchantillonnage",
+   "license": "non vérifiée"
+  },
+  {
+   "file": "/assets/cookies/stardust-cookie.png",
+   "subject": "Stardust Cookie (icône)",
+   "owner": "Devsisters / OvenGames",
+   "provided": "fourni par l'utilisateur du site (origine annoncée : NamuWiki), agrandi 4× par rééchantillonnage",
+   "license": "non vérifiée"
+  },
+  {
+   "file": "/assets/cookies/milky-way-cookie.png",
+   "subject": "Milky Way Cookie (icône)",
+   "owner": "Devsisters / OvenGames",
+   "provided": "fourni par l'utilisateur du site (origine annoncée : NamuWiki), agrandi 4× par rééchantillonnage",
+   "license": "non vérifiée"
+  },
+  {
+   "file": "/assets/cookies/blue-mallow-cookie.png",
+   "subject": "Blue Mallow Cookie (icône)",
+   "owner": "Devsisters / OvenGames",
+   "provided": "fourni par l'utilisateur du site (origine annoncée : NamuWiki), agrandi 4× par rééchantillonnage",
+   "license": "non vérifiée"
+  },
+  {
+   "file": "/assets/cookies/cherry-cola-cookie.png",
+   "subject": "Cherry Cola Cookie (icône)",
+   "owner": "Devsisters / OvenGames",
+   "provided": "fourni par l'utilisateur du site (origine annoncée : NamuWiki), agrandi 4× par rééchantillonnage",
+   "license": "non vérifiée"
+  },
+  {
+   "file": "/assets/cookies/mala-longxia-cookie.png",
+   "subject": "Mala Longxia Cookie (icône)",
+   "owner": "Devsisters / OvenGames",
+   "provided": "fourni par l'utilisateur du site (origine annoncée : NamuWiki), agrandi 4× par rééchantillonnage",
+   "license": "non vérifiée"
+  },
+  {
+   "file": "/assets/cookies/neon-danish-cookie.png",
+   "subject": "Neon Danish Cookie (icône)",
+   "owner": "Devsisters / OvenGames",
+   "provided": "fourni par l'utilisateur du site (origine annoncée : NamuWiki), agrandi 4× par rééchantillonnage",
+   "license": "non vérifiée"
+  },
+  {
+   "file": "/assets/cookies/shiningberry-cookie.png",
+   "subject": "Shiningberry Cookie (icône)",
+   "owner": "Devsisters / OvenGames",
+   "provided": "fourni par l'utilisateur du site (origine annoncée : NamuWiki), agrandi 4× par rééchantillonnage",
+   "license": "non vérifiée"
+  },
+  {
+   "file": "/assets/cookies/shallot-cookie.png",
+   "subject": "Shallot Cookie (icône)",
+   "owner": "Devsisters / OvenGames",
+   "provided": "fourni par l'utilisateur du site (origine annoncée : NamuWiki), agrandi 4× par rééchantillonnage",
+   "license": "non vérifiée"
+  },
+  {
+   "file": "/assets/cookies/stained-nougat-cookie.png",
+   "subject": "Stained Nougat Cookie (icône)",
+   "owner": "Devsisters / OvenGames",
+   "provided": "fourni par l'utilisateur du site (origine annoncée : NamuWiki), agrandi 4× par rééchantillonnage",
+   "license": "non vérifiée"
+  },
+  {
+   "file": "/assets/cookies/black-barley-cookie.png",
+   "subject": "Black Barley Cookie (icône)",
+   "owner": "Devsisters / OvenGames",
+   "provided": "fourni par l'utilisateur du site (origine annoncée : NamuWiki), agrandi 4× par rééchantillonnage",
+   "license": "non vérifiée"
+  },
+  {
+   "file": "/assets/cookies/roasted-bacon-cookie.png",
+   "subject": "Roasted Bacon Cookie (icône)",
+   "owner": "Devsisters / OvenGames",
+   "provided": "fourni par l'utilisateur du site (origine annoncée : NamuWiki), agrandi 4× par rééchantillonnage",
+   "license": "non vérifiée"
+  },
+  {
+   "file": "/assets/cookies/dew-cookie.png",
+   "subject": "Dew Cookie (icône)",
+   "owner": "Devsisters / OvenGames",
+   "provided": "fourni par l'utilisateur du site (origine annoncée : NamuWiki), agrandi 4× par rééchantillonnage",
+   "license": "non vérifiée"
+  },
+  {
+   "file": "/assets/cookies/iris-cookie.png",
+   "subject": "Iris Cookie (icône)",
+   "owner": "Devsisters / OvenGames",
+   "provided": "fourni par l'utilisateur du site (origine annoncée : NamuWiki), agrandi 4× par rééchantillonnage",
+   "license": "non vérifiée"
+  },
+  {
+   "file": "/assets/cookies/buttermilk-cookie.png",
+   "subject": "Buttermilk Cookie (icône)",
+   "owner": "Devsisters / OvenGames",
+   "provided": "fourni par l'utilisateur du site (origine annoncée : NamuWiki), agrandi 4× par rééchantillonnage",
+   "license": "non vérifiée"
+  },
+  {
+   "file": "/assets/cookies/banana-roti-cookie.png",
+   "subject": "Banana Roti Cookie (icône)",
+   "owner": "Devsisters / OvenGames",
+   "provided": "fourni par l'utilisateur du site (origine annoncée : NamuWiki), agrandi 4× par rééchantillonnage",
+   "license": "non vérifiée"
+  },
+  {
+   "file": "/assets/cookies/sundae-cookie.png",
+   "subject": "Sundae Cookie (icône)",
+   "owner": "Devsisters / OvenGames",
+   "provided": "fourni par l'utilisateur du site (origine annoncée : NamuWiki), agrandi 4× par rééchantillonnage",
+   "license": "non vérifiée"
+  },
+  {
+   "file": "/assets/cookies/sonic-water-cookie.png",
+   "subject": "Sonic Water Cookie (icône)",
+   "owner": "Devsisters / OvenGames",
+   "provided": "fourni par l'utilisateur du site (origine annoncée : NamuWiki), agrandi 4× par rééchantillonnage",
+   "license": "non vérifiée"
+  },
+  {
+   "file": "/assets/cookies/strawberry-mochi-cookie.png",
+   "subject": "Strawberry Mochi Cookie (icône)",
+   "owner": "Devsisters / OvenGames",
+   "provided": "fourni par l'utilisateur du site (origine annoncée : NamuWiki), agrandi 4× par rééchantillonnage",
+   "license": "non vérifiée"
+  },
+  {
+   "file": "/assets/cookies/greenbell-cookie.png",
+   "subject": "Greenbell Cookie (icône)",
+   "owner": "Devsisters / OvenGames",
+   "provided": "fourni par l'utilisateur du site (origine annoncée : NamuWiki), agrandi 4× par rééchantillonnage",
+   "license": "non vérifiée"
+  },
+  {
+   "file": "/assets/cookies/marbleberry-cookie.png",
+   "subject": "Marbleberry Cookie (icône)",
+   "owner": "Devsisters / OvenGames",
+   "provided": "fourni par l'utilisateur du site (origine annoncée : NamuWiki), agrandi 4× par rééchantillonnage",
+   "license": "non vérifiée"
+  },
+  {
+   "file": "/assets/cookies/honeybear-cookie.png",
+   "subject": "Honeybear Cookie (icône)",
+   "owner": "Devsisters / OvenGames",
+   "provided": "fourni par l'utilisateur du site (origine annoncée : NamuWiki), agrandi 4× par rééchantillonnage",
+   "license": "non vérifiée"
+  },
+  {
+   "file": "/assets/cookies/frostrock-cookie.png",
+   "subject": "Frostrock Cookie (icône)",
+   "owner": "Devsisters / OvenGames",
+   "provided": "fourni par l'utilisateur du site (origine annoncée : NamuWiki), agrandi 4× par rééchantillonnage",
+   "license": "non vérifiée"
+  },
+  {
+   "file": "/assets/cookies/ice-mint-cookie.png",
+   "subject": "Ice Mint Cookie (icône)",
+   "owner": "Devsisters / OvenGames",
+   "provided": "fourni par l'utilisateur du site (origine annoncée : NamuWiki), agrandi 4× par rééchantillonnage",
+   "license": "non vérifiée"
+  },
+  {
+   "file": "/assets/cookies/peach-cookie.png",
+   "subject": "Peach Cookie (icône)",
+   "owner": "Devsisters / OvenGames",
+   "provided": "fourni par l'utilisateur du site (origine annoncée : NamuWiki), agrandi 4× par rééchantillonnage",
+   "license": "non vérifiée"
+  },
+  {
+   "file": "/assets/cookies/sugar-globe-cookie.png",
+   "subject": "Sugar Globe Cookie (icône)",
+   "owner": "Devsisters / OvenGames",
+   "provided": "fourni par l'utilisateur du site (origine annoncée : NamuWiki), agrandi 4× par rééchantillonnage",
+   "license": "non vérifiée"
+  },
+  {
+   "file": "/assets/cookies/basil-pesto-cookie.png",
+   "subject": "Basil Pesto Cookie (icône)",
+   "owner": "Devsisters / OvenGames",
+   "provided": "fourni par l'utilisateur du site (origine annoncée : NamuWiki), agrandi 4× par rééchantillonnage",
+   "license": "non vérifiée"
+  },
+  {
+   "file": "/assets/cookies/lemon-cookie.png",
+   "subject": "Lemon Cookie (icône)",
+   "owner": "Devsisters / OvenGames",
+   "provided": "fourni par l'utilisateur du site (origine annoncée : NamuWiki), agrandi 4× par rééchantillonnage",
+   "license": "non vérifiée"
+  },
+  {
+   "file": "/assets/cookies/jalapeno-cookie.png",
+   "subject": "Jalapeño Cookie (icône)",
+   "owner": "Devsisters / OvenGames",
+   "provided": "fourni par l'utilisateur du site (origine annoncée : NamuWiki), agrandi 4× par rééchantillonnage",
+   "license": "non vérifiée"
+  },
+  {
+   "file": "/assets/cookies/candy-drop-cookie.png",
+   "subject": "Candy Drop Cookie (icône)",
+   "owner": "Devsisters / OvenGames",
+   "provided": "fourni par l'utilisateur du site (origine annoncée : NamuWiki), agrandi 4× par rééchantillonnage",
+   "license": "non vérifiée"
+  },
+  {
+   "file": "/assets/cookies/blackberry-cookie.png",
+   "subject": "Blackberry Cookie (icône)",
+   "owner": "Devsisters / OvenGames",
+   "provided": "fourni par l'utilisateur du site (origine annoncée : NamuWiki), agrandi 4× par rééchantillonnage",
+   "license": "non vérifiée"
+  },
+  {
+   "file": "/assets/cookies/kohlrabi-cookie.png",
+   "subject": "Kohlrabi Cookie (icône)",
+   "owner": "Devsisters / OvenGames",
+   "provided": "fourni par l'utilisateur du site (origine annoncée : NamuWiki), agrandi 4× par rééchantillonnage",
+   "license": "non vérifiée"
+  },
+  {
+   "file": "/assets/cookies/lemon-zest-cookie.png",
+   "subject": "Lemon Zest Cookie (icône)",
+   "owner": "Devsisters / OvenGames",
+   "provided": "fourni par l'utilisateur du site (origine annoncée : NamuWiki), agrandi 4× par rééchantillonnage",
+   "license": "non vérifiée"
+  },
+  {
+   "file": "/assets/cookies/wizard-cookie.png",
+   "subject": "Wizard Cookie (icône)",
+   "owner": "Devsisters / OvenGames",
+   "provided": "fourni par l'utilisateur du site (origine annoncée : NamuWiki), agrandi 4× par rééchantillonnage",
+   "license": "non vérifiée"
+  },
+  {
+   "file": "/assets/cookies/sting-durian-cookie.png",
+   "subject": "Sting Durian Cookie (icône)",
+   "owner": "Devsisters / OvenGames",
+   "provided": "fourni par l'utilisateur du site (origine annoncée : NamuWiki), agrandi 4× par rééchantillonnage",
+   "license": "non vérifiée"
+  },
+  {
+   "file": "/assets/cookies/rye-cookie.png",
+   "subject": "Rye Cookie (icône)",
+   "owner": "Devsisters / OvenGames",
+   "provided": "fourni par l'utilisateur du site (origine annoncée : NamuWiki), agrandi 4× par rééchantillonnage",
+   "license": "non vérifiée"
+  },
+  {
+   "file": "/assets/cookies/rockstar-cookie.png",
+   "subject": "Rockstar Cookie (icône)",
+   "owner": "Devsisters / OvenGames",
+   "provided": "fourni par l'utilisateur du site (origine annoncée : NamuWiki), agrandi 4× par rééchantillonnage",
+   "license": "non vérifiée"
+  },
+  {
+   "file": "/assets/cookies/plantain-cookie.png",
+   "subject": "Plantain Cookie (icône)",
+   "owner": "Devsisters / OvenGames",
+   "provided": "fourni par l'utilisateur du site (origine annoncée : NamuWiki), agrandi 4× par rééchantillonnage",
+   "license": "non vérifiée"
+  },
+  {
+   "file": "/assets/cookies/dark-choco-cookie.png",
+   "subject": "Dark Choco Cookie (icône)",
+   "owner": "Devsisters / OvenGames",
+   "provided": "fourni par l'utilisateur du site (origine annoncée : NamuWiki), agrandi 4× par rééchantillonnage",
+   "license": "non vérifiée"
+  },
+  {
+   "file": "/assets/cookies/crushed-pepper-cookie.png",
+   "subject": "Crushed Pepper Cookie (icône)",
+   "owner": "Devsisters / OvenGames",
+   "provided": "fourni par l'utilisateur du site (origine annoncée : NamuWiki), agrandi 4× par rééchantillonnage",
+   "license": "non vérifiée"
+  },
+  {
+   "file": "/assets/cookies/cream-soda-cookie.png",
+   "subject": "Cream Soda Cookie (icône)",
+   "owner": "Devsisters / OvenGames",
+   "provided": "fourni par l'utilisateur du site (origine annoncée : NamuWiki), agrandi 4× par rééchantillonnage",
+   "license": "non vérifiée"
+  },
+  {
+   "file": "/assets/cookies/chili-pepper-cookie.png",
+   "subject": "Chili Pepper Cookie (icône)",
+   "owner": "Devsisters / OvenGames",
+   "provided": "fourni par l'utilisateur du site (origine annoncée : NamuWiki), agrandi 4× par rééchantillonnage",
+   "license": "non vérifiée"
+  },
+  {
+   "file": "/assets/cookies/chamomile-cookie.png",
+   "subject": "Chamomile Cookie (icône)",
+   "owner": "Devsisters / OvenGames",
+   "provided": "fourni par l'utilisateur du site (origine annoncée : NamuWiki), agrandi 4× par rééchantillonnage",
+   "license": "non vérifiée"
+  },
+  {
+   "file": "/assets/cookies/moonlight-cookie.png",
+   "subject": "Moonlight Cookie (icône)",
+   "owner": "Devsisters / OvenGames",
+   "provided": "fourni par l'utilisateur du site (origine annoncée : NamuWiki), agrandi 4× par rééchantillonnage",
+   "license": "non vérifiée"
+  },
+  {
+   "file": "/assets/cookies/phoenix-pepper-cookie.png",
+   "subject": "Phoenix Pepper Cookie (icône)",
+   "owner": "Devsisters / OvenGames",
+   "provided": "fourni par l'utilisateur du site (origine annoncée : NamuWiki), agrandi 4× par rééchantillonnage",
+   "license": "non vérifiée"
+  },
+  {
+   "file": "/assets/cookies/melanchream-cookie.png",
+   "subject": "Melanchream Cookie (icône)",
+   "owner": "Devsisters / OvenGames",
+   "provided": "fourni par l'utilisateur du site (origine annoncée : NamuWiki), agrandi 4× par rééchantillonnage",
+   "license": "non vérifiée"
+  },
+  {
+   "file": "/assets/cookies/wind-asparagus-cookie.png",
+   "subject": "Wind Asparagus Cookie (icône)",
+   "owner": "Devsisters / OvenGames",
+   "provided": "fourni par l'utilisateur du site (origine annoncée : NamuWiki), agrandi 4× par rééchantillonnage",
+   "license": "non vérifiée"
+  }
+ ]
+}

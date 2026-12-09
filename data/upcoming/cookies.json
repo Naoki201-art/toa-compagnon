@@ -1,0 +1,32 @@
+{
+ "_aide": "Cookies pas encore sortis. Fichier PRIVÉ : jamais servi publiquement, accessible uniquement via /api/admin/upcoming (compte administrateur). Les détails vont dans data/upcoming/<id>.json (même format que data/details/_modele.json).",
+ "cookies": [
+  {
+   "id": "cool-mint-cookie",
+   "nameEn": "Cool Mint Cookie",
+   "nameFr": null,
+   "nameStatus": "provisoire : nom compris à l'oral (« Cool Mint »), à confirmer",
+   "element": null,
+   "role": null,
+   "attackType": null,
+   "rarity": "à vérifier",
+   "upcoming": true,
+   "releaseNote": "Cookie à venir : aucune information officielle fournie pour l'instant.",
+   "sources": [
+    "src-user"
+   ],
+   "missing": [
+    "nom officiel",
+    "élément",
+    "rôle",
+    "type d'attaque",
+    "rareté",
+    "date de sortie",
+    "compétences",
+    "affection",
+    "builds",
+    "équipes"
+   ]
+  }
+ ]
+}

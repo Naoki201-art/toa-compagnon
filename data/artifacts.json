@@ -1,0 +1,5826 @@
+{
+ "meta": {
+  "note": "Artefacts : 74 entrées issues d'une capture fournie par l'éditeur (classées par rareté puis par ordre de sortie du Cookie). Aucun passif ni valeur n'est vérifié, et les noms sont une traduction anglaise à confirmer. Sets d'équipement et armes : listes de noms transmises par l'éditeur (origine NamuWiki, traduction automatique : certains noms sont à confirmer, ex. « Bent », « Staff »). Effets, images et bonus des sets et armes non renseignés.",
+  "artifactNote": "Artefacts : 74 entrées issues d'une capture fournie par l'éditeur (classées par rareté puis par ordre de sortie du Cookie). Aucun passif ni valeur n'est renseigné ; noms anglais à confirmer.",
+  "seasoniteNote": "Seasonites : 70 icônes fournies par l'éditeur (numérotées dans l'ordre du fichier). Les noms sont provisoires (couleur + symbole) ; aucun nom officiel, effet ni rareté n'est renseigné. Symboles : A1–A10 partagés par rouge, bleu, jaune, rose et pâle ; B1–B6 par vert, violet et turquoise ; R1 et R2 n'existent qu'en rouge. Effets : 12 captures fournies par l'éditeur (pierres rouges « Pepper Ruby », rareté Super Epic). Pour les pierres bleues, jaunes, roses et pâles, les effets sont attribués par correspondance de symbole (déclaration de l'éditeur) ; les pierres vertes, violettes et turquoise n'ont pas d'effet renseigné. Ordre en jeu des pierres rouges (confirmé par capture) : R1, R2, A1, A2…A7, A8 (◁, image rouge manquante), A9, A10. Effets secondaires par pierre (captures de l'éditeur) : Pepper Ruby, Sodamarine, Lemongracite, Lychee Coral, Vanilla Almond. Les pierres vertes, violettes et turquoise ne sont pas renseignées."
+ },
+ "artifacts": [
+  {
+   "id": "morning-at-the-wishing-fountain",
+   "nameEn": "Morning at the Wishing Fountain",
+   "nameFr": null,
+   "nameFrStatus": "à fournir",
+   "category": "artefact",
+   "rarity": "commun",
+   "order": 1,
+   "image": "/assets/artifacts/morning-at-the-wishing-fountain.png",
+   "passive": null,
+   "conditions": null,
+   "values": null,
+   "cookies": [],
+   "sources": [
+    "src-user-artifacts"
+   ],
+   "missing": [
+    "effet / passif",
+    "valeurs",
+    "nom officiel à confirmer",
+    "illustration rognée en haut sur la capture"
+   ]
+  },
+  {
+   "id": "full-bloom-of-memories",
+   "nameEn": "Full bloom of memories",
+   "nameFr": null,
+   "nameFrStatus": "à fournir",
+   "category": "artefact",
+   "rarity": "commun",
+   "order": 2,
+   "image": "/assets/artifacts/full-bloom-of-memories.png",
+   "passive": null,
+   "conditions": null,
+   "values": null,
+   "cookies": [],
+   "sources": [
+    "src-user-artifacts"
+   ],
+   "missing": [
+    "effet / passif",
+    "valeurs",
+    "nom officiel à confirmer",
+    "illustration rognée en haut sur la capture"
+   ]
+  },
+  {
+   "id": "wanted",
+   "nameEn": "Wanted",
+   "nameFr": null,
+   "nameFrStatus": "à fournir",
+   "category": "artefact",
+   "rarity": "commun",
+   "order": 3,
+   "image": "/assets/artifacts/wanted.png",
+   "passive": null,
+   "conditions": null,
+   "values": null,
+   "cookies": [],
+   "sources": [
+    "src-user-artifacts"
+   ],
+   "missing": [
+    "effet / passif",
+    "valeurs",
+    "nom officiel à confirmer",
+    "illustration rognée en haut sur la capture"
+   ]
+  },
+  {
+   "id": "welcome-gift",
+   "nameEn": "Welcome gift",
+   "nameFr": null,
+   "nameFrStatus": "à fournir",
+   "category": "artefact",
+   "rarity": "commun",
+   "order": 4,
+   "image": "/assets/artifacts/welcome-gift.png",
+   "passive": null,
+   "conditions": null,
+   "values": null,
+   "cookies": [],
+   "sources": [
+    "src-user-artifacts"
+   ],
+   "missing": [
+    "effet / passif",
+    "valeurs",
+    "nom officiel à confirmer",
+    "illustration rognée en haut sur la capture"
+   ]
+  },
+  {
+   "id": "suspicious-cupboard",
+   "nameEn": "Suspicious cupboard",
+   "nameFr": null,
+   "nameFrStatus": "à fournir",
+   "category": "artefact",
+   "rarity": "commun",
+   "order": 5,
+   "image": "/assets/artifacts/suspicious-cupboard.png",
+   "passive": null,
+   "conditions": null,
+   "values": null,
+   "cookies": [],
+   "sources": [
+    "src-user-artifacts"
+   ],
+   "missing": [
+    "effet / passif",
+    "valeurs",
+    "nom officiel à confirmer",
+    "illustration rognée en haut sur la capture"
+   ]
+  },
+  {
+   "id": "hidden-power",
+   "nameEn": "Hidden power",
+   "nameFr": null,
+   "nameFrStatus": "à fournir",
+   "category": "artefact",
+   "rarity": "commun",
+   "order": 6,
+   "image": "/assets/artifacts/hidden-power.png",
+   "passive": null,
+   "conditions": null,
+   "values": null,
+   "cookies": [],
+   "sources": [
+    "src-user-artifacts"
+   ],
+   "missing": [
+    "effet / passif",
+    "valeurs",
+    "nom officiel à confirmer",
+    "illustration rognée en haut sur la capture"
+   ]
+  },
+  {
+   "id": "running-trolley",
+   "nameEn": "Running trolley",
+   "nameFr": null,
+   "nameFrStatus": "à fournir",
+   "category": "artefact",
+   "rarity": "commun",
+   "order": 7,
+   "image": "/assets/artifacts/running-trolley.png",
+   "passive": null,
+   "conditions": null,
+   "values": null,
+   "cookies": [],
+   "sources": [
+    "src-user-artifacts"
+   ],
+   "missing": [
+    "effet / passif",
+    "valeurs",
+    "nom officiel à confirmer",
+    "illustration rognée en haut sur la capture"
+   ]
+  },
+  {
+   "id": "reciprocity",
+   "nameEn": "Reciprocity",
+   "nameFr": null,
+   "nameFrStatus": "à fournir",
+   "category": "artefact",
+   "rarity": "commun",
+   "order": 8,
+   "image": "/assets/artifacts/reciprocity.png",
+   "passive": null,
+   "conditions": null,
+   "values": null,
+   "cookies": [],
+   "sources": [
+    "src-user-artifacts"
+   ],
+   "missing": [
+    "effet / passif",
+    "valeurs",
+    "nom officiel à confirmer",
+    "illustration rognée en haut sur la capture"
+   ]
+  },
+  {
+   "id": "excavator",
+   "nameEn": "Excavator",
+   "nameFr": null,
+   "nameFrStatus": "à fournir",
+   "category": "artefact",
+   "rarity": "commun",
+   "order": 9,
+   "image": "/assets/artifacts/excavator.png",
+   "passive": null,
+   "conditions": null,
+   "values": null,
+   "cookies": [],
+   "sources": [
+    "src-user-artifacts"
+   ],
+   "missing": [
+    "effet / passif",
+    "valeurs",
+    "nom officiel à confirmer",
+    "illustration rognée en haut sur la capture"
+   ]
+  },
+  {
+   "id": "fraud-charge",
+   "nameEn": "Fraud charge",
+   "nameFr": null,
+   "nameFrStatus": "à fournir",
+   "category": "artefact",
+   "rarity": "commun",
+   "order": 10,
+   "image": "/assets/artifacts/fraud-charge.png",
+   "passive": null,
+   "conditions": null,
+   "values": null,
+   "cookies": [],
+   "sources": [
+    "src-user-artifacts"
+   ],
+   "missing": [
+    "effet / passif",
+    "valeurs",
+    "nom officiel à confirmer",
+    "illustration rognée en haut sur la capture"
+   ]
+  },
+  {
+   "id": "banana-spell",
+   "nameEn": "Banana spell",
+   "nameFr": null,
+   "nameFrStatus": "à fournir",
+   "category": "artefact",
+   "rarity": "commun",
+   "order": 11,
+   "image": "/assets/artifacts/banana-spell.png",
+   "passive": null,
+   "conditions": null,
+   "values": null,
+   "cookies": [],
+   "sources": [
+    "src-user-artifacts"
+   ],
+   "missing": [
+    "effet / passif",
+    "valeurs",
+    "nom officiel à confirmer",
+    "illustration rognée en haut sur la capture"
+   ]
+  },
+  {
+   "id": "gust-of-wind",
+   "nameEn": "Gust of wind",
+   "nameFr": null,
+   "nameFrStatus": "à fournir",
+   "category": "artefact",
+   "rarity": "commun",
+   "order": 12,
+   "image": "/assets/artifacts/gust-of-wind.png",
+   "passive": null,
+   "conditions": null,
+   "values": null,
+   "cookies": [],
+   "sources": [
+    "src-user-artifacts"
+   ],
+   "missing": [
+    "effet / passif",
+    "valeurs",
+    "nom officiel à confirmer"
+   ]
+  },
+  {
+   "id": "artist-s-work",
+   "nameEn": "Artist's work",
+   "nameFr": null,
+   "nameFrStatus": "à fournir",
+   "category": "artefact",
+   "rarity": "rare",
+   "order": 13,
+   "image": "/assets/artifacts/artist-s-work.png",
+   "passive": null,
+   "conditions": null,
+   "values": null,
+   "cookies": [],
+   "sources": [
+    "src-user-artifacts"
+   ],
+   "missing": [
+    "effet / passif",
+    "valeurs",
+    "nom officiel à confirmer"
+   ]
+  },
+  {
+   "id": "training-path",
+   "nameEn": "Training path",
+   "nameFr": null,
+   "nameFrStatus": "à fournir",
+   "category": "artefact",
+   "rarity": "rare",
+   "order": 14,
+   "image": "/assets/artifacts/training-path.png",
+   "passive": null,
+   "conditions": null,
+   "values": null,
+   "cookies": [],
+   "sources": [
+    "src-user-artifacts"
+   ],
+   "missing": [
+    "effet / passif",
+    "valeurs",
+    "nom officiel à confirmer"
+   ]
+  },
+  {
+   "id": "oath-filled-with-the-holy-grail",
+   "nameEn": "Oath filled with the Holy Grail",
+   "nameFr": null,
+   "nameFrStatus": "à fournir",
+   "category": "artefact",
+   "rarity": "rare",
+   "order": 15,
+   "image": "/assets/artifacts/oath-filled-with-the-holy-grail.png",
+   "passive": null,
+   "conditions": null,
+   "values": null,
+   "cookies": [],
+   "sources": [
+    "src-user-artifacts"
+   ],
+   "missing": [
+    "effet / passif",
+    "valeurs",
+    "nom officiel à confirmer"
+   ]
+  },
+  {
+   "id": "warm-up",
+   "nameEn": "Warm-up",
+   "nameFr": null,
+   "nameFrStatus": "à fournir",
+   "category": "artefact",
+   "rarity": "rare",
+   "order": 16,
+   "image": "/assets/artifacts/warm-up.png",
+   "passive": null,
+   "conditions": null,
+   "values": null,
+   "cookies": [],
+   "sources": [
+    "src-user-artifacts"
+   ],
+   "missing": [
+    "effet / passif",
+    "valeurs",
+    "nom officiel à confirmer"
+   ]
+  },
+  {
+   "id": "new-combination",
+   "nameEn": "New combination",
+   "nameFr": null,
+   "nameFrStatus": "à fournir",
+   "category": "artefact",
+   "rarity": "rare",
+   "order": 17,
+   "image": "/assets/artifacts/new-combination.png",
+   "passive": null,
+   "conditions": null,
+   "values": null,
+   "cookies": [],
+   "sources": [
+    "src-user-artifacts"
+   ],
+   "missing": [
+    "effet / passif",
+    "valeurs",
+    "nom officiel à confirmer"
+   ]
+  },
+  {
+   "id": "sweet-explosion",
+   "nameEn": "Sweet explosion",
+   "nameFr": null,
+   "nameFrStatus": "à fournir",
+   "category": "artefact",
+   "rarity": "rare",
+   "order": 18,
+   "image": "/assets/artifacts/sweet-explosion.png",
+   "passive": null,
+   "conditions": null,
+   "values": null,
+   "cookies": [],
+   "sources": [
+    "src-user-artifacts"
+   ],
+   "missing": [
+    "effet / passif",
+    "valeurs",
+    "nom officiel à confirmer"
+   ]
+  },
+  {
+   "id": "birth-of-courage",
+   "nameEn": "Birth of courage",
+   "nameFr": null,
+   "nameFrStatus": "à fournir",
+   "category": "artefact",
+   "rarity": "rare",
+   "order": 19,
+   "image": "/assets/artifacts/birth-of-courage.png",
+   "passive": null,
+   "conditions": null,
+   "values": null,
+   "cookies": [],
+   "sources": [
+    "src-user-artifacts"
+   ],
+   "missing": [
+    "effet / passif",
+    "valeurs",
+    "nom officiel à confirmer"
+   ]
+  },
+  {
+   "id": "sacred-halo",
+   "nameEn": "Sacred halo",
+   "nameFr": null,
+   "nameFrStatus": "à fournir",
+   "category": "artefact",
+   "rarity": "rare",
+   "order": 20,
+   "image": "/assets/artifacts/sacred-halo.png",
+   "passive": null,
+   "conditions": null,
+   "values": null,
+   "cookies": [],
+   "sources": [
+    "src-user-artifacts"
+   ],
+   "missing": [
+    "effet / passif",
+    "valeurs",
+    "nom officiel à confirmer"
+   ]
+  },
+  {
+   "id": "a-rare-invention",
+   "nameEn": "A rare invention",
+   "nameFr": null,
+   "nameFrStatus": "à fournir",
+   "category": "artefact",
+   "rarity": "rare",
+   "order": 21,
+   "image": "/assets/artifacts/a-rare-invention.png",
+   "passive": null,
+   "conditions": null,
+   "values": null,
+   "cookies": [],
+   "sources": [
+    "src-user-artifacts"
+   ],
+   "missing": [
+    "effet / passif",
+    "valeurs",
+    "nom officiel à confirmer"
+   ]
+  },
+  {
+   "id": "lonely-moonlit-night",
+   "nameEn": "Lonely moonlit night",
+   "nameFr": null,
+   "nameFrStatus": "à fournir",
+   "category": "artefact",
+   "rarity": "rare",
+   "order": 22,
+   "image": "/assets/artifacts/lonely-moonlit-night.png",
+   "passive": null,
+   "conditions": null,
+   "values": null,
+   "cookies": [],
+   "sources": [
+    "src-user-artifacts"
+   ],
+   "missing": [
+    "effet / passif",
+    "valeurs",
+    "nom officiel à confirmer"
+   ]
+  },
+  {
+   "id": "encore-stage",
+   "nameEn": "Encore stage",
+   "nameFr": null,
+   "nameFrStatus": "à fournir",
+   "category": "artefact",
+   "rarity": "épique",
+   "order": 23,
+   "image": "/assets/artifacts/encore-stage.png",
+   "passive": null,
+   "conditions": null,
+   "values": null,
+   "cookies": [],
+   "sources": [
+    "src-user-artifacts"
+   ],
+   "missing": [
+    "effet / passif",
+    "valeurs",
+    "nom officiel à confirmer"
+   ]
+  },
+  {
+   "id": "spicy-mania",
+   "nameEn": "Spicy mania",
+   "nameFr": null,
+   "nameFrStatus": "à fournir",
+   "category": "artefact",
+   "rarity": "épique",
+   "order": 24,
+   "image": "/assets/artifacts/spicy-mania.png",
+   "passive": null,
+   "conditions": null,
+   "values": null,
+   "cookies": [],
+   "sources": [
+    "src-user-artifacts"
+   ],
+   "missing": [
+    "effet / passif",
+    "valeurs",
+    "nom officiel à confirmer"
+   ]
+  },
+  {
+   "id": "chase-under-the-sunset",
+   "nameEn": "Chase under the sunset",
+   "nameFr": null,
+   "nameFrStatus": "à fournir",
+   "category": "artefact",
+   "rarity": "épique",
+   "order": 25,
+   "image": "/assets/artifacts/chase-under-the-sunset.png",
+   "passive": null,
+   "conditions": null,
+   "values": null,
+   "cookies": [],
+   "sources": [
+    "src-user-artifacts"
+   ],
+   "missing": [
+    "effet / passif",
+    "valeurs",
+    "nom officiel à confirmer"
+   ]
+  },
+  {
+   "id": "fruition-of-effort",
+   "nameEn": "Fruition of effort",
+   "nameFr": null,
+   "nameFrStatus": "à fournir",
+   "category": "artefact",
+   "rarity": "épique",
+   "order": 26,
+   "image": "/assets/artifacts/fruition-of-effort.png",
+   "passive": null,
+   "conditions": null,
+   "values": null,
+   "cookies": [],
+   "sources": [
+    "src-user-artifacts"
+   ],
+   "missing": [
+    "effet / passif",
+    "valeurs",
+    "nom officiel à confirmer"
+   ]
+  },
+  {
+   "id": "start-of-operation",
+   "nameEn": "Start of operation",
+   "nameFr": null,
+   "nameFrStatus": "à fournir",
+   "category": "artefact",
+   "rarity": "épique",
+   "order": 27,
+   "image": "/assets/artifacts/start-of-operation.png",
+   "passive": null,
+   "conditions": null,
+   "values": null,
+   "cookies": [],
+   "sources": [
+    "src-user-artifacts"
+   ],
+   "missing": [
+    "effet / passif",
+    "valeurs",
+    "nom officiel à confirmer"
+   ]
+  },
+  {
+   "id": "an-irreversible-choice",
+   "nameEn": "An irreversible choice",
+   "nameFr": null,
+   "nameFrStatus": "à fournir",
+   "category": "artefact",
+   "rarity": "épique",
+   "order": 28,
+   "image": "/assets/artifacts/an-irreversible-choice.png",
+   "passive": null,
+   "conditions": null,
+   "values": null,
+   "cookies": [],
+   "sources": [
+    "src-user-artifacts"
+   ],
+   "missing": [
+    "effet / passif",
+    "valeurs",
+    "nom officiel à confirmer"
+   ]
+  },
+  {
+   "id": "secrets-of-the-forgotten-spellbook",
+   "nameEn": "Secrets of the Forgotten Spellbook",
+   "nameFr": null,
+   "nameFrStatus": "à fournir",
+   "category": "artefact",
+   "rarity": "épique",
+   "order": 29,
+   "image": "/assets/artifacts/secrets-of-the-forgotten-spellbook.png",
+   "passive": null,
+   "conditions": null,
+   "values": null,
+   "cookies": [],
+   "sources": [
+    "src-user-artifacts"
+   ],
+   "missing": [
+    "effet / passif",
+    "valeurs",
+    "nom officiel à confirmer"
+   ]
+  },
+  {
+   "id": "eat-a-hearty-meal",
+   "nameEn": "Eat a hearty meal!",
+   "nameFr": null,
+   "nameFrStatus": "à fournir",
+   "category": "artefact",
+   "rarity": "épique",
+   "order": 30,
+   "image": "/assets/artifacts/eat-a-hearty-meal.png",
+   "passive": null,
+   "conditions": null,
+   "values": null,
+   "cookies": [],
+   "sources": [
+    "src-user-artifacts"
+   ],
+   "missing": [
+    "effet / passif",
+    "valeurs",
+    "nom officiel à confirmer"
+   ]
+  },
+  {
+   "id": "afternoon-tea",
+   "nameEn": "Afternoon Tea",
+   "nameFr": null,
+   "nameFrStatus": "à fournir",
+   "category": "artefact",
+   "rarity": "épique",
+   "order": 31,
+   "image": "/assets/artifacts/afternoon-tea.png",
+   "passive": null,
+   "conditions": null,
+   "values": null,
+   "cookies": [],
+   "sources": [
+    "src-wiki-chamomile",
+    "src-user-artifacts"
+   ],
+   "missing": [
+    "effet / passif",
+    "valeurs",
+    "nom officiel à confirmer"
+   ],
+   "signatureOf": "chamomile-cookie"
+  },
+  {
+   "id": "exciting-patrol-time",
+   "nameEn": "Exciting patrol time",
+   "nameFr": null,
+   "nameFrStatus": "à fournir",
+   "category": "artefact",
+   "rarity": "épique",
+   "order": 32,
+   "image": "/assets/artifacts/exciting-patrol-time.png",
+   "passive": null,
+   "conditions": null,
+   "values": null,
+   "cookies": [],
+   "sources": [
+    "src-user-artifacts"
+   ],
+   "missing": [
+    "effet / passif",
+    "valeurs",
+    "nom officiel à confirmer"
+   ]
+  },
+  {
+   "id": "penetrating-light",
+   "nameEn": "Penetrating light",
+   "nameFr": null,
+   "nameFrStatus": "à fournir",
+   "category": "artefact",
+   "rarity": "épique",
+   "order": 33,
+   "image": "/assets/artifacts/penetrating-light.png",
+   "passive": null,
+   "conditions": null,
+   "values": null,
+   "cookies": [],
+   "sources": [
+    "src-user-artifacts"
+   ],
+   "missing": [
+    "effet / passif",
+    "valeurs",
+    "nom officiel à confirmer"
+   ]
+  },
+  {
+   "id": "a-memory-to-recall",
+   "nameEn": "A memory to recall",
+   "nameFr": null,
+   "nameFrStatus": "à fournir",
+   "category": "artefact",
+   "rarity": "épique",
+   "order": 34,
+   "image": "/assets/artifacts/a-memory-to-recall.png",
+   "passive": null,
+   "conditions": null,
+   "values": null,
+   "cookies": [],
+   "sources": [
+    "src-user-artifacts"
+   ],
+   "missing": [
+    "effet / passif",
+    "valeurs",
+    "nom officiel à confirmer"
+   ]
+  },
+  {
+   "id": "midnight-waltz",
+   "nameEn": "Midnight Waltz",
+   "nameFr": null,
+   "nameFrStatus": "à fournir",
+   "category": "artefact",
+   "rarity": "épique",
+   "order": 35,
+   "image": "/assets/artifacts/midnight-waltz.png",
+   "passive": null,
+   "conditions": null,
+   "values": null,
+   "cookies": [],
+   "sources": [
+    "src-user-artifacts"
+   ],
+   "missing": [
+    "effet / passif",
+    "valeurs",
+    "nom officiel à confirmer"
+   ]
+  },
+  {
+   "id": "an-extraordinary-birth",
+   "nameEn": "An extraordinary birth",
+   "nameFr": null,
+   "nameFrStatus": "à fournir",
+   "category": "artefact",
+   "rarity": "épique",
+   "order": 36,
+   "image": "/assets/artifacts/an-extraordinary-birth.png",
+   "passive": null,
+   "conditions": null,
+   "values": null,
+   "cookies": [],
+   "sources": [
+    "src-user-artifacts"
+   ],
+   "missing": [
+    "effet / passif",
+    "valeurs",
+    "nom officiel à confirmer"
+   ]
+  },
+  {
+   "id": "beyond",
+   "nameEn": "Beyond!",
+   "nameFr": null,
+   "nameFrStatus": "à fournir",
+   "category": "artefact",
+   "rarity": "épique",
+   "order": 37,
+   "image": "/assets/artifacts/beyond.png",
+   "passive": null,
+   "conditions": null,
+   "values": null,
+   "cookies": [],
+   "sources": [
+    "src-user-artifacts"
+   ],
+   "missing": [
+    "effet / passif",
+    "valeurs",
+    "nom officiel à confirmer"
+   ]
+  },
+  {
+   "id": "aiming-in-the-heat",
+   "nameEn": "Aiming in the heat",
+   "nameFr": null,
+   "nameFrStatus": "à fournir",
+   "category": "artefact",
+   "rarity": "épique",
+   "order": 38,
+   "image": "/assets/artifacts/aiming-in-the-heat.png",
+   "passive": null,
+   "conditions": null,
+   "values": null,
+   "cookies": [],
+   "sources": [
+    "src-user-artifacts"
+   ],
+   "missing": [
+    "effet / passif",
+    "valeurs",
+    "nom officiel à confirmer"
+   ]
+  },
+  {
+   "id": "a-leisurely-afternoon",
+   "nameEn": "A leisurely afternoon",
+   "nameFr": null,
+   "nameFrStatus": "à fournir",
+   "category": "artefact",
+   "rarity": "épique",
+   "order": 39,
+   "image": "/assets/artifacts/a-leisurely-afternoon.png",
+   "passive": null,
+   "conditions": null,
+   "values": null,
+   "cookies": [],
+   "sources": [
+    "src-user-artifacts"
+   ],
+   "missing": [
+    "effet / passif",
+    "valeurs",
+    "nom officiel à confirmer"
+   ]
+  },
+  {
+   "id": "specialties",
+   "nameEn": "Specialties",
+   "nameFr": null,
+   "nameFrStatus": "à fournir",
+   "category": "artefact",
+   "rarity": "épique",
+   "order": 40,
+   "image": "/assets/artifacts/specialties.png",
+   "passive": null,
+   "conditions": null,
+   "values": null,
+   "cookies": [],
+   "sources": [
+    "src-user-artifacts"
+   ],
+   "missing": [
+    "effet / passif",
+    "valeurs",
+    "nom officiel à confirmer"
+   ]
+  },
+  {
+   "id": "memories-of-happiness",
+   "nameEn": "Memories of happiness",
+   "nameFr": null,
+   "nameFrStatus": "à fournir",
+   "category": "artefact",
+   "rarity": "épique",
+   "order": 41,
+   "image": "/assets/artifacts/memories-of-happiness.png",
+   "passive": null,
+   "conditions": null,
+   "values": null,
+   "cookies": [],
+   "sources": [
+    "src-user-artifacts"
+   ],
+   "missing": [
+    "effet / passif",
+    "valeurs",
+    "nom officiel à confirmer"
+   ]
+  },
+  {
+   "id": "a-bite-to-eat",
+   "nameEn": "A bite to eat",
+   "nameFr": null,
+   "nameFrStatus": "à fournir",
+   "category": "artefact",
+   "rarity": "épique",
+   "order": 42,
+   "image": "/assets/artifacts/a-bite-to-eat.png",
+   "passive": null,
+   "conditions": null,
+   "values": null,
+   "cookies": [],
+   "sources": [
+    "src-user-artifacts"
+   ],
+   "missing": [
+    "effet / passif",
+    "valeurs",
+    "nom officiel à confirmer"
+   ]
+  },
+  {
+   "id": "running-on-the-snow-field",
+   "nameEn": "Running on the snow field",
+   "nameFr": null,
+   "nameFrStatus": "à fournir",
+   "category": "artefact",
+   "rarity": "épique",
+   "order": 43,
+   "image": "/assets/artifacts/running-on-the-snow-field.png",
+   "passive": null,
+   "conditions": null,
+   "values": null,
+   "cookies": [
+    "gingerbrave"
+   ],
+   "sources": [
+    "src-user-artifacts"
+   ],
+   "missing": [
+    "effet / passif",
+    "valeurs",
+    "nom officiel à confirmer"
+   ]
+  },
+  {
+   "id": "moment-of-awakening",
+   "nameEn": "Moment of awakening",
+   "nameFr": null,
+   "nameFrStatus": "à fournir",
+   "category": "artefact",
+   "rarity": "épique",
+   "order": 44,
+   "image": "/assets/artifacts/moment-of-awakening.png",
+   "passive": null,
+   "conditions": null,
+   "values": null,
+   "cookies": [],
+   "sources": [
+    "src-user-artifacts"
+   ],
+   "missing": [
+    "effet / passif",
+    "valeurs",
+    "nom officiel à confirmer"
+   ]
+  },
+  {
+   "id": "secret",
+   "nameEn": "Secret",
+   "nameFr": null,
+   "nameFrStatus": "à fournir",
+   "category": "artefact",
+   "rarity": "épique",
+   "order": 45,
+   "image": "/assets/artifacts/secret.png",
+   "passive": null,
+   "conditions": null,
+   "values": null,
+   "cookies": [],
+   "sources": [
+    "src-user-artifacts"
+   ],
+   "missing": [
+    "effet / passif",
+    "valeurs",
+    "nom officiel à confirmer"
+   ]
+  },
+  {
+   "id": "charging-is-timing",
+   "nameEn": "Charging is timing",
+   "nameFr": null,
+   "nameFrStatus": "à fournir",
+   "category": "artefact",
+   "rarity": "épique",
+   "order": 46,
+   "image": "/assets/artifacts/charging-is-timing.png",
+   "passive": null,
+   "conditions": null,
+   "values": null,
+   "cookies": [],
+   "sources": [
+    "src-user-artifacts"
+   ],
+   "missing": [
+    "effet / passif",
+    "valeurs",
+    "nom officiel à confirmer"
+   ]
+  },
+  {
+   "id": "a-friendly-wish",
+   "nameEn": "A friendly wish",
+   "nameFr": null,
+   "nameFrStatus": "à fournir",
+   "category": "artefact",
+   "rarity": "épique",
+   "order": 47,
+   "image": "/assets/artifacts/a-friendly-wish.png",
+   "passive": null,
+   "conditions": null,
+   "values": null,
+   "cookies": [],
+   "sources": [
+    "src-user-artifacts"
+   ],
+   "missing": [
+    "effet / passif",
+    "valeurs",
+    "nom officiel à confirmer"
+   ]
+  },
+  {
+   "id": "one-day-with-a-mistake",
+   "nameEn": "One day with a mistake",
+   "nameFr": null,
+   "nameFrStatus": "à fournir",
+   "category": "artefact",
+   "rarity": "épique",
+   "order": 48,
+   "image": "/assets/artifacts/one-day-with-a-mistake.png",
+   "passive": null,
+   "conditions": null,
+   "values": null,
+   "cookies": [],
+   "sources": [
+    "src-user-artifacts"
+   ],
+   "missing": [
+    "effet / passif",
+    "valeurs",
+    "nom officiel à confirmer"
+   ]
+  },
+  {
+   "id": "splendid-appearance",
+   "nameEn": "Splendid appearance",
+   "nameFr": null,
+   "nameFrStatus": "à fournir",
+   "category": "artefact",
+   "rarity": "épique",
+   "order": 49,
+   "image": "/assets/artifacts/splendid-appearance.png",
+   "passive": null,
+   "conditions": null,
+   "values": null,
+   "cookies": [],
+   "sources": [
+    "src-user-artifacts"
+   ],
+   "missing": [
+    "effet / passif",
+    "valeurs",
+    "nom officiel à confirmer"
+   ]
+  },
+  {
+   "id": "jewelry",
+   "nameEn": "Jewelry",
+   "nameFr": null,
+   "nameFrStatus": "à fournir",
+   "category": "artefact",
+   "rarity": "épique",
+   "order": 50,
+   "image": "/assets/artifacts/jewelry.png",
+   "passive": null,
+   "conditions": null,
+   "values": null,
+   "cookies": [
+    "gingerbrave"
+   ],
+   "sources": [
+    "src-user-artifacts"
+   ],
+   "missing": [
+    "effet / passif",
+    "valeurs",
+    "nom officiel à confirmer"
+   ]
+  },
+  {
+   "id": "fantasy-mate",
+   "nameEn": "Fantasy mate",
+   "nameFr": null,
+   "nameFrStatus": "à fournir",
+   "category": "artefact",
+   "rarity": "épique",
+   "order": 51,
+   "image": "/assets/artifacts/fantasy-mate.png",
+   "passive": null,
+   "conditions": null,
+   "values": null,
+   "cookies": [],
+   "sources": [
+    "src-user-artifacts"
+   ],
+   "missing": [
+    "effet / passif",
+    "valeurs",
+    "nom officiel à confirmer"
+   ]
+  },
+  {
+   "id": "betrayal",
+   "nameEn": "Betrayal",
+   "nameFr": null,
+   "nameFrStatus": "à fournir",
+   "category": "artefact",
+   "rarity": "épique",
+   "order": 52,
+   "image": "/assets/artifacts/betrayal.png",
+   "passive": null,
+   "conditions": null,
+   "values": null,
+   "cookies": [],
+   "sources": [
+    "src-user-artifacts"
+   ],
+   "missing": [
+    "effet / passif",
+    "valeurs",
+    "nom officiel à confirmer"
+   ]
+  },
+  {
+   "id": "news-that-rain-will-deliver",
+   "nameEn": "News that rain will deliver",
+   "nameFr": null,
+   "nameFrStatus": "à fournir",
+   "category": "artefact",
+   "rarity": "épique",
+   "order": 53,
+   "image": "/assets/artifacts/news-that-rain-will-deliver.png",
+   "passive": null,
+   "conditions": null,
+   "values": null,
+   "cookies": [],
+   "sources": [
+    "src-user-artifacts"
+   ],
+   "missing": [
+    "effet / passif",
+    "valeurs",
+    "nom officiel à confirmer"
+   ]
+  },
+  {
+   "id": "rain-wet-past",
+   "nameEn": "Rain wet past",
+   "nameFr": null,
+   "nameFrStatus": "à fournir",
+   "category": "artefact",
+   "rarity": "épique",
+   "order": 54,
+   "image": "/assets/artifacts/rain-wet-past.png",
+   "passive": null,
+   "conditions": null,
+   "values": null,
+   "cookies": [],
+   "sources": [
+    "src-user-artifacts"
+   ],
+   "missing": [
+    "effet / passif",
+    "valeurs",
+    "nom officiel à confirmer"
+   ]
+  },
+  {
+   "id": "strong-support",
+   "nameEn": "Strong support",
+   "nameFr": null,
+   "nameFrStatus": "à fournir",
+   "category": "artefact",
+   "rarity": "épique",
+   "order": 55,
+   "image": "/assets/artifacts/strong-support.png",
+   "passive": null,
+   "conditions": null,
+   "values": null,
+   "cookies": [],
+   "sources": [
+    "src-user-artifacts"
+   ],
+   "missing": [
+    "effet / passif",
+    "valeurs",
+    "nom officiel à confirmer"
+   ]
+  },
+  {
+   "id": "warmth-in-my-arms",
+   "nameEn": "Warmth in my arms",
+   "nameFr": null,
+   "nameFrStatus": "à fournir",
+   "category": "artefact",
+   "rarity": "épique",
+   "order": 56,
+   "image": "/assets/artifacts/warmth-in-my-arms.png",
+   "passive": null,
+   "conditions": null,
+   "values": null,
+   "cookies": [],
+   "sources": [
+    "src-user-artifacts"
+   ],
+   "missing": [
+    "effet / passif",
+    "valeurs",
+    "nom officiel à confirmer"
+   ]
+  },
+  {
+   "id": "dreamy-rest",
+   "nameEn": "Dreamy rest",
+   "nameFr": null,
+   "nameFrStatus": "à fournir",
+   "category": "artefact",
+   "rarity": "épique",
+   "order": 57,
+   "image": "/assets/artifacts/dreamy-rest.png",
+   "passive": null,
+   "conditions": null,
+   "values": null,
+   "cookies": [],
+   "sources": [
+    "src-user-artifacts"
+   ],
+   "missing": [
+    "effet / passif",
+    "valeurs",
+    "nom officiel à confirmer"
+   ]
+  },
+  {
+   "id": "faint-fluttering-wings",
+   "nameEn": "Faint fluttering wings",
+   "nameFr": null,
+   "nameFrStatus": "à fournir",
+   "category": "artefact",
+   "rarity": "épique",
+   "order": 58,
+   "image": "/assets/artifacts/faint-fluttering-wings.png",
+   "passive": null,
+   "conditions": null,
+   "values": null,
+   "cookies": [],
+   "sources": [
+    "src-user-artifacts"
+   ],
+   "missing": [
+    "effet / passif",
+    "valeurs",
+    "nom officiel à confirmer"
+   ]
+  },
+  {
+   "id": "new-record-achieved",
+   "nameEn": "New record achieved!",
+   "nameFr": null,
+   "nameFrStatus": "à fournir",
+   "category": "artefact",
+   "rarity": "épique",
+   "order": 59,
+   "image": "/assets/artifacts/new-record-achieved.png",
+   "passive": null,
+   "conditions": null,
+   "values": null,
+   "cookies": [],
+   "sources": [
+    "src-user-artifacts"
+   ],
+   "missing": [
+    "effet / passif",
+    "valeurs",
+    "nom officiel à confirmer"
+   ]
+  },
+  {
+   "id": "found-a-cheat-key",
+   "nameEn": "Found a cheat key?",
+   "nameFr": null,
+   "nameFrStatus": "à fournir",
+   "category": "artefact",
+   "rarity": "épique",
+   "order": 60,
+   "image": "/assets/artifacts/found-a-cheat-key.png",
+   "passive": null,
+   "conditions": null,
+   "values": null,
+   "cookies": [],
+   "sources": [
+    "src-user-artifacts"
+   ],
+   "missing": [
+    "effet / passif",
+    "valeurs",
+    "nom officiel à confirmer"
+   ]
+  },
+  {
+   "id": "shadow-of-the-festival",
+   "nameEn": "Shadow of the festival",
+   "nameFr": null,
+   "nameFrStatus": "à fournir",
+   "category": "artefact",
+   "rarity": "épique",
+   "order": 61,
+   "image": "/assets/artifacts/shadow-of-the-festival.png",
+   "passive": null,
+   "conditions": null,
+   "values": null,
+   "cookies": [],
+   "sources": [
+    "src-user-artifacts"
+   ],
+   "missing": [
+    "effet / passif",
+    "valeurs",
+    "nom officiel à confirmer"
+   ]
+  },
+  {
+   "id": "sticky-aftereffects",
+   "nameEn": "Sticky aftereffects",
+   "nameFr": null,
+   "nameFrStatus": "à fournir",
+   "category": "artefact",
+   "rarity": "épique",
+   "order": 62,
+   "image": "/assets/artifacts/sticky-aftereffects.png",
+   "passive": null,
+   "conditions": null,
+   "values": null,
+   "cookies": [],
+   "sources": [
+    "src-user-artifacts"
+   ],
+   "missing": [
+    "effet / passif",
+    "valeurs",
+    "nom officiel à confirmer"
+   ]
+  },
+  {
+   "id": "perfect-today-too",
+   "nameEn": "Perfect today too!",
+   "nameFr": null,
+   "nameFrStatus": "à fournir",
+   "category": "artefact",
+   "rarity": "épique",
+   "order": 63,
+   "image": "/assets/artifacts/perfect-today-too.png",
+   "passive": null,
+   "conditions": null,
+   "values": null,
+   "cookies": [],
+   "sources": [
+    "src-user-artifacts"
+   ],
+   "missing": [
+    "effet / passif",
+    "valeurs",
+    "nom officiel à confirmer"
+   ]
+  },
+  {
+   "id": "to-the-other-side-of-the-dream",
+   "nameEn": "To the other side of the dream~",
+   "nameFr": null,
+   "nameFrStatus": "à fournir",
+   "category": "artefact",
+   "rarity": "épique",
+   "order": 64,
+   "image": null,
+   "passive": null,
+   "conditions": null,
+   "values": null,
+   "cookies": [],
+   "sources": [
+    "src-user-artifacts"
+   ],
+   "missing": [
+    "effet / passif",
+    "valeurs",
+    "nom officiel à confirmer",
+    "illustration (« image à venir » sur la source)"
+   ]
+  },
+  {
+   "id": "journey-of-a-lonely-star",
+   "nameEn": "Journey of a lonely star",
+   "nameFr": null,
+   "nameFrStatus": "à fournir",
+   "category": "artefact",
+   "rarity": "épique",
+   "order": 65,
+   "image": null,
+   "passive": null,
+   "conditions": null,
+   "values": null,
+   "cookies": [],
+   "sources": [
+    "src-user-artifacts"
+   ],
+   "missing": [
+    "effet / passif",
+    "valeurs",
+    "nom officiel à confirmer",
+    "illustration (« image à venir » sur la source)"
+   ]
+  },
+  {
+   "id": "direction-of-the-treasure",
+   "nameEn": "Direction of the treasure",
+   "nameFr": null,
+   "nameFrStatus": "à fournir",
+   "category": "artefact",
+   "rarity": "épique",
+   "order": 66,
+   "image": null,
+   "passive": null,
+   "conditions": null,
+   "values": null,
+   "cookies": [],
+   "sources": [
+    "src-user-artifacts"
+   ],
+   "missing": [
+    "effet / passif",
+    "valeurs",
+    "nom officiel à confirmer",
+    "illustration (« image à venir » sur la source)"
+   ]
+  },
+  {
+   "id": "find-the-truth",
+   "nameEn": "Find the truth",
+   "nameFr": null,
+   "nameFrStatus": "à fournir",
+   "category": "artefact",
+   "rarity": "épique",
+   "order": 67,
+   "image": null,
+   "passive": null,
+   "conditions": null,
+   "values": null,
+   "cookies": [],
+   "sources": [
+    "src-user-artifacts"
+   ],
+   "missing": [
+    "effet / passif",
+    "valeurs",
+    "nom officiel à confirmer",
+    "illustration (« image à venir » sur la source)"
+   ]
+  },
+  {
+   "id": "a-strange-prescription",
+   "nameEn": "A strange prescription",
+   "nameFr": null,
+   "nameFrStatus": "à fournir",
+   "category": "artefact",
+   "rarity": "épique",
+   "order": 68,
+   "image": null,
+   "passive": null,
+   "conditions": null,
+   "values": null,
+   "cookies": [],
+   "sources": [
+    "src-user-artifacts"
+   ],
+   "missing": [
+    "effet / passif",
+    "valeurs",
+    "nom officiel à confirmer",
+    "illustration (« image à venir » sur la source)"
+   ]
+  },
+  {
+   "id": "midnight-stage",
+   "nameEn": "Midnight Stage",
+   "nameFr": null,
+   "nameFrStatus": "à fournir",
+   "category": "artefact",
+   "rarity": "épique",
+   "order": 69,
+   "image": null,
+   "passive": null,
+   "conditions": null,
+   "values": null,
+   "cookies": [],
+   "sources": [
+    "src-user-artifacts"
+   ],
+   "missing": [
+    "effet / passif",
+    "valeurs",
+    "nom officiel à confirmer",
+    "illustration (« image à venir » sur la source)"
+   ]
+  },
+  {
+   "id": "heart-that-continues",
+   "nameEn": "Heart that continues",
+   "nameFr": null,
+   "nameFrStatus": "à fournir",
+   "category": "artefact",
+   "rarity": "légendaire",
+   "order": 70,
+   "image": "/assets/artifacts/heart-that-continues.png",
+   "passive": null,
+   "conditions": null,
+   "values": null,
+   "cookies": [],
+   "sources": [
+    "src-user-artifacts"
+   ],
+   "missing": [
+    "effet / passif",
+    "valeurs",
+    "nom officiel à confirmer"
+   ]
+  },
+  {
+   "id": "never-ending-night-of-death",
+   "nameEn": "Never ending night of death",
+   "nameFr": null,
+   "nameFrStatus": "à fournir",
+   "category": "artefact",
+   "rarity": "légendaire",
+   "order": 71,
+   "image": "/assets/artifacts/never-ending-night-of-death.png",
+   "passive": null,
+   "conditions": null,
+   "values": null,
+   "cookies": [],
+   "sources": [
+    "src-user-artifacts"
+   ],
+   "missing": [
+    "effet / passif",
+    "valeurs",
+    "nom officiel à confirmer"
+   ]
+  },
+  {
+   "id": "the-burning-beginning-of-life",
+   "nameEn": "The burning beginning of life",
+   "nameFr": null,
+   "nameFrStatus": "à fournir",
+   "category": "artefact",
+   "rarity": "légendaire",
+   "order": 72,
+   "image": "/assets/artifacts/the-burning-beginning-of-life.png",
+   "passive": null,
+   "conditions": null,
+   "values": null,
+   "cookies": [],
+   "sources": [
+    "src-user-artifacts"
+   ],
+   "missing": [
+    "effet / passif",
+    "valeurs",
+    "nom officiel à confirmer"
+   ]
+  },
+  {
+   "id": "moonlight-flows-quietly",
+   "nameEn": "Moonlight flows quietly",
+   "nameFr": null,
+   "nameFrStatus": "à fournir",
+   "category": "artefact",
+   "rarity": "légendaire",
+   "order": 73,
+   "image": "/assets/artifacts/moonlight-flows-quietly.png",
+   "passive": null,
+   "conditions": null,
+   "values": null,
+   "cookies": [
+    "moonlight-cookie"
+   ],
+   "sources": [
+    "src-user-artifacts"
+   ],
+   "missing": [
+    "effet / passif",
+    "valeurs",
+    "nom officiel à confirmer"
+   ],
+   "signatureOf": "moonlight-cookie"
+  },
+  {
+   "id": "the-persistent-gaze-of-the-plague",
+   "nameEn": "The persistent gaze of the plague",
+   "nameFr": null,
+   "nameFrStatus": "à fournir",
+   "category": "artefact",
+   "rarity": "légendaire",
+   "order": 74,
+   "image": null,
+   "passive": null,
+   "conditions": null,
+   "values": null,
+   "cookies": [],
+   "sources": [
+    "src-user-artifacts"
+   ],
+   "missing": [
+    "effet / passif",
+    "valeurs",
+    "nom officiel à confirmer",
+    "illustration (« image à venir » sur la source)"
+   ]
+  }
+ ],
+ "equipment": [
+  {
+   "id": "aromatic-flower-teaspoon",
+   "nameEn": "Aromatic Flower Teaspoon",
+   "nameFr": null,
+   "nameFrStatus": "à fournir",
+   "category": "arme unique",
+   "signatureOf": "chamomile-cookie",
+   "effect": null,
+   "sources": [
+    "src-wiki-chamomile"
+   ],
+   "missing": [
+    "effet",
+    "image"
+   ],
+   "note": "Une arme unique est offerte à l'affection niv. 7 (source Boarding Log). Probablement la même arme que « Fragrant Flower Teaspoon » (variante de traduction) : à confirmer.",
+   "aliases": [
+    "Fragrant Flower Teaspoon"
+   ]
+  }
+ ],
+ "sets": [
+  {
+   "id": "pure-white-priest-set",
+   "nameEn": "Pure White Priest Set",
+   "nameFr": null,
+   "nameFrStatus": "à fournir",
+   "category": "set d'équipement",
+   "effect": null,
+   "image": null,
+   "sources": [
+    "src-user-namu"
+   ],
+   "missing": [
+    "effet",
+    "image",
+    "nom officiel à confirmer"
+   ]
+  },
+  {
+   "id": "fire-goblin-set",
+   "nameEn": "Fire goblin set",
+   "nameFr": null,
+   "nameFrStatus": "à fournir",
+   "category": "set d'équipement",
+   "effect": null,
+   "image": null,
+   "sources": [
+    "src-user-namu"
+   ],
+   "missing": [
+    "effet",
+    "image",
+    "nom officiel à confirmer"
+   ]
+  },
+  {
+   "id": "mermaid-of-the-sea-set",
+   "nameEn": "Mermaid of the Sea Set",
+   "nameFr": null,
+   "nameFrStatus": "à fournir",
+   "category": "set d'équipement",
+   "effect": null,
+   "image": null,
+   "sources": [
+    "src-user-namu"
+   ],
+   "missing": [
+    "effet",
+    "image",
+    "nom officiel à confirmer"
+   ]
+  },
+  {
+   "id": "wind-fairy-set",
+   "nameEn": "Wind Fairy Set",
+   "nameFr": null,
+   "nameFrStatus": "à fournir",
+   "category": "set d'équipement",
+   "effect": null,
+   "image": null,
+   "sources": [
+    "src-user-namu"
+   ],
+   "missing": [
+    "effet",
+    "image",
+    "nom officiel à confirmer"
+   ]
+  },
+  {
+   "id": "descendants-of-the-earth-set",
+   "nameEn": "Descendants of the Earth Set",
+   "nameFr": null,
+   "nameFrStatus": "à fournir",
+   "category": "set d'équipement",
+   "effect": null,
+   "image": null,
+   "sources": [
+    "src-user-namu"
+   ],
+   "missing": [
+    "effet",
+    "image",
+    "nom officiel à confirmer"
+   ]
+  },
+  {
+   "id": "sun-knight-set",
+   "nameEn": "Sun Knight Set",
+   "nameFr": null,
+   "nameFrStatus": "à fournir",
+   "category": "set d'équipement",
+   "effect": null,
+   "image": null,
+   "sources": [
+    "src-user-namu"
+   ],
+   "missing": [
+    "effet",
+    "image",
+    "nom officiel à confirmer"
+   ]
+  },
+  {
+   "id": "the-dark-count-set",
+   "nameEn": "The Dark Count Set",
+   "nameFr": null,
+   "nameFrStatus": "à fournir",
+   "category": "set d'équipement",
+   "effect": null,
+   "image": null,
+   "sources": [
+    "src-user-namu"
+   ],
+   "missing": [
+    "effet",
+    "image",
+    "nom officiel à confirmer"
+   ]
+  },
+  {
+   "id": "sweet-sugar-feather-set",
+   "nameEn": "Sweet Sugar Feather Set",
+   "nameFr": null,
+   "nameFrStatus": "à fournir",
+   "category": "set d'équipement",
+   "effect": null,
+   "image": null,
+   "sources": [
+    "src-user-namu"
+   ],
+   "missing": [
+    "effet",
+    "image",
+    "nom officiel à confirmer"
+   ]
+  },
+  {
+   "id": "a-set-of-renowned-herbalists-from-the-east",
+   "nameEn": "A set of renowned herbalists from the East",
+   "nameFr": null,
+   "nameFrStatus": "à fournir",
+   "category": "set d'équipement",
+   "effect": null,
+   "image": null,
+   "sources": [
+    "src-user-namu"
+   ],
+   "missing": [
+    "effet",
+    "image",
+    "nom officiel à confirmer"
+   ]
+  },
+  {
+   "id": "yeti-s-snow-storm-set",
+   "nameEn": "Yeti's Snow Storm Set",
+   "nameFr": null,
+   "nameFrStatus": "à fournir",
+   "category": "set d'équipement",
+   "effect": null,
+   "image": null,
+   "sources": [
+    "src-user-namu"
+   ],
+   "missing": [
+    "effet",
+    "image",
+    "nom officiel à confirmer"
+   ]
+  },
+  {
+   "id": "legendary-ghost-pirate-set",
+   "nameEn": "Legendary Ghost Pirate Set",
+   "nameFr": null,
+   "nameFrStatus": "à fournir",
+   "category": "set d'équipement",
+   "effect": null,
+   "image": null,
+   "sources": [
+    "src-user-namu"
+   ],
+   "missing": [
+    "effet",
+    "image",
+    "nom officiel à confirmer"
+   ]
+  },
+  {
+   "id": "unknown-wanderer-set",
+   "nameEn": "Unknown Wanderer Set",
+   "nameFr": null,
+   "nameFrStatus": "à fournir",
+   "category": "set d'équipement",
+   "effect": null,
+   "image": null,
+   "sources": [
+    "src-user-namu"
+   ],
+   "missing": [
+    "effet",
+    "image",
+    "nom officiel à confirmer"
+   ]
+  },
+  {
+   "id": "meteor-shower-feast-set",
+   "nameEn": "Meteor Shower Feast Set",
+   "nameFr": null,
+   "nameFrStatus": "à fournir",
+   "category": "set d'équipement",
+   "effect": null,
+   "image": null,
+   "sources": [
+    "src-user-namu"
+   ],
+   "missing": [
+    "effet",
+    "image",
+    "nom officiel à confirmer"
+   ]
+  },
+  {
+   "id": "golden-robe-set",
+   "nameEn": "Golden robe set",
+   "nameFr": null,
+   "nameFrStatus": "à fournir",
+   "category": "set d'équipement",
+   "effect": null,
+   "image": null,
+   "sources": [
+    "src-user-namu"
+   ],
+   "missing": [
+    "effet",
+    "image",
+    "nom officiel à confirmer"
+   ]
+  },
+  {
+   "id": "eternal-archmage-set",
+   "nameEn": "Eternal Archmage Set",
+   "nameFr": null,
+   "nameFrStatus": "à fournir",
+   "category": "set d'équipement",
+   "effect": null,
+   "image": null,
+   "sources": [
+    "src-user-namu"
+   ],
+   "missing": [
+    "effet",
+    "image",
+    "nom officiel à confirmer"
+   ]
+  },
+  {
+   "id": "suspicious-hunter-set",
+   "nameEn": "Suspicious Hunter Set",
+   "nameFr": null,
+   "nameFrStatus": "à fournir",
+   "category": "set d'équipement",
+   "effect": null,
+   "image": null,
+   "sources": [
+    "src-user-namu"
+   ],
+   "missing": [
+    "effet",
+    "image",
+    "nom officiel à confirmer"
+   ]
+  },
+  {
+   "id": "time-management-bureau-uniform-set",
+   "nameEn": "Time Management Bureau Uniform Set",
+   "nameFr": null,
+   "nameFrStatus": "à fournir",
+   "category": "set d'équipement",
+   "effect": null,
+   "image": null,
+   "sources": [
+    "src-user-namu"
+   ],
+   "missing": [
+    "effet",
+    "image",
+    "nom officiel à confirmer"
+   ]
+  },
+  {
+   "id": "forgotten-hero-s-suit-set",
+   "nameEn": "Forgotten Hero's Suit Set",
+   "nameFr": null,
+   "nameFrStatus": "à fournir",
+   "category": "set d'équipement",
+   "effect": null,
+   "image": null,
+   "sources": [
+    "src-user-namu"
+   ],
+   "missing": [
+    "effet",
+    "image",
+    "nom officiel à confirmer"
+   ]
+  },
+  {
+   "id": "a-set-of-a-world-of-mysterious-memories",
+   "nameEn": "A set of a world of mysterious memories",
+   "nameFr": null,
+   "nameFrStatus": "à fournir",
+   "category": "set d'équipement",
+   "effect": null,
+   "image": null,
+   "sources": [
+    "src-user-namu"
+   ],
+   "missing": [
+    "effet",
+    "image",
+    "nom officiel à confirmer"
+   ]
+  }
+ ],
+ "weapons": [
+  {
+   "id": "brave-candy-cane",
+   "nameEn": "Brave Candy Cane",
+   "nameFr": null,
+   "nameFrStatus": "à fournir",
+   "category": "arme",
+   "effect": null,
+   "image": null,
+   "sources": [
+    "src-user-namu"
+   ],
+   "missing": [
+    "effet",
+    "image",
+    "nom officiel à confirmer"
+   ]
+  },
+  {
+   "id": "ripe-cherry-bomb",
+   "nameEn": "Ripe Cherry Bomb",
+   "nameFr": null,
+   "nameFrStatus": "à fournir",
+   "category": "arme",
+   "effect": null,
+   "image": null,
+   "sources": [
+    "src-user-namu"
+   ],
+   "missing": [
+    "effet",
+    "image",
+    "nom officiel à confirmer"
+   ]
+  },
+  {
+   "id": "angel-wand-full-of-starlight",
+   "nameEn": "Angel Wand Full of Starlight",
+   "nameFr": null,
+   "nameFrStatus": "à fournir",
+   "category": "arme",
+   "effect": null,
+   "image": null,
+   "sources": [
+    "src-user-namu"
+   ],
+   "missing": [
+    "effet",
+    "image",
+    "nom officiel à confirmer"
+   ]
+  },
+  {
+   "id": "swift-ninja-shuriken",
+   "nameEn": "Swift Ninja Shuriken",
+   "nameFr": null,
+   "nameFrStatus": "à fournir",
+   "category": "arme",
+   "effect": null,
+   "image": null,
+   "sources": [
+    "src-user-namu"
+   ],
+   "missing": [
+    "effet",
+    "image",
+    "nom officiel à confirmer"
+   ]
+  },
+  {
+   "id": "hot-hot-giant-dumbbell",
+   "nameEn": "Hot hot giant dumbbell",
+   "nameFr": null,
+   "nameFrStatus": "à fournir",
+   "category": "arme",
+   "effect": null,
+   "image": null,
+   "sources": [
+    "src-user-namu"
+   ],
+   "missing": [
+    "effet",
+    "image",
+    "nom officiel à confirmer"
+   ]
+  },
+  {
+   "id": "tick-tock-tock-wrench",
+   "nameEn": "Tick tock tock wrench",
+   "nameFr": null,
+   "nameFrStatus": "à fournir",
+   "category": "arme",
+   "effect": null,
+   "image": null,
+   "sources": [
+    "src-user-namu"
+   ],
+   "missing": [
+    "effet",
+    "image",
+    "nom officiel à confirmer"
+   ]
+  },
+  {
+   "id": "werewolf-knuckles",
+   "nameEn": "Werewolf Knuckles",
+   "nameFr": null,
+   "nameFrStatus": "à fournir",
+   "category": "arme",
+   "effect": null,
+   "image": null,
+   "sources": [
+    "src-user-namu"
+   ],
+   "missing": [
+    "effet",
+    "image",
+    "nom officiel à confirmer"
+   ]
+  },
+  {
+   "id": "pistachio-shield-with-a-mission",
+   "nameEn": "Pistachio Shield with a Mission",
+   "nameFr": null,
+   "nameFrStatus": "à fournir",
+   "category": "arme",
+   "effect": null,
+   "image": null,
+   "sources": [
+    "src-user-namu"
+   ],
+   "missing": [
+    "effet",
+    "image",
+    "nom officiel à confirmer"
+   ]
+  },
+  {
+   "id": "suspicious-alchemy-flask",
+   "nameEn": "Suspicious Alchemy Flask",
+   "nameFr": null,
+   "nameFrStatus": "à fournir",
+   "category": "arme",
+   "effect": null,
+   "image": null,
+   "sources": [
+    "src-user-namu"
+   ],
+   "missing": [
+    "effet",
+    "image",
+    "nom officiel à confirmer"
+   ]
+  },
+  {
+   "id": "chewy-bubble-gum-foam",
+   "nameEn": "Chewy bubble gum foam",
+   "nameFr": null,
+   "nameFrStatus": "à fournir",
+   "category": "arme",
+   "effect": null,
+   "image": null,
+   "sources": [
+    "src-user-namu"
+   ],
+   "missing": [
+    "effet",
+    "image",
+    "nom officiel à confirmer"
+   ]
+  },
+  {
+   "id": "eagle-eagle-octagonal-hammer",
+   "nameEn": "Eagle Eagle Octagonal Hammer",
+   "nameFr": null,
+   "nameFrStatus": "à fournir",
+   "category": "arme",
+   "effect": null,
+   "image": null,
+   "sources": [
+    "src-user-namu"
+   ],
+   "missing": [
+    "effet",
+    "image",
+    "nom officiel à confirmer"
+   ]
+  },
+  {
+   "id": "rock-and-roll-electric-guitar",
+   "nameEn": "Rock and Roll! Electric Guitar",
+   "nameFr": null,
+   "nameFrStatus": "à fournir",
+   "category": "arme",
+   "effect": null,
+   "image": null,
+   "sources": [
+    "src-user-namu"
+   ],
+   "missing": [
+    "effet",
+    "image",
+    "nom officiel à confirmer"
+   ]
+  },
+  {
+   "id": "triple-hot-pepper-gauntlet",
+   "nameEn": "Triple Hot! Pepper Gauntlet",
+   "nameFr": null,
+   "nameFrStatus": "à fournir",
+   "category": "arme",
+   "effect": null,
+   "image": null,
+   "sources": [
+    "src-user-namu"
+   ],
+   "missing": [
+    "effet",
+    "image",
+    "nom officiel à confirmer"
+   ]
+  },
+  {
+   "id": "bitter-rye-double-pistol",
+   "nameEn": "Bitter Rye Double Pistol",
+   "nameFr": null,
+   "nameFrStatus": "à fournir",
+   "category": "arme",
+   "effect": null,
+   "image": null,
+   "sources": [
+    "src-user-namu"
+   ],
+   "missing": [
+    "effet",
+    "image",
+    "nom officiel à confirmer"
+   ]
+  },
+  {
+   "id": "cool-soda-rapier",
+   "nameEn": "Cool Soda Rapier",
+   "nameFr": null,
+   "nameFrStatus": "à fournir",
+   "category": "arme",
+   "effect": null,
+   "image": null,
+   "sources": [
+    "src-user-namu"
+   ],
+   "missing": [
+    "effet",
+    "image",
+    "nom officiel à confirmer"
+   ]
+  },
+  {
+   "id": "spicy-chili-dagger",
+   "nameEn": "Spicy Chili Dagger",
+   "nameFr": null,
+   "nameFrStatus": "à fournir",
+   "category": "arme",
+   "effect": null,
+   "image": null,
+   "sources": [
+    "src-user-namu"
+   ],
+   "missing": [
+    "effet",
+    "image",
+    "nom officiel à confirmer"
+   ]
+  },
+  {
+   "id": "forbidden-strawberry-jam-magic-sword",
+   "nameEn": "Forbidden Strawberry Jam Magic Sword",
+   "nameFr": null,
+   "nameFrStatus": "à fournir",
+   "category": "arme",
+   "effect": null,
+   "image": null,
+   "sources": [
+    "src-user-namu"
+   ],
+   "missing": [
+    "effet",
+    "image",
+    "nom officiel à confirmer"
+   ]
+  },
+  {
+   "id": "special-magic-candy-wand",
+   "nameEn": "Special Magic Candy Wand",
+   "nameFr": null,
+   "nameFrStatus": "à fournir",
+   "category": "arme",
+   "effect": null,
+   "image": null,
+   "sources": [
+    "src-user-namu"
+   ],
+   "missing": [
+    "effet",
+    "image",
+    "nom officiel à confirmer"
+   ]
+  },
+  {
+   "id": "hard-plantain-boomerang",
+   "nameEn": "Hard Plantain Boomerang",
+   "nameFr": null,
+   "nameFrStatus": "à fournir",
+   "category": "arme",
+   "effect": null,
+   "image": null,
+   "sources": [
+    "src-user-namu"
+   ],
+   "missing": [
+    "effet",
+    "image",
+    "nom officiel à confirmer"
+   ]
+  },
+  {
+   "id": "fragrant-flower-teaspoon",
+   "nameEn": "Fragrant Flower Teaspoon",
+   "nameFr": null,
+   "nameFrStatus": "à fournir",
+   "category": "arme",
+   "effect": null,
+   "image": null,
+   "sources": [
+    "src-user-namu"
+   ],
+   "missing": [
+    "effet",
+    "image",
+    "nom officiel à confirmer"
+   ]
+  },
+  {
+   "id": "spiky-spiky-durian-bazooka",
+   "nameEn": "Spiky Spiky Durian Bazooka",
+   "nameFr": null,
+   "nameFrStatus": "à fournir",
+   "category": "arme",
+   "effect": null,
+   "image": null,
+   "sources": [
+    "src-user-namu"
+   ],
+   "missing": [
+    "effet",
+    "image",
+    "nom officiel à confirmer"
+   ]
+  },
+  {
+   "id": "lightning-lemonbow",
+   "nameEn": "Lightning Lemonbow",
+   "nameFr": null,
+   "nameFrStatus": "à fournir",
+   "category": "arme",
+   "effect": null,
+   "image": null,
+   "sources": [
+    "src-user-namu"
+   ],
+   "missing": [
+    "effet",
+    "image",
+    "nom officiel à confirmer"
+   ]
+  },
+  {
+   "id": "mystic-colabi-ring",
+   "nameEn": "Mystic Colabi Ring",
+   "nameFr": null,
+   "nameFrStatus": "à fournir",
+   "category": "arme",
+   "effect": null,
+   "image": null,
+   "sources": [
+    "src-user-namu"
+   ],
+   "missing": [
+    "effet",
+    "image",
+    "nom officiel à confirmer"
+   ]
+  },
+  {
+   "id": "spooky-blackberry-candle",
+   "nameEn": "Spooky Blackberry Candle",
+   "nameFr": null,
+   "nameFrStatus": "à fournir",
+   "category": "arme",
+   "effect": null,
+   "image": null,
+   "sources": [
+    "src-user-namu"
+   ],
+   "missing": [
+    "effet",
+    "image",
+    "nom officiel à confirmer"
+   ]
+  },
+  {
+   "id": "jangle-jangle-al-candy-seokjang",
+   "nameEn": "Jangle Jangle Al Candy Seokjang",
+   "nameFr": null,
+   "nameFrStatus": "à fournir",
+   "category": "arme",
+   "effect": null,
+   "image": null,
+   "sources": [
+    "src-user-namu"
+   ],
+   "missing": [
+    "effet",
+    "image",
+    "nom officiel à confirmer"
+   ]
+  },
+  {
+   "id": "blazing-pepper-crossbow",
+   "nameEn": "Blazing Pepper Crossbow",
+   "nameFr": null,
+   "nameFrStatus": "à fournir",
+   "category": "arme",
+   "effect": null,
+   "image": null,
+   "sources": [
+    "src-user-namu"
+   ],
+   "missing": [
+    "effet",
+    "image",
+    "nom officiel à confirmer"
+   ]
+  },
+  {
+   "id": "jiririt-lemon-candy-cube",
+   "nameEn": "Jiririt Lemon Candy Cube",
+   "nameFr": null,
+   "nameFrStatus": "à fournir",
+   "category": "arme",
+   "effect": null,
+   "image": null,
+   "sources": [
+    "src-user-namu"
+   ],
+   "missing": [
+    "effet",
+    "image",
+    "nom officiel à confirmer"
+   ]
+  },
+  {
+   "id": "giant-basil-pesto-hammer",
+   "nameEn": "Giant basil pesto hammer",
+   "nameFr": null,
+   "nameFrStatus": "à fournir",
+   "category": "arme",
+   "effect": null,
+   "image": null,
+   "sources": [
+    "src-user-namu"
+   ],
+   "missing": [
+    "effet",
+    "image",
+    "nom officiel à confirmer"
+   ]
+  },
+  {
+   "id": "glowing-snow-wand",
+   "nameEn": "glowing snow wand",
+   "nameFr": null,
+   "nameFrStatus": "à fournir",
+   "category": "arme",
+   "effect": null,
+   "image": null,
+   "sources": [
+    "src-user-namu"
+   ],
+   "missing": [
+    "effet",
+    "image",
+    "nom officiel à confirmer"
+   ]
+  },
+  {
+   "id": "fragrant-peach",
+   "nameEn": "Fragrant peach",
+   "nameFr": null,
+   "nameFrStatus": "à fournir",
+   "category": "arme",
+   "effect": null,
+   "image": null,
+   "sources": [
+    "src-user-namu"
+   ],
+   "missing": [
+    "effet",
+    "image",
+    "nom officiel à confirmer"
+   ]
+  },
+  {
+   "id": "cold-ice-snowboard",
+   "nameEn": "Cold ice snowboard",
+   "nameFr": null,
+   "nameFrStatus": "à fournir",
+   "category": "arme",
+   "effect": null,
+   "image": null,
+   "sources": [
+    "src-user-namu"
+   ],
+   "missing": [
+    "effet",
+    "image",
+    "nom officiel à confirmer"
+   ]
+  },
+  {
+   "id": "cool-dry-ice-sword",
+   "nameEn": "Cool dry ice sword",
+   "nameFr": null,
+   "nameFrStatus": "à fournir",
+   "category": "arme",
+   "effect": null,
+   "image": null,
+   "sources": [
+    "src-user-namu"
+   ],
+   "missing": [
+    "effet",
+    "image",
+    "nom officiel à confirmer"
+   ]
+  },
+  {
+   "id": "sweet-honey-dipper",
+   "nameEn": "Sweet Honey Dipper",
+   "nameFr": null,
+   "nameFrStatus": "à fournir",
+   "category": "arme",
+   "effect": null,
+   "image": null,
+   "sources": [
+    "src-user-namu"
+   ],
+   "missing": [
+    "effet",
+    "image",
+    "nom officiel à confirmer"
+   ]
+  },
+  {
+   "id": "sophisticated-neon-gauntlet",
+   "nameEn": "Sophisticated Neon Gauntlet",
+   "nameFr": null,
+   "nameFrStatus": "à fournir",
+   "category": "arme",
+   "effect": null,
+   "image": null,
+   "sources": [
+    "src-user-namu"
+   ],
+   "missing": [
+    "effet",
+    "image",
+    "nom officiel à confirmer"
+   ]
+  },
+  {
+   "id": "a-grievous-buds",
+   "nameEn": "A grievous buds",
+   "nameFr": null,
+   "nameFrStatus": "à fournir",
+   "category": "arme",
+   "effect": null,
+   "image": null,
+   "sources": [
+    "src-user-namu"
+   ],
+   "missing": [
+    "effet",
+    "image",
+    "nom officiel à confirmer"
+   ]
+  },
+  {
+   "id": "subtle-strawberry-lantern",
+   "nameEn": "Subtle strawberry lantern",
+   "nameFr": null,
+   "nameFrStatus": "à fournir",
+   "category": "arme",
+   "effect": null,
+   "image": null,
+   "sources": [
+    "src-user-namu"
+   ],
+   "missing": [
+    "effet",
+    "image",
+    "nom officiel à confirmer"
+   ]
+  },
+  {
+   "id": "sonic-dual-blade",
+   "nameEn": "Sonic Dual Blade",
+   "nameFr": null,
+   "nameFrStatus": "à fournir",
+   "category": "arme",
+   "effect": null,
+   "image": null,
+   "sources": [
+    "src-user-namu"
+   ],
+   "missing": [
+    "effet",
+    "image",
+    "nom officiel à confirmer"
+   ]
+  },
+  {
+   "id": "sugar-hammer",
+   "nameEn": "Sugar Hammer",
+   "nameFr": null,
+   "nameFrStatus": "à fournir",
+   "category": "arme",
+   "effect": null,
+   "image": null,
+   "sources": [
+    "src-user-namu"
+   ],
+   "missing": [
+    "effet",
+    "image",
+    "nom officiel à confirmer"
+   ]
+  },
+  {
+   "id": "mega-roong-mega-loti-phone",
+   "nameEn": "Mega Roong Mega Loti Phone",
+   "nameFr": null,
+   "nameFrStatus": "à fournir",
+   "category": "arme",
+   "effect": null,
+   "image": null,
+   "sources": [
+    "src-user-namu"
+   ],
+   "missing": [
+    "effet",
+    "image",
+    "nom officiel à confirmer"
+   ]
+  },
+  {
+   "id": "holy-butter-cross",
+   "nameEn": "Holy Butter Cross",
+   "nameFr": null,
+   "nameFrStatus": "à fournir",
+   "category": "arme",
+   "effect": null,
+   "image": null,
+   "sources": [
+    "src-user-namu"
+   ],
+   "missing": [
+    "effet",
+    "image",
+    "nom officiel à confirmer"
+   ]
+  },
+  {
+   "id": "bent",
+   "nameEn": "Bent",
+   "nameFr": null,
+   "nameFrStatus": "à fournir",
+   "category": "arme",
+   "effect": null,
+   "image": null,
+   "sources": [
+    "src-user-namu"
+   ],
+   "missing": [
+    "effet",
+    "image",
+    "nom officiel à confirmer"
+   ]
+  },
+  {
+   "id": "the-drop-of-water-is-water-umbrella",
+   "nameEn": "The drop of water is water umbrella",
+   "nameFr": null,
+   "nameFrStatus": "à fournir",
+   "category": "arme",
+   "effect": null,
+   "image": null,
+   "sources": [
+    "src-user-namu"
+   ],
+   "missing": [
+    "effet",
+    "image",
+    "nom officiel à confirmer"
+   ]
+  },
+  {
+   "id": "staff",
+   "nameEn": "Staff",
+   "nameFr": null,
+   "nameFrStatus": "à fournir",
+   "category": "arme",
+   "effect": null,
+   "image": null,
+   "sources": [
+    "src-user-namu"
+   ],
+   "missing": [
+    "effet",
+    "image",
+    "nom officiel à confirmer"
+   ]
+  },
+  {
+   "id": "gauntlets-imbued-with-the-wind",
+   "nameEn": "Gauntlets imbued with the wind",
+   "nameFr": null,
+   "nameFrStatus": "à fournir",
+   "category": "arme",
+   "effect": null,
+   "image": null,
+   "sources": [
+    "src-user-namu"
+   ],
+   "missing": [
+    "effet",
+    "image",
+    "nom officiel à confirmer"
+   ]
+  },
+  {
+   "id": "black-ripe-black-barley-shotgun",
+   "nameEn": "Black Ripe Black Barley Shotgun",
+   "nameFr": null,
+   "nameFrStatus": "à fournir",
+   "category": "arme",
+   "effect": null,
+   "image": null,
+   "sources": [
+    "src-user-namu"
+   ],
+   "missing": [
+    "effet",
+    "image",
+    "nom officiel à confirmer"
+   ]
+  },
+  {
+   "id": "spotted-oblivion-vacuum-cleaner",
+   "nameEn": "Spotted oblivion vacuum cleaner",
+   "nameFr": null,
+   "nameFrStatus": "à fournir",
+   "category": "arme",
+   "effect": null,
+   "image": null,
+   "sources": [
+    "src-user-namu"
+   ],
+   "missing": [
+    "effet",
+    "image",
+    "nom officiel à confirmer"
+   ]
+  },
+  {
+   "id": "sweet-and-bloody-necrocide",
+   "nameEn": "Sweet and bloody necrocide",
+   "nameFr": null,
+   "nameFrStatus": "à fournir",
+   "category": "arme",
+   "effect": null,
+   "image": null,
+   "sources": [
+    "src-user-namu"
+   ],
+   "missing": [
+    "effet",
+    "image",
+    "nom officiel à confirmer"
+   ]
+  },
+  {
+   "id": "precarious-needle-fly",
+   "nameEn": "Precarious needle fly",
+   "nameFr": null,
+   "nameFrStatus": "à fournir",
+   "category": "arme",
+   "effect": null,
+   "image": null,
+   "sources": [
+    "src-user-namu"
+   ],
+   "missing": [
+    "effet",
+    "image",
+    "nom officiel à confirmer"
+   ]
+  },
+  {
+   "id": "colorful-berry-shine-sword",
+   "nameEn": "Colorful Berry Shine Sword",
+   "nameFr": null,
+   "nameFrStatus": "à fournir",
+   "category": "arme",
+   "effect": null,
+   "image": null,
+   "sources": [
+    "src-user-namu"
+   ],
+   "missing": [
+    "effet",
+    "image",
+    "nom officiel à confirmer"
+   ]
+  },
+  {
+   "id": "dazzling-meow-tablet",
+   "nameEn": "Dazzling Meow Tablet",
+   "nameFr": null,
+   "nameFrStatus": "à fournir",
+   "category": "arme",
+   "effect": null,
+   "image": null,
+   "sources": [
+    "src-user-namu"
+   ],
+   "missing": [
+    "effet",
+    "image",
+    "nom officiel à confirmer"
+   ]
+  },
+  {
+   "id": "blooming-passion-line",
+   "nameEn": "Blooming passion line",
+   "nameFr": null,
+   "nameFrStatus": "à fournir",
+   "category": "arme",
+   "effect": null,
+   "image": null,
+   "sources": [
+    "src-user-namu"
+   ],
+   "missing": [
+    "effet",
+    "image",
+    "nom officiel à confirmer"
+   ]
+  },
+  {
+   "id": "heart-chain-reached-the-peak",
+   "nameEn": "Heart chain reached the peak",
+   "nameFr": null,
+   "nameFrStatus": "à fournir",
+   "category": "arme",
+   "effect": null,
+   "image": null,
+   "sources": [
+    "src-user-namu"
+   ],
+   "missing": [
+    "effet",
+    "image",
+    "nom officiel à confirmer"
+   ]
+  },
+  {
+   "id": "bubbly-cherry-carbonated-double-sword",
+   "nameEn": "Bubbly cherry carbonated double sword",
+   "nameFr": null,
+   "nameFrStatus": "à fournir",
+   "category": "arme",
+   "effect": null,
+   "image": null,
+   "sources": [
+    "src-user-namu"
+   ],
+   "missing": [
+    "effet",
+    "image",
+    "nom officiel à confirmer"
+   ]
+  },
+  {
+   "id": "elegant-book-of-royal-crimea",
+   "nameEn": "Elegant Book of Royal Crimea",
+   "nameFr": null,
+   "nameFrStatus": "à fournir",
+   "category": "arme",
+   "effect": null,
+   "image": null,
+   "sources": [
+    "src-user-namu"
+   ],
+   "missing": [
+    "effet",
+    "image",
+    "nom officiel à confirmer"
+   ]
+  },
+  {
+   "id": "a-dream-wand-that-opens-illusions",
+   "nameEn": "A dream wand that opens illusions",
+   "nameFr": null,
+   "nameFrStatus": "à fournir",
+   "category": "arme",
+   "effect": null,
+   "image": null,
+   "sources": [
+    "src-user-namu"
+   ],
+   "missing": [
+    "effet",
+    "image",
+    "nom officiel à confirmer"
+   ]
+  },
+  {
+   "id": "flowing-milky-way-vuvuzela",
+   "nameEn": "Flowing Milky Way Vuvuzela",
+   "nameFr": null,
+   "nameFrStatus": "à fournir",
+   "category": "arme",
+   "effect": null,
+   "image": null,
+   "sources": [
+    "src-user-namu"
+   ],
+   "missing": [
+    "effet",
+    "image",
+    "nom officiel à confirmer"
+   ]
+  },
+  {
+   "id": "orbiting-starlight",
+   "nameEn": "Orbiting Starlight",
+   "nameFr": null,
+   "nameFrStatus": "à fournir",
+   "category": "arme",
+   "effect": null,
+   "image": null,
+   "sources": [
+    "src-user-namu"
+   ],
+   "missing": [
+    "effet",
+    "image",
+    "nom officiel à confirmer"
+   ]
+  },
+  {
+   "id": "exhilarating-fruit-gunblade",
+   "nameEn": "Exhilarating Fruit Gunblade",
+   "nameFr": null,
+   "nameFrStatus": "à fournir",
+   "category": "arme",
+   "effect": null,
+   "image": null,
+   "sources": [
+    "src-user-namu"
+   ],
+   "missing": [
+    "effet",
+    "image",
+    "nom officiel à confirmer"
+   ]
+  },
+  {
+   "id": "meticulous-miscarriage",
+   "nameEn": "Meticulous miscarriage",
+   "nameFr": null,
+   "nameFrStatus": "à fournir",
+   "category": "arme",
+   "effect": null,
+   "image": null,
+   "sources": [
+    "src-user-namu"
+   ],
+   "missing": [
+    "effet",
+    "image",
+    "nom officiel à confirmer"
+   ]
+  },
+  {
+   "id": "ruthless-oversyrup-dose",
+   "nameEn": "Ruthless oversyrup dose",
+   "nameFr": null,
+   "nameFrStatus": "à fournir",
+   "category": "arme",
+   "effect": null,
+   "image": null,
+   "sources": [
+    "src-user-namu"
+   ],
+   "missing": [
+    "effet",
+    "image",
+    "nom officiel à confirmer"
+   ]
+  },
+  {
+   "id": "sticky-vinegar-armor",
+   "nameEn": "Sticky Vinegar Armor",
+   "nameFr": null,
+   "nameFrStatus": "à fournir",
+   "category": "arme",
+   "effect": null,
+   "image": null,
+   "sources": [
+    "src-user-namu"
+   ],
+   "missing": [
+    "effet",
+    "image",
+    "nom officiel à confirmer"
+   ]
+  },
+  {
+   "id": "sweet-and-bittersweet-diva-mike",
+   "nameEn": "Sweet and bittersweet Diva Mike",
+   "nameFr": null,
+   "nameFrStatus": "à fournir",
+   "category": "arme",
+   "effect": null,
+   "image": null,
+   "sources": [
+    "src-user-namu"
+   ],
+   "missing": [
+    "effet",
+    "image",
+    "nom officiel à confirmer"
+   ]
+  }
+ ],
+ "seasonites": [
+  {
+   "id": "sea-1",
+   "number": 1,
+   "nameEn": "Pepper Ruby: Trusty Breeder",
+   "nameFr": null,
+   "nameFrStatus": "à fournir",
+   "nameStatus": null,
+   "category": "Seasonite",
+   "color": "rouge",
+   "symbol": "A1",
+   "rarity": "super épique",
+   "image": "/assets/seasonites/sea-1.png",
+   "square": true,
+   "effect": {
+    "nameEn": "Trusty Breeder",
+    "triggerEn": "Summoning grants the Trusty Breeder effect",
+    "textEn": "Trusty Breeder: Elemental Burst damage +75%, Elemental Damage of nearby allies +15% (Duration: 30 sec)",
+    "triggerFr": "Invoquer donne l'effet Trusty Breeder",
+    "textFr": "Trusty Breeder : dégâts d'éclatement élémentaire +75 %, dégâts élémentaires des alliés proches +15 % (durée 30 s)"
+   },
+   "cookies": [],
+   "note": null,
+   "sources": [
+    "src-user-seasonites"
+   ],
+   "missing": [],
+   "effectId": "eff-3",
+   "stone": "Pepper Ruby",
+   "secondary": {
+    "en": [
+     "Basic Attack damage +15%",
+     "Basic Attack damage +15%",
+     "CRIT Damage +25%"
+    ],
+    "fr": [
+     "Dégâts de l'attaque de base +15 %",
+     "Dégâts de l'attaque de base +15 %",
+     "Dégâts critiques +25 %"
+    ]
+   }
+  },
+  {
+   "id": "sea-2",
+   "number": 2,
+   "nameEn": "Pepper Ruby: Fierce Vanguard",
+   "nameFr": null,
+   "nameFrStatus": "à fournir",
+   "nameStatus": null,
+   "category": "Seasonite",
+   "color": "rouge",
+   "symbol": "R1",
+   "rarity": "super épique",
+   "image": "/assets/seasonites/sea-2.png",
+   "square": true,
+   "effect": {
+    "nameEn": "Fierce Vanguard",
+    "triggerEn": "Hits with the Passive Skill grant the Fierce Vanguard effect",
+    "textEn": "Fierce Vanguard: Passive Skill damage +6%, All Elemental damage +6% (Duration: 20 sec, Stacks up to 5)",
+    "triggerFr": "Les coups portés avec la compétence passive donnent l'effet Fierce Vanguard",
+    "textFr": "Fierce Vanguard : dégâts de la compétence passive +6 %, tous les dégâts élémentaires +6 % (durée 20 s, cumul jusqu'à 5)"
+   },
+   "cookies": [],
+   "note": null,
+   "sources": [
+    "src-user-seasonites"
+   ],
+   "missing": [],
+   "effectId": "eff-1",
+   "stone": "Pepper Ruby",
+   "secondary": {
+    "en": [
+     "Basic Attack damage +15%",
+     "Basic Attack damage +15%",
+     "CRIT Damage +25%"
+    ],
+    "fr": [
+     "Dégâts de l'attaque de base +15 %",
+     "Dégâts de l'attaque de base +15 %",
+     "Dégâts critiques +25 %"
+    ]
+   }
+  },
+  {
+   "id": "sea-3",
+   "number": 3,
+   "nameEn": "Pepper Ruby: Unstoppable Growth",
+   "nameFr": null,
+   "nameFrStatus": "à fournir",
+   "nameStatus": null,
+   "category": "Seasonite",
+   "color": "rouge",
+   "symbol": "R2",
+   "rarity": "super épique",
+   "image": "/assets/seasonites/sea-3.png",
+   "square": true,
+   "effect": {
+    "nameEn": "Unstoppable Growth",
+    "triggerEn": "Using the Ultimate grants the Unstoppable Growth effect",
+    "textEn": "Unstoppable Growth: All Skill damage +25% (Duration: 30 sec)",
+    "triggerFr": "Utiliser l'ultime donne l'effet Unstoppable Growth",
+    "textFr": "Unstoppable Growth : dégâts de toutes les compétences +25 % (durée 30 s)"
+   },
+   "cookies": [],
+   "note": null,
+   "sources": [
+    "src-user-seasonites"
+   ],
+   "missing": [],
+   "effectId": "eff-2",
+   "stone": "Pepper Ruby",
+   "secondary": {
+    "en": [
+     "Basic Attack damage +15%",
+     "Basic Attack damage +15%",
+     "CRIT Damage +25%"
+    ],
+    "fr": [
+     "Dégâts de l'attaque de base +15 %",
+     "Dégâts de l'attaque de base +15 %",
+     "Dégâts critiques +25 %"
+    ]
+   }
+  },
+  {
+   "id": "sea-4",
+   "number": 4,
+   "nameEn": "Pepper Ruby: Spiritualist's Efforts",
+   "nameFr": null,
+   "nameFrStatus": "à fournir",
+   "nameStatus": null,
+   "category": "Seasonite",
+   "color": "rouge",
+   "symbol": "A2",
+   "rarity": "super épique",
+   "image": "/assets/seasonites/sea-4.png",
+   "square": true,
+   "effect": {
+    "nameEn": "Spiritualist's Efforts",
+    "triggerEn": "Elemental Bursts from the equipped Cookie's Elemental Tags grant the Spiritualist's Efforts effect to all allies",
+    "textEn": "Spiritualist's Efforts: Movement Speed +10%, Attack Speed +10%, CRIT Damage +50% (Duration: 15 sec)",
+    "triggerFr": "Les éclatements élémentaires issus des tags élémentaires du Cookie équipé donnent l'effet Spiritualist's Efforts à tous les alliés",
+    "textFr": "Spiritualist's Efforts : vitesse de déplacement +10 %, vitesse d'attaque +10 %, dégâts critiques +50 % (durée 15 s)"
+   },
+   "cookies": [],
+   "note": null,
+   "sources": [
+    "src-user-seasonites"
+   ],
+   "missing": [],
+   "effectId": "eff-4",
+   "stone": "Pepper Ruby",
+   "secondary": {
+    "en": [
+     "Basic Attack damage +15%",
+     "Basic Attack damage +15%",
+     "CRIT Damage +25%"
+    ],
+    "fr": [
+     "Dégâts de l'attaque de base +15 %",
+     "Dégâts de l'attaque de base +15 %",
+     "Dégâts critiques +25 %"
+    ]
+   }
+  },
+  {
+   "id": "sea-5",
+   "number": 5,
+   "nameEn": "Pepper Ruby: Solid Fighter",
+   "nameFr": null,
+   "nameFrStatus": "à fournir",
+   "nameStatus": null,
+   "category": "Seasonite",
+   "color": "rouge",
+   "symbol": "A3",
+   "rarity": "super épique",
+   "image": "/assets/seasonites/sea-5.png",
+   "square": true,
+   "effect": {
+    "nameEn": "Solid Fighter",
+    "triggerEn": "Dashing grants the Bad Joints and Powerful effects",
+    "textEn": "Bad Joints: Movement Speed -40% (Duration: 2 sec). Powerful: Special Skill damage +40%, Ultimate Damage +40% (Duration: 10 sec)",
+    "triggerFr": "Esquiver (dash) donne les effets Bad Joints et Powerful",
+    "textFr": "Bad Joints : vitesse de déplacement −40 % (durée 2 s). Powerful : dégâts de la compétence spéciale +40 %, dégâts de l'ultime +40 % (durée 10 s)"
+   },
+   "cookies": [],
+   "note": null,
+   "sources": [
+    "src-user-seasonites"
+   ],
+   "missing": [],
+   "effectId": "eff-5",
+   "stone": "Pepper Ruby",
+   "secondary": {
+    "en": [
+     "Basic Attack damage +15%",
+     "Basic Attack damage +15%",
+     "CRIT Damage +25%"
+    ],
+    "fr": [
+     "Dégâts de l'attaque de base +15 %",
+     "Dégâts de l'attaque de base +15 %",
+     "Dégâts critiques +25 %"
+    ]
+   }
+  },
+  {
+   "id": "sea-6",
+   "number": 6,
+   "nameEn": "Pepper Ruby: Hunter's Instinct",
+   "nameFr": null,
+   "nameFrStatus": "à fournir",
+   "nameStatus": null,
+   "category": "Seasonite",
+   "color": "rouge",
+   "symbol": "A4",
+   "rarity": "super épique",
+   "image": "/assets/seasonites/sea-6.png",
+   "square": true,
+   "effect": {
+    "nameEn": "Hunter's Instinct",
+    "triggerEn": "Defeating an enemy grants the Hunter's Instinct effect",
+    "textEn": "Hunter's Instinct: Attack Speed +5%, Total Damage +5% (Duration: 15 sec, Stacks up to 6)",
+    "triggerFr": "Vaincre un ennemi donne l'effet Hunter's Instinct",
+    "textFr": "Hunter's Instinct : vitesse d'attaque +5 %, dégâts totaux +5 % (durée 15 s, cumul jusqu'à 6)"
+   },
+   "cookies": [],
+   "note": null,
+   "sources": [
+    "src-user-seasonites"
+   ],
+   "missing": [],
+   "effectId": "eff-6",
+   "stone": "Pepper Ruby",
+   "secondary": {
+    "en": [
+     "Basic Attack damage +15%",
+     "Basic Attack damage +15%",
+     "CRIT Damage +25%"
+    ],
+    "fr": [
+     "Dégâts de l'attaque de base +15 %",
+     "Dégâts de l'attaque de base +15 %",
+     "Dégâts critiques +25 %"
+    ]
+   }
+  },
+  {
+   "id": "sea-7",
+   "number": 7,
+   "nameEn": "Pepper Ruby: Great Ruler",
+   "nameFr": null,
+   "nameFrStatus": "à fournir",
+   "nameStatus": null,
+   "category": "Seasonite",
+   "color": "rouge",
+   "symbol": "A5",
+   "rarity": "super épique",
+   "image": "/assets/seasonites/sea-7.png",
+   "square": true,
+   "effect": {
+    "nameEn": "Great Ruler",
+    "triggerEn": "Using the Ultimate grants the Great Ruler effect",
+    "textEn": "Great Ruler: Ultimate damage +60% (Duration: 15 sec, Cooldown: 25 sec)",
+    "triggerFr": "Utiliser l'ultime donne l'effet Great Ruler",
+    "textFr": "Great Ruler : dégâts de l'ultime +60 % (durée 15 s, recharge 25 s)"
+   },
+   "cookies": [],
+   "note": null,
+   "sources": [
+    "src-user-seasonites"
+   ],
+   "missing": [],
+   "effectId": "eff-7",
+   "stone": "Pepper Ruby",
+   "secondary": {
+    "en": [
+     "Basic Attack damage +15%",
+     "Basic Attack damage +15%",
+     "CRIT Damage +25%"
+    ],
+    "fr": [
+     "Dégâts de l'attaque de base +15 %",
+     "Dégâts de l'attaque de base +15 %",
+     "Dégâts critiques +25 %"
+    ]
+   }
+  },
+  {
+   "id": "sea-8",
+   "number": 8,
+   "nameEn": "Pepper Ruby: Unstoppable Raider",
+   "nameFr": null,
+   "nameFrStatus": "à fournir",
+   "nameStatus": null,
+   "category": "Seasonite",
+   "color": "rouge",
+   "symbol": "A6",
+   "rarity": "super épique",
+   "image": "/assets/seasonites/sea-8.png",
+   "square": true,
+   "effect": {
+    "nameEn": "Unstoppable Raider",
+    "triggerEn": "Using the Special Skill grants the Unstoppable Raider effect",
+    "textEn": "Unstoppable Raider: Special Skill damage +45%, Ultimate damage +30% (Duration: 30 sec)",
+    "triggerFr": "Utiliser la compétence spéciale donne l'effet Unstoppable Raider",
+    "textFr": "Unstoppable Raider : dégâts de la compétence spéciale +45 %, dégâts de l'ultime +30 % (durée 30 s)"
+   },
+   "cookies": [],
+   "note": null,
+   "sources": [
+    "src-user-seasonites"
+   ],
+   "missing": [],
+   "effectId": "eff-8",
+   "stone": "Pepper Ruby",
+   "secondary": {
+    "en": [
+     "Basic Attack damage +15%",
+     "Basic Attack damage +15%",
+     "CRIT Damage +25%"
+    ],
+    "fr": [
+     "Dégâts de l'attaque de base +15 %",
+     "Dégâts de l'attaque de base +15 %",
+     "Dégâts critiques +25 %"
+    ]
+   }
+  },
+  {
+   "id": "sea-9",
+   "number": 9,
+   "nameEn": "Pepper Ruby: Honorable Chivalry",
+   "nameFr": null,
+   "nameFrStatus": "à fournir",
+   "nameStatus": null,
+   "category": "Seasonite",
+   "color": "rouge",
+   "symbol": "A7",
+   "rarity": "super épique",
+   "image": "/assets/seasonites/sea-9.png",
+   "square": true,
+   "effect": {
+    "nameEn": "Honorable Chivalry",
+    "triggerEn": "Direct hits with Basic Attacks grant the Honorable Chivalry effect",
+    "textEn": "Honorable Chivalry: Basic Attack damage +45%, Special Skill damage +30% (Duration: 8 sec)",
+    "triggerFr": "Les coups directs d'attaque de base donnent l'effet Honorable Chivalry",
+    "textFr": "Honorable Chivalry : dégâts de l'attaque de base +45 %, dégâts de la compétence spéciale +30 % (durée 8 s)"
+   },
+   "cookies": [],
+   "note": null,
+   "sources": [
+    "src-user-seasonites"
+   ],
+   "missing": [],
+   "effectId": "eff-9",
+   "stone": "Pepper Ruby",
+   "secondary": {
+    "en": [
+     "Basic Attack damage +15%",
+     "Basic Attack damage +15%",
+     "CRIT Damage +25%"
+    ],
+    "fr": [
+     "Dégâts de l'attaque de base +15 %",
+     "Dégâts de l'attaque de base +15 %",
+     "Dégâts critiques +25 %"
+    ]
+   }
+  },
+  {
+   "id": "sea-10",
+   "number": 10,
+   "nameEn": "Pepper Ruby: Charging Chariot",
+   "nameFr": null,
+   "nameFrStatus": "à fournir",
+   "nameStatus": null,
+   "category": "Seasonite",
+   "color": "rouge",
+   "symbol": "A8",
+   "rarity": "super épique",
+   "image": "/assets/seasonites/sea-10.png",
+   "square": true,
+   "cookies": [],
+   "note": "Icône fournie par l'éditeur (capture : tuile assombrie en jeu, éclaircie ici).",
+   "sources": [
+    "src-user-seasonites",
+    "src-user-seasonite-passives"
+   ],
+   "missing": [],
+   "effectId": "eff-10",
+   "effect": {
+    "nameEn": "Charging Chariot",
+    "triggerEn": "Direct hits with all attacks have increased knockback and grant the Charging Chariot effect",
+    "textEn": "Charging Chariot: Attack Speed +12%, Movement Speed +12%, Total Damage +12% (Duration: 4 sec)",
+    "triggerFr": "Les coups directs de toutes les attaques ont un recul accru et donnent l'effet Charging Chariot",
+    "textFr": "Charging Chariot : vitesse d'attaque +12 %, vitesse de déplacement +12 %, dégâts totaux +12 % (durée 4 s)"
+   },
+   "stone": "Pepper Ruby",
+   "secondary": {
+    "en": [
+     "Basic Attack damage +15%",
+     "Basic Attack damage +15%",
+     "CRIT Damage +25%"
+    ],
+    "fr": [
+     "Dégâts de l'attaque de base +15 %",
+     "Dégâts de l'attaque de base +15 %",
+     "Dégâts critiques +25 %"
+    ]
+   }
+  },
+  {
+   "id": "sea-11",
+   "number": 11,
+   "nameEn": "Pepper Ruby: Shining Galaxy",
+   "nameFr": null,
+   "nameFrStatus": "à fournir",
+   "nameStatus": null,
+   "category": "Seasonite",
+   "color": "rouge",
+   "symbol": "A9",
+   "rarity": "super épique",
+   "image": "/assets/seasonites/sea-11.png",
+   "square": true,
+   "effect": {
+    "nameEn": "Shining Galaxy",
+    "triggerEn": "Elemental Bursts from your Elemental Tags grant the Shining Galaxy effect to all allies",
+    "textEn": "Shining Galaxy: Elemental Damage +45%, DEF Penetration +8% (Duration: 15 sec)",
+    "triggerFr": "Les éclatements élémentaires de vos tags élémentaires donnent l'effet Shining Galaxy à tous les alliés",
+    "textFr": "Shining Galaxy : dégâts élémentaires +45 %, pénétration de DEF +8 % (durée 15 s)"
+   },
+   "cookies": [],
+   "note": null,
+   "sources": [
+    "src-user-seasonites"
+   ],
+   "missing": [],
+   "effectId": "eff-11",
+   "stone": "Pepper Ruby",
+   "secondary": {
+    "en": [
+     "Basic Attack damage +15%",
+     "Basic Attack damage +15%",
+     "CRIT Damage +25%"
+    ],
+    "fr": [
+     "Dégâts de l'attaque de base +15 %",
+     "Dégâts de l'attaque de base +15 %",
+     "Dégâts critiques +25 %"
+    ]
+   }
+  },
+  {
+   "id": "sea-12",
+   "number": 12,
+   "nameEn": "Pepper Ruby: Pursuer's Resolve",
+   "nameFr": null,
+   "nameFrStatus": "à fournir",
+   "nameStatus": null,
+   "category": "Seasonite",
+   "color": "rouge",
+   "symbol": "A10",
+   "rarity": "super épique",
+   "image": "/assets/seasonites/sea-12.png",
+   "square": true,
+   "effect": {
+    "nameEn": "Pursuer's Resolve",
+    "triggerEn": "The current Cookie gains the Pursuer's Resolve effect while near a boss",
+    "textEn": "Pursuer's Resolve: Movement Speed +10%, Total Damage +30%",
+    "triggerFr": "Le Cookie actuel obtient l'effet Pursuer's Resolve quand il est près d'un boss",
+    "textFr": "Pursuer's Resolve : vitesse de déplacement +10 %, dégâts totaux +30 %"
+   },
+   "cookies": [
+    "gingerbrave"
+   ],
+   "note": null,
+   "sources": [
+    "src-user-seasonites"
+   ],
+   "missing": [],
+   "effectId": "eff-12",
+   "stone": "Pepper Ruby",
+   "secondary": {
+    "en": [
+     "Basic Attack damage +15%",
+     "Basic Attack damage +15%",
+     "CRIT Damage +25%"
+    ],
+    "fr": [
+     "Dégâts de l'attaque de base +15 %",
+     "Dégâts de l'attaque de base +15 %",
+     "Dégâts critiques +25 %"
+    ]
+   }
+  },
+  {
+   "id": "sea-13",
+   "number": 13,
+   "nameEn": "Sodamarine: Trusty Breeder",
+   "nameFr": null,
+   "nameFrStatus": "à fournir",
+   "nameStatus": null,
+   "category": "Seasonite",
+   "color": "bleue",
+   "symbol": "A1",
+   "rarity": "super épique",
+   "image": "/assets/seasonites/sea-13.png",
+   "square": true,
+   "effect": {
+    "nameEn": "Trusty Breeder",
+    "triggerEn": "Summoning grants the Trusty Breeder effect",
+    "textEn": "Trusty Breeder: Elemental Burst damage +75%, Elemental Damage of nearby allies +15% (Duration: 30 sec)",
+    "triggerFr": "Invoquer donne l'effet Trusty Breeder",
+    "textFr": "Trusty Breeder : dégâts d'éclatement élémentaire +75 %, dégâts élémentaires des alliés proches +15 % (durée 30 s)"
+   },
+   "cookies": [],
+   "note": null,
+   "sources": [
+    "src-user-seasonites"
+   ],
+   "missing": [],
+   "effectId": "eff-3",
+   "stone": "Sodamarine",
+   "secondary": {
+    "en": [
+     "Special Skill damage +15%",
+     "Special Skill damage +15%",
+     "CRIT Damage +25%"
+    ],
+    "fr": [
+     "Dégâts de la compétence spéciale +15 %",
+     "Dégâts de la compétence spéciale +15 %",
+     "Dégâts critiques +25 %"
+    ]
+   }
+  },
+  {
+   "id": "sea-14",
+   "number": 14,
+   "nameEn": "Sodamarine: Spiritualist's Efforts",
+   "nameFr": null,
+   "nameFrStatus": "à fournir",
+   "nameStatus": null,
+   "category": "Seasonite",
+   "color": "bleue",
+   "symbol": "A2",
+   "rarity": "super épique",
+   "image": "/assets/seasonites/sea-14.png",
+   "square": true,
+   "effect": {
+    "nameEn": "Spiritualist's Efforts",
+    "triggerEn": "Elemental Bursts from the equipped Cookie's Elemental Tags grant the Spiritualist's Efforts effect to all allies",
+    "textEn": "Spiritualist's Efforts: Movement Speed +10%, Attack Speed +10%, CRIT Damage +50% (Duration: 15 sec)",
+    "triggerFr": "Les éclatements élémentaires issus des tags élémentaires du Cookie équipé donnent l'effet Spiritualist's Efforts à tous les alliés",
+    "textFr": "Spiritualist's Efforts : vitesse de déplacement +10 %, vitesse d'attaque +10 %, dégâts critiques +50 % (durée 15 s)"
+   },
+   "cookies": [],
+   "note": null,
+   "sources": [
+    "src-user-seasonites"
+   ],
+   "missing": [],
+   "effectId": "eff-4",
+   "stone": "Sodamarine",
+   "secondary": {
+    "en": [
+     "Special Skill damage +15%",
+     "Special Skill damage +15%",
+     "CRIT Damage +25%"
+    ],
+    "fr": [
+     "Dégâts de la compétence spéciale +15 %",
+     "Dégâts de la compétence spéciale +15 %",
+     "Dégâts critiques +25 %"
+    ]
+   }
+  },
+  {
+   "id": "sea-15",
+   "number": 15,
+   "nameEn": "Sodamarine: Solid Fighter",
+   "nameFr": null,
+   "nameFrStatus": "à fournir",
+   "nameStatus": null,
+   "category": "Seasonite",
+   "color": "bleue",
+   "symbol": "A3",
+   "rarity": "super épique",
+   "image": "/assets/seasonites/sea-15.png",
+   "square": true,
+   "effect": {
+    "nameEn": "Solid Fighter",
+    "triggerEn": "Dashing grants the Bad Joints and Powerful effects",
+    "textEn": "Bad Joints: Movement Speed -40% (Duration: 2 sec). Powerful: Special Skill damage +40%, Ultimate Damage +40% (Duration: 10 sec)",
+    "triggerFr": "Esquiver (dash) donne les effets Bad Joints et Powerful",
+    "textFr": "Bad Joints : vitesse de déplacement −40 % (durée 2 s). Powerful : dégâts de la compétence spéciale +40 %, dégâts de l'ultime +40 % (durée 10 s)"
+   },
+   "cookies": [],
+   "note": null,
+   "sources": [
+    "src-user-seasonites"
+   ],
+   "missing": [],
+   "effectId": "eff-5",
+   "stone": "Sodamarine",
+   "secondary": {
+    "en": [
+     "Special Skill damage +15%",
+     "Special Skill damage +15%",
+     "CRIT Damage +25%"
+    ],
+    "fr": [
+     "Dégâts de la compétence spéciale +15 %",
+     "Dégâts de la compétence spéciale +15 %",
+     "Dégâts critiques +25 %"
+    ]
+   }
+  },
+  {
+   "id": "sea-16",
+   "number": 16,
+   "nameEn": "Sodamarine: Hunter's Instinct",
+   "nameFr": null,
+   "nameFrStatus": "à fournir",
+   "nameStatus": null,
+   "category": "Seasonite",
+   "color": "bleue",
+   "symbol": "A4",
+   "rarity": "super épique",
+   "image": "/assets/seasonites/sea-16.png",
+   "square": true,
+   "effect": {
+    "nameEn": "Hunter's Instinct",
+    "triggerEn": "Defeating an enemy grants the Hunter's Instinct effect",
+    "textEn": "Hunter's Instinct: Attack Speed +5%, Total Damage +5% (Duration: 15 sec, Stacks up to 6)",
+    "triggerFr": "Vaincre un ennemi donne l'effet Hunter's Instinct",
+    "textFr": "Hunter's Instinct : vitesse d'attaque +5 %, dégâts totaux +5 % (durée 15 s, cumul jusqu'à 6)"
+   },
+   "cookies": [],
+   "note": null,
+   "sources": [
+    "src-user-seasonites"
+   ],
+   "missing": [],
+   "effectId": "eff-6",
+   "stone": "Sodamarine",
+   "secondary": {
+    "en": [
+     "Special Skill damage +15%",
+     "Special Skill damage +15%",
+     "CRIT Damage +25%"
+    ],
+    "fr": [
+     "Dégâts de la compétence spéciale +15 %",
+     "Dégâts de la compétence spéciale +15 %",
+     "Dégâts critiques +25 %"
+    ]
+   }
+  },
+  {
+   "id": "sea-17",
+   "number": 17,
+   "nameEn": "Sodamarine: Great Ruler",
+   "nameFr": null,
+   "nameFrStatus": "à fournir",
+   "nameStatus": null,
+   "category": "Seasonite",
+   "color": "bleue",
+   "symbol": "A5",
+   "rarity": "super épique",
+   "image": "/assets/seasonites/sea-17.png",
+   "square": true,
+   "effect": {
+    "nameEn": "Great Ruler",
+    "triggerEn": "Using the Ultimate grants the Great Ruler effect",
+    "textEn": "Great Ruler: Ultimate damage +60% (Duration: 15 sec, Cooldown: 25 sec)",
+    "triggerFr": "Utiliser l'ultime donne l'effet Great Ruler",
+    "textFr": "Great Ruler : dégâts de l'ultime +60 % (durée 15 s, recharge 25 s)"
+   },
+   "cookies": [],
+   "note": null,
+   "sources": [
+    "src-user-seasonites"
+   ],
+   "missing": [],
+   "effectId": "eff-7",
+   "stone": "Sodamarine",
+   "secondary": {
+    "en": [
+     "Special Skill damage +15%",
+     "Special Skill damage +15%",
+     "CRIT Damage +25%"
+    ],
+    "fr": [
+     "Dégâts de la compétence spéciale +15 %",
+     "Dégâts de la compétence spéciale +15 %",
+     "Dégâts critiques +25 %"
+    ]
+   }
+  },
+  {
+   "id": "sea-18",
+   "number": 18,
+   "nameEn": "Sodamarine: Unstoppable Raider",
+   "nameFr": null,
+   "nameFrStatus": "à fournir",
+   "nameStatus": null,
+   "category": "Seasonite",
+   "color": "bleue",
+   "symbol": "A6",
+   "rarity": "super épique",
+   "image": "/assets/seasonites/sea-18.png",
+   "square": true,
+   "effect": {
+    "nameEn": "Unstoppable Raider",
+    "triggerEn": "Using the Special Skill grants the Unstoppable Raider effect",
+    "textEn": "Unstoppable Raider: Special Skill damage +45%, Ultimate damage +30% (Duration: 30 sec)",
+    "triggerFr": "Utiliser la compétence spéciale donne l'effet Unstoppable Raider",
+    "textFr": "Unstoppable Raider : dégâts de la compétence spéciale +45 %, dégâts de l'ultime +30 % (durée 30 s)"
+   },
+   "cookies": [
+    "gingerbrave"
+   ],
+   "note": null,
+   "sources": [
+    "src-user-seasonites"
+   ],
+   "missing": [],
+   "effectId": "eff-8",
+   "stone": "Sodamarine",
+   "secondary": {
+    "en": [
+     "Special Skill damage +15%",
+     "Special Skill damage +15%",
+     "CRIT Damage +25%"
+    ],
+    "fr": [
+     "Dégâts de la compétence spéciale +15 %",
+     "Dégâts de la compétence spéciale +15 %",
+     "Dégâts critiques +25 %"
+    ]
+   }
+  },
+  {
+   "id": "sea-19",
+   "number": 19,
+   "nameEn": "Sodamarine: Honorable Chivalry",
+   "nameFr": null,
+   "nameFrStatus": "à fournir",
+   "nameStatus": null,
+   "category": "Seasonite",
+   "color": "bleue",
+   "symbol": "A7",
+   "rarity": "super épique",
+   "image": "/assets/seasonites/sea-19.png",
+   "square": true,
+   "effect": {
+    "nameEn": "Honorable Chivalry",
+    "triggerEn": "Direct hits with Basic Attacks grant the Honorable Chivalry effect",
+    "textEn": "Honorable Chivalry: Basic Attack damage +45%, Special Skill damage +30% (Duration: 8 sec)",
+    "triggerFr": "Les coups directs d'attaque de base donnent l'effet Honorable Chivalry",
+    "textFr": "Honorable Chivalry : dégâts de l'attaque de base +45 %, dégâts de la compétence spéciale +30 % (durée 8 s)"
+   },
+   "cookies": [],
+   "note": null,
+   "sources": [
+    "src-user-seasonites"
+   ],
+   "missing": [],
+   "effectId": "eff-9",
+   "stone": "Sodamarine",
+   "secondary": {
+    "en": [
+     "Special Skill damage +15%",
+     "Special Skill damage +15%",
+     "CRIT Damage +25%"
+    ],
+    "fr": [
+     "Dégâts de la compétence spéciale +15 %",
+     "Dégâts de la compétence spéciale +15 %",
+     "Dégâts critiques +25 %"
+    ]
+   }
+  },
+  {
+   "id": "sea-20",
+   "number": 20,
+   "nameEn": "Sodamarine: Charging Chariot",
+   "nameFr": null,
+   "nameFrStatus": "à fournir",
+   "nameStatus": null,
+   "category": "Seasonite",
+   "color": "bleue",
+   "symbol": "A8",
+   "rarity": "super épique",
+   "image": "/assets/seasonites/sea-20.png",
+   "square": true,
+   "effect": {
+    "nameEn": "Charging Chariot",
+    "triggerEn": "Direct hits with all attacks have increased knockback and grant the Charging Chariot effect",
+    "textEn": "Charging Chariot: Attack Speed +12%, Movement Speed +12%, Total Damage +12% (Duration: 4 sec)",
+    "triggerFr": "Les coups directs de toutes les attaques ont un recul accru et donnent l'effet Charging Chariot",
+    "textFr": "Charging Chariot : vitesse d'attaque +12 %, vitesse de déplacement +12 %, dégâts totaux +12 % (durée 4 s)"
+   },
+   "cookies": [],
+   "note": null,
+   "sources": [
+    "src-user-seasonites"
+   ],
+   "missing": [],
+   "effectId": "eff-10",
+   "stone": "Sodamarine",
+   "secondary": {
+    "en": [
+     "Special Skill damage +15%",
+     "Special Skill damage +15%",
+     "CRIT Damage +25%"
+    ],
+    "fr": [
+     "Dégâts de la compétence spéciale +15 %",
+     "Dégâts de la compétence spéciale +15 %",
+     "Dégâts critiques +25 %"
+    ]
+   }
+  },
+  {
+   "id": "sea-21",
+   "number": 21,
+   "nameEn": "Sodamarine: Shining Galaxy",
+   "nameFr": null,
+   "nameFrStatus": "à fournir",
+   "nameStatus": null,
+   "category": "Seasonite",
+   "color": "bleue",
+   "symbol": "A9",
+   "rarity": "super épique",
+   "image": "/assets/seasonites/sea-21.png",
+   "square": true,
+   "effect": {
+    "nameEn": "Shining Galaxy",
+    "triggerEn": "Elemental Bursts from your Elemental Tags grant the Shining Galaxy effect to all allies",
+    "textEn": "Shining Galaxy: Elemental Damage +45%, DEF Penetration +8% (Duration: 15 sec)",
+    "triggerFr": "Les éclatements élémentaires de vos tags élémentaires donnent l'effet Shining Galaxy à tous les alliés",
+    "textFr": "Shining Galaxy : dégâts élémentaires +45 %, pénétration de DEF +8 % (durée 15 s)"
+   },
+   "cookies": [],
+   "note": null,
+   "sources": [
+    "src-user-seasonites"
+   ],
+   "missing": [],
+   "effectId": "eff-11",
+   "stone": "Sodamarine",
+   "secondary": {
+    "en": [
+     "Special Skill damage +15%",
+     "Special Skill damage +15%",
+     "CRIT Damage +25%"
+    ],
+    "fr": [
+     "Dégâts de la compétence spéciale +15 %",
+     "Dégâts de la compétence spéciale +15 %",
+     "Dégâts critiques +25 %"
+    ]
+   }
+  },
+  {
+   "id": "sea-22",
+   "number": 22,
+   "nameEn": "Sodamarine: Pursuer's Resolve",
+   "nameFr": null,
+   "nameFrStatus": "à fournir",
+   "nameStatus": null,
+   "category": "Seasonite",
+   "color": "bleue",
+   "symbol": "A10",
+   "rarity": "super épique",
+   "image": "/assets/seasonites/sea-22.png",
+   "square": true,
+   "effect": {
+    "nameEn": "Pursuer's Resolve",
+    "triggerEn": "The current Cookie gains the Pursuer's Resolve effect while near a boss",
+    "textEn": "Pursuer's Resolve: Movement Speed +10%, Total Damage +30%",
+    "triggerFr": "Le Cookie actuel obtient l'effet Pursuer's Resolve quand il est près d'un boss",
+    "textFr": "Pursuer's Resolve : vitesse de déplacement +10 %, dégâts totaux +30 %"
+   },
+   "cookies": [],
+   "note": null,
+   "sources": [
+    "src-user-seasonites"
+   ],
+   "missing": [],
+   "effectId": "eff-12",
+   "stone": "Sodamarine",
+   "secondary": {
+    "en": [
+     "Special Skill damage +15%",
+     "Special Skill damage +15%",
+     "CRIT Damage +25%"
+    ],
+    "fr": [
+     "Dégâts de la compétence spéciale +15 %",
+     "Dégâts de la compétence spéciale +15 %",
+     "Dégâts critiques +25 %"
+    ]
+   }
+  },
+  {
+   "id": "sea-23",
+   "number": 23,
+   "nameEn": "Lemongracite: Trusty Breeder",
+   "nameFr": null,
+   "nameFrStatus": "à fournir",
+   "nameStatus": null,
+   "category": "Seasonite",
+   "color": "jaune",
+   "symbol": "A1",
+   "rarity": "super épique",
+   "image": "/assets/seasonites/sea-23.png",
+   "square": true,
+   "effect": {
+    "nameEn": "Trusty Breeder",
+    "triggerEn": "Summoning grants the Trusty Breeder effect",
+    "textEn": "Trusty Breeder: Elemental Burst damage +75%, Elemental Damage of nearby allies +15% (Duration: 30 sec)",
+    "triggerFr": "Invoquer donne l'effet Trusty Breeder",
+    "textFr": "Trusty Breeder : dégâts d'éclatement élémentaire +75 %, dégâts élémentaires des alliés proches +15 % (durée 30 s)"
+   },
+   "cookies": [],
+   "note": null,
+   "sources": [
+    "src-user-seasonites"
+   ],
+   "missing": [],
+   "effectId": "eff-3",
+   "stone": "Lemongracite",
+   "secondary": {
+    "en": [
+     "Ultimate damage +15%",
+     "Ultimate damage +15%",
+     "CRIT Damage +25%"
+    ],
+    "fr": [
+     "Dégâts de l'ultime +15 %",
+     "Dégâts de l'ultime +15 %",
+     "Dégâts critiques +25 %"
+    ]
+   }
+  },
+  {
+   "id": "sea-24",
+   "number": 24,
+   "nameEn": "Lemongracite: Spiritualist's Efforts",
+   "nameFr": null,
+   "nameFrStatus": "à fournir",
+   "nameStatus": null,
+   "category": "Seasonite",
+   "color": "jaune",
+   "symbol": "A2",
+   "rarity": "super épique",
+   "image": "/assets/seasonites/sea-24.png",
+   "square": true,
+   "effect": {
+    "nameEn": "Spiritualist's Efforts",
+    "triggerEn": "Elemental Bursts from the equipped Cookie's Elemental Tags grant the Spiritualist's Efforts effect to all allies",
+    "textEn": "Spiritualist's Efforts: Movement Speed +10%, Attack Speed +10%, CRIT Damage +50% (Duration: 15 sec)",
+    "triggerFr": "Les éclatements élémentaires issus des tags élémentaires du Cookie équipé donnent l'effet Spiritualist's Efforts à tous les alliés",
+    "textFr": "Spiritualist's Efforts : vitesse de déplacement +10 %, vitesse d'attaque +10 %, dégâts critiques +50 % (durée 15 s)"
+   },
+   "cookies": [],
+   "note": null,
+   "sources": [
+    "src-user-seasonites"
+   ],
+   "missing": [],
+   "effectId": "eff-4",
+   "stone": "Lemongracite",
+   "secondary": {
+    "en": [
+     "Ultimate damage +15%",
+     "Ultimate damage +15%",
+     "CRIT Damage +25%"
+    ],
+    "fr": [
+     "Dégâts de l'ultime +15 %",
+     "Dégâts de l'ultime +15 %",
+     "Dégâts critiques +25 %"
+    ]
+   }
+  },
+  {
+   "id": "sea-25",
+   "number": 25,
+   "nameEn": "Lemongracite: Solid Fighter",
+   "nameFr": null,
+   "nameFrStatus": "à fournir",
+   "nameStatus": null,
+   "category": "Seasonite",
+   "color": "jaune",
+   "symbol": "A3",
+   "rarity": "super épique",
+   "image": "/assets/seasonites/sea-25.png",
+   "square": true,
+   "effect": {
+    "nameEn": "Solid Fighter",
+    "triggerEn": "Dashing grants the Bad Joints and Powerful effects",
+    "textEn": "Bad Joints: Movement Speed -40% (Duration: 2 sec). Powerful: Special Skill damage +40%, Ultimate Damage +40% (Duration: 10 sec)",
+    "triggerFr": "Esquiver (dash) donne les effets Bad Joints et Powerful",
+    "textFr": "Bad Joints : vitesse de déplacement −40 % (durée 2 s). Powerful : dégâts de la compétence spéciale +40 %, dégâts de l'ultime +40 % (durée 10 s)"
+   },
+   "cookies": [],
+   "note": null,
+   "sources": [
+    "src-user-seasonites"
+   ],
+   "missing": [],
+   "effectId": "eff-5",
+   "stone": "Lemongracite",
+   "secondary": {
+    "en": [
+     "Ultimate damage +15%",
+     "Ultimate damage +15%",
+     "CRIT Damage +25%"
+    ],
+    "fr": [
+     "Dégâts de l'ultime +15 %",
+     "Dégâts de l'ultime +15 %",
+     "Dégâts critiques +25 %"
+    ]
+   }
+  },
+  {
+   "id": "sea-26",
+   "number": 26,
+   "nameEn": "Lemongracite: Hunter's Instinct",
+   "nameFr": null,
+   "nameFrStatus": "à fournir",
+   "nameStatus": null,
+   "category": "Seasonite",
+   "color": "jaune",
+   "symbol": "A4",
+   "rarity": "super épique",
+   "image": "/assets/seasonites/sea-26.png",
+   "square": true,
+   "effect": {
+    "nameEn": "Hunter's Instinct",
+    "triggerEn": "Defeating an enemy grants the Hunter's Instinct effect",
+    "textEn": "Hunter's Instinct: Attack Speed +5%, Total Damage +5% (Duration: 15 sec, Stacks up to 6)",
+    "triggerFr": "Vaincre un ennemi donne l'effet Hunter's Instinct",
+    "textFr": "Hunter's Instinct : vitesse d'attaque +5 %, dégâts totaux +5 % (durée 15 s, cumul jusqu'à 6)"
+   },
+   "cookies": [],
+   "note": null,
+   "sources": [
+    "src-user-seasonites"
+   ],
+   "missing": [],
+   "effectId": "eff-6",
+   "stone": "Lemongracite",
+   "secondary": {
+    "en": [
+     "Ultimate damage +15%",
+     "Ultimate damage +15%",
+     "CRIT Damage +25%"
+    ],
+    "fr": [
+     "Dégâts de l'ultime +15 %",
+     "Dégâts de l'ultime +15 %",
+     "Dégâts critiques +25 %"
+    ]
+   }
+  },
+  {
+   "id": "sea-27",
+   "number": 27,
+   "nameEn": "Lemongracite: Great Ruler",
+   "nameFr": null,
+   "nameFrStatus": "à fournir",
+   "nameStatus": null,
+   "category": "Seasonite",
+   "color": "jaune",
+   "symbol": "A5",
+   "rarity": "super épique",
+   "image": "/assets/seasonites/sea-27.png",
+   "square": true,
+   "effect": {
+    "nameEn": "Great Ruler",
+    "triggerEn": "Using the Ultimate grants the Great Ruler effect",
+    "textEn": "Great Ruler: Ultimate damage +60% (Duration: 15 sec, Cooldown: 25 sec)",
+    "triggerFr": "Utiliser l'ultime donne l'effet Great Ruler",
+    "textFr": "Great Ruler : dégâts de l'ultime +60 % (durée 15 s, recharge 25 s)"
+   },
+   "cookies": [],
+   "note": null,
+   "sources": [
+    "src-user-seasonites"
+   ],
+   "missing": [],
+   "effectId": "eff-7",
+   "stone": "Lemongracite",
+   "secondary": {
+    "en": [
+     "Ultimate damage +15%",
+     "Ultimate damage +15%",
+     "CRIT Damage +25%"
+    ],
+    "fr": [
+     "Dégâts de l'ultime +15 %",
+     "Dégâts de l'ultime +15 %",
+     "Dégâts critiques +25 %"
+    ]
+   }
+  },
+  {
+   "id": "sea-28",
+   "number": 28,
+   "nameEn": "Lemongracite: Unstoppable Raider",
+   "nameFr": null,
+   "nameFrStatus": "à fournir",
+   "nameStatus": null,
+   "category": "Seasonite",
+   "color": "jaune",
+   "symbol": "A6",
+   "rarity": "super épique",
+   "image": "/assets/seasonites/sea-28.png",
+   "square": true,
+   "effect": {
+    "nameEn": "Unstoppable Raider",
+    "triggerEn": "Using the Special Skill grants the Unstoppable Raider effect",
+    "textEn": "Unstoppable Raider: Special Skill damage +45%, Ultimate damage +30% (Duration: 30 sec)",
+    "triggerFr": "Utiliser la compétence spéciale donne l'effet Unstoppable Raider",
+    "textFr": "Unstoppable Raider : dégâts de la compétence spéciale +45 %, dégâts de l'ultime +30 % (durée 30 s)"
+   },
+   "cookies": [],
+   "note": null,
+   "sources": [
+    "src-user-seasonites"
+   ],
+   "missing": [],
+   "effectId": "eff-8",
+   "stone": "Lemongracite",
+   "secondary": {
+    "en": [
+     "Ultimate damage +15%",
+     "Ultimate damage +15%",
+     "CRIT Damage +25%"
+    ],
+    "fr": [
+     "Dégâts de l'ultime +15 %",
+     "Dégâts de l'ultime +15 %",
+     "Dégâts critiques +25 %"
+    ]
+   }
+  },
+  {
+   "id": "sea-29",
+   "number": 29,
+   "nameEn": "Lemongracite: Honorable Chivalry",
+   "nameFr": null,
+   "nameFrStatus": "à fournir",
+   "nameStatus": null,
+   "category": "Seasonite",
+   "color": "jaune",
+   "symbol": "A7",
+   "rarity": "super épique",
+   "image": "/assets/seasonites/sea-29.png",
+   "square": true,
+   "effect": {
+    "nameEn": "Honorable Chivalry",
+    "triggerEn": "Direct hits with Basic Attacks grant the Honorable Chivalry effect",
+    "textEn": "Honorable Chivalry: Basic Attack damage +45%, Special Skill damage +30% (Duration: 8 sec)",
+    "triggerFr": "Les coups directs d'attaque de base donnent l'effet Honorable Chivalry",
+    "textFr": "Honorable Chivalry : dégâts de l'attaque de base +45 %, dégâts de la compétence spéciale +30 % (durée 8 s)"
+   },
+   "cookies": [],
+   "note": null,
+   "sources": [
+    "src-user-seasonites"
+   ],
+   "missing": [],
+   "effectId": "eff-9",
+   "stone": "Lemongracite",
+   "secondary": {
+    "en": [
+     "Ultimate damage +15%",
+     "Ultimate damage +15%",
+     "CRIT Damage +25%"
+    ],
+    "fr": [
+     "Dégâts de l'ultime +15 %",
+     "Dégâts de l'ultime +15 %",
+     "Dégâts critiques +25 %"
+    ]
+   }
+  },
+  {
+   "id": "sea-30",
+   "number": 30,
+   "nameEn": "Lemongracite: Charging Chariot",
+   "nameFr": null,
+   "nameFrStatus": "à fournir",
+   "nameStatus": null,
+   "category": "Seasonite",
+   "color": "jaune",
+   "symbol": "A8",
+   "rarity": "super épique",
+   "image": "/assets/seasonites/sea-30.png",
+   "square": true,
+   "effect": {
+    "nameEn": "Charging Chariot",
+    "triggerEn": "Direct hits with all attacks have increased knockback and grant the Charging Chariot effect",
+    "textEn": "Charging Chariot: Attack Speed +12%, Movement Speed +12%, Total Damage +12% (Duration: 4 sec)",
+    "triggerFr": "Les coups directs de toutes les attaques ont un recul accru et donnent l'effet Charging Chariot",
+    "textFr": "Charging Chariot : vitesse d'attaque +12 %, vitesse de déplacement +12 %, dégâts totaux +12 % (durée 4 s)"
+   },
+   "cookies": [],
+   "note": null,
+   "sources": [
+    "src-user-seasonites"
+   ],
+   "missing": [],
+   "effectId": "eff-10",
+   "stone": "Lemongracite",
+   "secondary": {
+    "en": [
+     "Ultimate damage +15%",
+     "Ultimate damage +15%",
+     "CRIT Damage +25%"
+    ],
+    "fr": [
+     "Dégâts de l'ultime +15 %",
+     "Dégâts de l'ultime +15 %",
+     "Dégâts critiques +25 %"
+    ]
+   }
+  },
+  {
+   "id": "sea-31",
+   "number": 31,
+   "nameEn": "Lemongracite: Shining Galaxy",
+   "nameFr": null,
+   "nameFrStatus": "à fournir",
+   "nameStatus": null,
+   "category": "Seasonite",
+   "color": "jaune",
+   "symbol": "A9",
+   "rarity": "super épique",
+   "image": "/assets/seasonites/sea-31.png",
+   "square": true,
+   "effect": {
+    "nameEn": "Shining Galaxy",
+    "triggerEn": "Elemental Bursts from your Elemental Tags grant the Shining Galaxy effect to all allies",
+    "textEn": "Shining Galaxy: Elemental Damage +45%, DEF Penetration +8% (Duration: 15 sec)",
+    "triggerFr": "Les éclatements élémentaires de vos tags élémentaires donnent l'effet Shining Galaxy à tous les alliés",
+    "textFr": "Shining Galaxy : dégâts élémentaires +45 %, pénétration de DEF +8 % (durée 15 s)"
+   },
+   "cookies": [],
+   "note": null,
+   "sources": [
+    "src-user-seasonites"
+   ],
+   "missing": [],
+   "effectId": "eff-11",
+   "stone": "Lemongracite",
+   "secondary": {
+    "en": [
+     "Ultimate damage +15%",
+     "Ultimate damage +15%",
+     "CRIT Damage +25%"
+    ],
+    "fr": [
+     "Dégâts de l'ultime +15 %",
+     "Dégâts de l'ultime +15 %",
+     "Dégâts critiques +25 %"
+    ]
+   }
+  },
+  {
+   "id": "sea-32",
+   "number": 32,
+   "nameEn": "Lemongracite: Pursuer's Resolve",
+   "nameFr": null,
+   "nameFrStatus": "à fournir",
+   "nameStatus": null,
+   "category": "Seasonite",
+   "color": "jaune",
+   "symbol": "A10",
+   "rarity": "super épique",
+   "image": "/assets/seasonites/sea-32.png",
+   "square": true,
+   "effect": {
+    "nameEn": "Pursuer's Resolve",
+    "triggerEn": "The current Cookie gains the Pursuer's Resolve effect while near a boss",
+    "textEn": "Pursuer's Resolve: Movement Speed +10%, Total Damage +30%",
+    "triggerFr": "Le Cookie actuel obtient l'effet Pursuer's Resolve quand il est près d'un boss",
+    "textFr": "Pursuer's Resolve : vitesse de déplacement +10 %, dégâts totaux +30 %"
+   },
+   "cookies": [],
+   "note": null,
+   "sources": [
+    "src-user-seasonites"
+   ],
+   "missing": [],
+   "effectId": "eff-12",
+   "stone": "Lemongracite",
+   "secondary": {
+    "en": [
+     "Ultimate damage +15%",
+     "Ultimate damage +15%",
+     "CRIT Damage +25%"
+    ],
+    "fr": [
+     "Dégâts de l'ultime +15 %",
+     "Dégâts de l'ultime +15 %",
+     "Dégâts critiques +25 %"
+    ]
+   }
+  },
+  {
+   "id": "sea-33",
+   "number": 33,
+   "nameEn": "Lychee Coral: Trusty Breeder",
+   "nameFr": null,
+   "nameFrStatus": "à fournir",
+   "nameStatus": null,
+   "category": "Seasonite",
+   "color": "rose",
+   "symbol": "A1",
+   "rarity": "super épique",
+   "image": "/assets/seasonites/sea-33.png",
+   "square": true,
+   "effect": {
+    "nameEn": "Trusty Breeder",
+    "triggerEn": "Summoning grants the Trusty Breeder effect",
+    "textEn": "Trusty Breeder: Elemental Burst damage +75%, Elemental Damage of nearby allies +15% (Duration: 30 sec)",
+    "triggerFr": "Invoquer donne l'effet Trusty Breeder",
+    "textFr": "Trusty Breeder : dégâts d'éclatement élémentaire +75 %, dégâts élémentaires des alliés proches +15 % (durée 30 s)"
+   },
+   "cookies": [],
+   "note": null,
+   "sources": [
+    "src-user-seasonites"
+   ],
+   "missing": [],
+   "effectId": "eff-3",
+   "stone": "Lychee Coral",
+   "secondary": {
+    "en": [
+     "Elemental Burst damage +25%",
+     "Special Skill damage +15%",
+     "Ultimate damage +15%"
+    ],
+    "fr": [
+     "Dégâts d'éclatement élémentaire +25 %",
+     "Dégâts de la compétence spéciale +15 %",
+     "Dégâts de l'ultime +15 %"
+    ]
+   }
+  },
+  {
+   "id": "sea-34",
+   "number": 34,
+   "nameEn": "Lychee Coral: Spiritualist's Efforts",
+   "nameFr": null,
+   "nameFrStatus": "à fournir",
+   "nameStatus": null,
+   "category": "Seasonite",
+   "color": "rose",
+   "symbol": "A2",
+   "rarity": "super épique",
+   "image": "/assets/seasonites/sea-34.png",
+   "square": true,
+   "effect": {
+    "nameEn": "Spiritualist's Efforts",
+    "triggerEn": "Elemental Bursts from the equipped Cookie's Elemental Tags grant the Spiritualist's Efforts effect to all allies",
+    "textEn": "Spiritualist's Efforts: Movement Speed +10%, Attack Speed +10%, CRIT Damage +50% (Duration: 15 sec)",
+    "triggerFr": "Les éclatements élémentaires issus des tags élémentaires du Cookie équipé donnent l'effet Spiritualist's Efforts à tous les alliés",
+    "textFr": "Spiritualist's Efforts : vitesse de déplacement +10 %, vitesse d'attaque +10 %, dégâts critiques +50 % (durée 15 s)"
+   },
+   "cookies": [],
+   "note": null,
+   "sources": [
+    "src-user-seasonites"
+   ],
+   "missing": [],
+   "effectId": "eff-4",
+   "stone": "Lychee Coral",
+   "secondary": {
+    "en": [
+     "Elemental Burst damage +25%",
+     "Special Skill damage +15%",
+     "Ultimate damage +15%"
+    ],
+    "fr": [
+     "Dégâts d'éclatement élémentaire +25 %",
+     "Dégâts de la compétence spéciale +15 %",
+     "Dégâts de l'ultime +15 %"
+    ]
+   }
+  },
+  {
+   "id": "sea-35",
+   "number": 35,
+   "nameEn": "Lychee Coral: Solid Fighter",
+   "nameFr": null,
+   "nameFrStatus": "à fournir",
+   "nameStatus": null,
+   "category": "Seasonite",
+   "color": "rose",
+   "symbol": "A3",
+   "rarity": "super épique",
+   "image": "/assets/seasonites/sea-35.png",
+   "square": true,
+   "effect": {
+    "nameEn": "Solid Fighter",
+    "triggerEn": "Dashing grants the Bad Joints and Powerful effects",
+    "textEn": "Bad Joints: Movement Speed -40% (Duration: 2 sec). Powerful: Special Skill damage +40%, Ultimate Damage +40% (Duration: 10 sec)",
+    "triggerFr": "Esquiver (dash) donne les effets Bad Joints et Powerful",
+    "textFr": "Bad Joints : vitesse de déplacement −40 % (durée 2 s). Powerful : dégâts de la compétence spéciale +40 %, dégâts de l'ultime +40 % (durée 10 s)"
+   },
+   "cookies": [],
+   "note": null,
+   "sources": [
+    "src-user-seasonites"
+   ],
+   "missing": [],
+   "effectId": "eff-5",
+   "stone": "Lychee Coral",
+   "secondary": {
+    "en": [
+     "Elemental Burst damage +25%",
+     "Special Skill damage +15%",
+     "Ultimate damage +15%"
+    ],
+    "fr": [
+     "Dégâts d'éclatement élémentaire +25 %",
+     "Dégâts de la compétence spéciale +15 %",
+     "Dégâts de l'ultime +15 %"
+    ]
+   }
+  },
+  {
+   "id": "sea-36",
+   "number": 36,
+   "nameEn": "Lychee Coral: Hunter's Instinct",
+   "nameFr": null,
+   "nameFrStatus": "à fournir",
+   "nameStatus": null,
+   "category": "Seasonite",
+   "color": "rose",
+   "symbol": "A4",
+   "rarity": "super épique",
+   "image": "/assets/seasonites/sea-36.png",
+   "square": true,
+   "effect": {
+    "nameEn": "Hunter's Instinct",
+    "triggerEn": "Defeating an enemy grants the Hunter's Instinct effect",
+    "textEn": "Hunter's Instinct: Attack Speed +5%, Total Damage +5% (Duration: 15 sec, Stacks up to 6)",
+    "triggerFr": "Vaincre un ennemi donne l'effet Hunter's Instinct",
+    "textFr": "Hunter's Instinct : vitesse d'attaque +5 %, dégâts totaux +5 % (durée 15 s, cumul jusqu'à 6)"
+   },
+   "cookies": [],
+   "note": null,
+   "sources": [
+    "src-user-seasonites"
+   ],
+   "missing": [],
+   "effectId": "eff-6",
+   "stone": "Lychee Coral",
+   "secondary": {
+    "en": [
+     "Elemental Burst damage +25%",
+     "Special Skill damage +15%",
+     "Ultimate damage +15%"
+    ],
+    "fr": [
+     "Dégâts d'éclatement élémentaire +25 %",
+     "Dégâts de la compétence spéciale +15 %",
+     "Dégâts de l'ultime +15 %"
+    ]
+   }
+  },
+  {
+   "id": "sea-37",
+   "number": 37,
+   "nameEn": "Lychee Coral: Great Ruler",
+   "nameFr": null,
+   "nameFrStatus": "à fournir",
+   "nameStatus": null,
+   "category": "Seasonite",
+   "color": "rose",
+   "symbol": "A5",
+   "rarity": "super épique",
+   "image": "/assets/seasonites/sea-37.png",
+   "square": true,
+   "effect": {
+    "nameEn": "Great Ruler",
+    "triggerEn": "Using the Ultimate grants the Great Ruler effect",
+    "textEn": "Great Ruler: Ultimate damage +60% (Duration: 15 sec, Cooldown: 25 sec)",
+    "triggerFr": "Utiliser l'ultime donne l'effet Great Ruler",
+    "textFr": "Great Ruler : dégâts de l'ultime +60 % (durée 15 s, recharge 25 s)"
+   },
+   "cookies": [],
+   "note": null,
+   "sources": [
+    "src-user-seasonites"
+   ],
+   "missing": [],
+   "effectId": "eff-7",
+   "stone": "Lychee Coral",
+   "secondary": {
+    "en": [
+     "Elemental Burst damage +25%",
+     "Special Skill damage +15%",
+     "Ultimate damage +15%"
+    ],
+    "fr": [
+     "Dégâts d'éclatement élémentaire +25 %",
+     "Dégâts de la compétence spéciale +15 %",
+     "Dégâts de l'ultime +15 %"
+    ]
+   }
+  },
+  {
+   "id": "sea-38",
+   "number": 38,
+   "nameEn": "Lychee Coral: Unstoppable Raider",
+   "nameFr": null,
+   "nameFrStatus": "à fournir",
+   "nameStatus": null,
+   "category": "Seasonite",
+   "color": "rose",
+   "symbol": "A6",
+   "rarity": "super épique",
+   "image": "/assets/seasonites/sea-38.png",
+   "square": true,
+   "effect": {
+    "nameEn": "Unstoppable Raider",
+    "triggerEn": "Using the Special Skill grants the Unstoppable Raider effect",
+    "textEn": "Unstoppable Raider: Special Skill damage +45%, Ultimate damage +30% (Duration: 30 sec)",
+    "triggerFr": "Utiliser la compétence spéciale donne l'effet Unstoppable Raider",
+    "textFr": "Unstoppable Raider : dégâts de la compétence spéciale +45 %, dégâts de l'ultime +30 % (durée 30 s)"
+   },
+   "cookies": [],
+   "note": null,
+   "sources": [
+    "src-user-seasonites"
+   ],
+   "missing": [],
+   "effectId": "eff-8",
+   "stone": "Lychee Coral",
+   "secondary": {
+    "en": [
+     "Elemental Burst damage +25%",
+     "Special Skill damage +15%",
+     "Ultimate damage +15%"
+    ],
+    "fr": [
+     "Dégâts d'éclatement élémentaire +25 %",
+     "Dégâts de la compétence spéciale +15 %",
+     "Dégâts de l'ultime +15 %"
+    ]
+   }
+  },
+  {
+   "id": "sea-39",
+   "number": 39,
+   "nameEn": "Lychee Coral: Honorable Chivalry",
+   "nameFr": null,
+   "nameFrStatus": "à fournir",
+   "nameStatus": null,
+   "category": "Seasonite",
+   "color": "rose",
+   "symbol": "A7",
+   "rarity": "super épique",
+   "image": "/assets/seasonites/sea-39.png",
+   "square": true,
+   "effect": {
+    "nameEn": "Honorable Chivalry",
+    "triggerEn": "Direct hits with Basic Attacks grant the Honorable Chivalry effect",
+    "textEn": "Honorable Chivalry: Basic Attack damage +45%, Special Skill damage +30% (Duration: 8 sec)",
+    "triggerFr": "Les coups directs d'attaque de base donnent l'effet Honorable Chivalry",
+    "textFr": "Honorable Chivalry : dégâts de l'attaque de base +45 %, dégâts de la compétence spéciale +30 % (durée 8 s)"
+   },
+   "cookies": [],
+   "note": null,
+   "sources": [
+    "src-user-seasonites"
+   ],
+   "missing": [],
+   "effectId": "eff-9",
+   "stone": "Lychee Coral",
+   "secondary": {
+    "en": [
+     "Elemental Burst damage +25%",
+     "Special Skill damage +15%",
+     "Ultimate damage +15%"
+    ],
+    "fr": [
+     "Dégâts d'éclatement élémentaire +25 %",
+     "Dégâts de la compétence spéciale +15 %",
+     "Dégâts de l'ultime +15 %"
+    ]
+   }
+  },
+  {
+   "id": "sea-40",
+   "number": 40,
+   "nameEn": "Lychee Coral: Charging Chariot",
+   "nameFr": null,
+   "nameFrStatus": "à fournir",
+   "nameStatus": null,
+   "category": "Seasonite",
+   "color": "rose",
+   "symbol": "A8",
+   "rarity": "super épique",
+   "image": "/assets/seasonites/sea-40.png",
+   "square": true,
+   "effect": {
+    "nameEn": "Charging Chariot",
+    "triggerEn": "Direct hits with all attacks have increased knockback and grant the Charging Chariot effect",
+    "textEn": "Charging Chariot: Attack Speed +12%, Movement Speed +12%, Total Damage +12% (Duration: 4 sec)",
+    "triggerFr": "Les coups directs de toutes les attaques ont un recul accru et donnent l'effet Charging Chariot",
+    "textFr": "Charging Chariot : vitesse d'attaque +12 %, vitesse de déplacement +12 %, dégâts totaux +12 % (durée 4 s)"
+   },
+   "cookies": [],
+   "note": null,
+   "sources": [
+    "src-user-seasonites"
+   ],
+   "missing": [],
+   "effectId": "eff-10",
+   "stone": "Lychee Coral",
+   "secondary": {
+    "en": [
+     "Elemental Burst damage +25%",
+     "Special Skill damage +15%",
+     "Ultimate damage +15%"
+    ],
+    "fr": [
+     "Dégâts d'éclatement élémentaire +25 %",
+     "Dégâts de la compétence spéciale +15 %",
+     "Dégâts de l'ultime +15 %"
+    ]
+   }
+  },
+  {
+   "id": "sea-41",
+   "number": 41,
+   "nameEn": "Lychee Coral: Shining Galaxy",
+   "nameFr": null,
+   "nameFrStatus": "à fournir",
+   "nameStatus": null,
+   "category": "Seasonite",
+   "color": "rose",
+   "symbol": "A9",
+   "rarity": "super épique",
+   "image": "/assets/seasonites/sea-41.png",
+   "square": true,
+   "effect": {
+    "nameEn": "Shining Galaxy",
+    "triggerEn": "Elemental Bursts from your Elemental Tags grant the Shining Galaxy effect to all allies",
+    "textEn": "Shining Galaxy: Elemental Damage +45%, DEF Penetration +8% (Duration: 15 sec)",
+    "triggerFr": "Les éclatements élémentaires de vos tags élémentaires donnent l'effet Shining Galaxy à tous les alliés",
+    "textFr": "Shining Galaxy : dégâts élémentaires +45 %, pénétration de DEF +8 % (durée 15 s)"
+   },
+   "cookies": [],
+   "note": null,
+   "sources": [
+    "src-user-seasonites"
+   ],
+   "missing": [],
+   "effectId": "eff-11",
+   "stone": "Lychee Coral",
+   "secondary": {
+    "en": [
+     "Elemental Burst damage +25%",
+     "Special Skill damage +15%",
+     "Ultimate damage +15%"
+    ],
+    "fr": [
+     "Dégâts d'éclatement élémentaire +25 %",
+     "Dégâts de la compétence spéciale +15 %",
+     "Dégâts de l'ultime +15 %"
+    ]
+   }
+  },
+  {
+   "id": "sea-42",
+   "number": 42,
+   "nameEn": "Lychee Coral: Pursuer's Resolve",
+   "nameFr": null,
+   "nameFrStatus": "à fournir",
+   "nameStatus": null,
+   "category": "Seasonite",
+   "color": "rose",
+   "symbol": "A10",
+   "rarity": "super épique",
+   "image": "/assets/seasonites/sea-42.png",
+   "square": true,
+   "effect": {
+    "nameEn": "Pursuer's Resolve",
+    "triggerEn": "The current Cookie gains the Pursuer's Resolve effect while near a boss",
+    "textEn": "Pursuer's Resolve: Movement Speed +10%, Total Damage +30%",
+    "triggerFr": "Le Cookie actuel obtient l'effet Pursuer's Resolve quand il est près d'un boss",
+    "textFr": "Pursuer's Resolve : vitesse de déplacement +10 %, dégâts totaux +30 %"
+   },
+   "cookies": [],
+   "note": null,
+   "sources": [
+    "src-user-seasonites"
+   ],
+   "missing": [],
+   "effectId": "eff-12",
+   "stone": "Lychee Coral",
+   "secondary": {
+    "en": [
+     "Elemental Burst damage +25%",
+     "Special Skill damage +15%",
+     "Ultimate damage +15%"
+    ],
+    "fr": [
+     "Dégâts d'éclatement élémentaire +25 %",
+     "Dégâts de la compétence spéciale +15 %",
+     "Dégâts de l'ultime +15 %"
+    ]
+   }
+  },
+  {
+   "id": "sea-43",
+   "number": 43,
+   "nameEn": "Seasonite verte — symbole B1",
+   "nameFr": null,
+   "nameFrStatus": "à fournir",
+   "nameStatus": "provisoire : nom officiel à fournir",
+   "category": "Seasonite",
+   "color": "verte",
+   "symbol": "B1",
+   "rarity": null,
+   "image": "/assets/seasonites/sea-43.png",
+   "square": true,
+   "effect": null,
+   "cookies": [],
+   "note": null,
+   "sources": [
+    "src-user-seasonites"
+   ],
+   "missing": [
+    "nom officiel",
+    "effet",
+    "rareté",
+    "valeurs",
+    "effet (non couvert par les captures)"
+   ]
+  },
+  {
+   "id": "sea-44",
+   "number": 44,
+   "nameEn": "Seasonite verte — symbole B2",
+   "nameFr": null,
+   "nameFrStatus": "à fournir",
+   "nameStatus": "provisoire : nom officiel à fournir",
+   "category": "Seasonite",
+   "color": "verte",
+   "symbol": "B2",
+   "rarity": null,
+   "image": "/assets/seasonites/sea-44.png",
+   "square": true,
+   "effect": null,
+   "cookies": [],
+   "note": null,
+   "sources": [
+    "src-user-seasonites"
+   ],
+   "missing": [
+    "nom officiel",
+    "effet",
+    "rareté",
+    "valeurs",
+    "effet (non couvert par les captures)"
+   ]
+  },
+  {
+   "id": "sea-45",
+   "number": 45,
+   "nameEn": "Seasonite verte — symbole B3",
+   "nameFr": null,
+   "nameFrStatus": "à fournir",
+   "nameStatus": "provisoire : nom officiel à fournir",
+   "category": "Seasonite",
+   "color": "verte",
+   "symbol": "B3",
+   "rarity": null,
+   "image": "/assets/seasonites/sea-45.png",
+   "square": true,
+   "effect": null,
+   "cookies": [],
+   "note": null,
+   "sources": [
+    "src-user-seasonites"
+   ],
+   "missing": [
+    "nom officiel",
+    "effet",
+    "rareté",
+    "valeurs",
+    "effet (non couvert par les captures)"
+   ]
+  },
+  {
+   "id": "sea-46",
+   "number": 46,
+   "nameEn": "Seasonite verte — symbole B4",
+   "nameFr": null,
+   "nameFrStatus": "à fournir",
+   "nameStatus": "provisoire : nom officiel à fournir",
+   "category": "Seasonite",
+   "color": "verte",
+   "symbol": "B4",
+   "rarity": null,
+   "image": "/assets/seasonites/sea-46.png",
+   "square": true,
+   "effect": null,
+   "cookies": [],
+   "note": null,
+   "sources": [
+    "src-user-seasonites"
+   ],
+   "missing": [
+    "nom officiel",
+    "effet",
+    "rareté",
+    "valeurs",
+    "effet (non couvert par les captures)"
+   ]
+  },
+  {
+   "id": "sea-47",
+   "number": 47,
+   "nameEn": "Seasonite verte — symbole B5",
+   "nameFr": null,
+   "nameFrStatus": "à fournir",
+   "nameStatus": "provisoire : nom officiel à fournir",
+   "category": "Seasonite",
+   "color": "verte",
+   "symbol": "B5",
+   "rarity": null,
+   "image": "/assets/seasonites/sea-47.png",
+   "square": true,
+   "effect": null,
+   "cookies": [],
+   "note": null,
+   "sources": [
+    "src-user-seasonites"
+   ],
+   "missing": [
+    "nom officiel",
+    "effet",
+    "rareté",
+    "valeurs",
+    "effet (non couvert par les captures)"
+   ]
+  },
+  {
+   "id": "sea-48",
+   "number": 48,
+   "nameEn": "Seasonite verte — symbole B6",
+   "nameFr": null,
+   "nameFrStatus": "à fournir",
+   "nameStatus": "provisoire : nom officiel à fournir",
+   "category": "Seasonite",
+   "color": "verte",
+   "symbol": "B6",
+   "rarity": null,
+   "image": "/assets/seasonites/sea-48.png",
+   "square": true,
+   "effect": null,
+   "cookies": [],
+   "note": null,
+   "sources": [
+    "src-user-seasonites"
+   ],
+   "missing": [
+    "nom officiel",
+    "effet",
+    "rareté",
+    "valeurs",
+    "effet (non couvert par les captures)"
+   ]
+  },
+  {
+   "id": "sea-49",
+   "number": 49,
+   "nameEn": "Seasonite violette — symbole B1",
+   "nameFr": null,
+   "nameFrStatus": "à fournir",
+   "nameStatus": "provisoire : nom officiel à fournir",
+   "category": "Seasonite",
+   "color": "violette",
+   "symbol": "B1",
+   "rarity": null,
+   "image": "/assets/seasonites/sea-49.png",
+   "square": true,
+   "effect": null,
+   "cookies": [],
+   "note": null,
+   "sources": [
+    "src-user-seasonites"
+   ],
+   "missing": [
+    "nom officiel",
+    "effet",
+    "rareté",
+    "valeurs",
+    "effet (non couvert par les captures)"
+   ]
+  },
+  {
+   "id": "sea-50",
+   "number": 50,
+   "nameEn": "Seasonite violette — symbole B2",
+   "nameFr": null,
+   "nameFrStatus": "à fournir",
+   "nameStatus": "provisoire : nom officiel à fournir",
+   "category": "Seasonite",
+   "color": "violette",
+   "symbol": "B2",
+   "rarity": null,
+   "image": "/assets/seasonites/sea-50.png",
+   "square": true,
+   "effect": null,
+   "cookies": [],
+   "note": null,
+   "sources": [
+    "src-user-seasonites"
+   ],
+   "missing": [
+    "nom officiel",
+    "effet",
+    "rareté",
+    "valeurs",
+    "effet (non couvert par les captures)"
+   ]
+  },
+  {
+   "id": "sea-51",
+   "number": 51,
+   "nameEn": "Seasonite violette — symbole B3",
+   "nameFr": null,
+   "nameFrStatus": "à fournir",
+   "nameStatus": "provisoire : nom officiel à fournir",
+   "category": "Seasonite",
+   "color": "violette",
+   "symbol": "B3",
+   "rarity": null,
+   "image": "/assets/seasonites/sea-51.png",
+   "square": true,
+   "effect": null,
+   "cookies": [],
+   "note": null,
+   "sources": [
+    "src-user-seasonites"
+   ],
+   "missing": [
+    "nom officiel",
+    "effet",
+    "rareté",
+    "valeurs",
+    "effet (non couvert par les captures)"
+   ]
+  },
+  {
+   "id": "sea-52",
+   "number": 52,
+   "nameEn": "Seasonite violette — symbole B4",
+   "nameFr": null,
+   "nameFrStatus": "à fournir",
+   "nameStatus": "provisoire : nom officiel à fournir",
+   "category": "Seasonite",
+   "color": "violette",
+   "symbol": "B4",
+   "rarity": null,
+   "image": "/assets/seasonites/sea-52.png",
+   "square": true,
+   "effect": null,
+   "cookies": [],
+   "note": null,
+   "sources": [
+    "src-user-seasonites"
+   ],
+   "missing": [
+    "nom officiel",
+    "effet",
+    "rareté",
+    "valeurs",
+    "effet (non couvert par les captures)"
+   ]
+  },
+  {
+   "id": "sea-53",
+   "number": 53,
+   "nameEn": "Seasonite violette — symbole B5",
+   "nameFr": null,
+   "nameFrStatus": "à fournir",
+   "nameStatus": "provisoire : nom officiel à fournir",
+   "category": "Seasonite",
+   "color": "violette",
+   "symbol": "B5",
+   "rarity": null,
+   "image": "/assets/seasonites/sea-53.png",
+   "square": true,
+   "effect": null,
+   "cookies": [],
+   "note": null,
+   "sources": [
+    "src-user-seasonites"
+   ],
+   "missing": [
+    "nom officiel",
+    "effet",
+    "rareté",
+    "valeurs",
+    "effet (non couvert par les captures)"
+   ]
+  },
+  {
+   "id": "sea-54",
+   "number": 54,
+   "nameEn": "Seasonite violette — symbole B6",
+   "nameFr": null,
+   "nameFrStatus": "à fournir",
+   "nameStatus": "provisoire : nom officiel à fournir",
+   "category": "Seasonite",
+   "color": "violette",
+   "symbol": "B6",
+   "rarity": null,
+   "image": "/assets/seasonites/sea-54.png",
+   "square": true,
+   "effect": null,
+   "cookies": [],
+   "note": null,
+   "sources": [
+    "src-user-seasonites"
+   ],
+   "missing": [
+    "nom officiel",
+    "effet",
+    "rareté",
+    "valeurs",
+    "effet (non couvert par les captures)"
+   ]
+  },
+  {
+   "id": "sea-55",
+   "number": 55,
+   "nameEn": "Seasonite turquoise — symbole B1",
+   "nameFr": null,
+   "nameFrStatus": "à fournir",
+   "nameStatus": "provisoire : nom officiel à fournir",
+   "category": "Seasonite",
+   "color": "turquoise",
+   "symbol": "B1",
+   "rarity": null,
+   "image": "/assets/seasonites/sea-55.png",
+   "square": true,
+   "effect": null,
+   "cookies": [],
+   "note": null,
+   "sources": [
+    "src-user-seasonites"
+   ],
+   "missing": [
+    "nom officiel",
+    "effet",
+    "rareté",
+    "valeurs",
+    "effet (non couvert par les captures)"
+   ]
+  },
+  {
+   "id": "sea-56",
+   "number": 56,
+   "nameEn": "Seasonite turquoise — symbole B2",
+   "nameFr": null,
+   "nameFrStatus": "à fournir",
+   "nameStatus": "provisoire : nom officiel à fournir",
+   "category": "Seasonite",
+   "color": "turquoise",
+   "symbol": "B2",
+   "rarity": null,
+   "image": "/assets/seasonites/sea-56.png",
+   "square": true,
+   "effect": null,
+   "cookies": [],
+   "note": null,
+   "sources": [
+    "src-user-seasonites"
+   ],
+   "missing": [
+    "nom officiel",
+    "effet",
+    "rareté",
+    "valeurs",
+    "effet (non couvert par les captures)"
+   ]
+  },
+  {
+   "id": "sea-57",
+   "number": 57,
+   "nameEn": "Seasonite turquoise — symbole B3",
+   "nameFr": null,
+   "nameFrStatus": "à fournir",
+   "nameStatus": "provisoire : nom officiel à fournir",
+   "category": "Seasonite",
+   "color": "turquoise",
+   "symbol": "B3",
+   "rarity": null,
+   "image": "/assets/seasonites/sea-57.png",
+   "square": true,
+   "effect": null,
+   "cookies": [],
+   "note": null,
+   "sources": [
+    "src-user-seasonites"
+   ],
+   "missing": [
+    "nom officiel",
+    "effet",
+    "rareté",
+    "valeurs",
+    "effet (non couvert par les captures)"
+   ]
+  },
+  {
+   "id": "sea-58",
+   "number": 58,
+   "nameEn": "Seasonite turquoise — symbole B4",
+   "nameFr": null,
+   "nameFrStatus": "à fournir",
+   "nameStatus": "provisoire : nom officiel à fournir",
+   "category": "Seasonite",
+   "color": "turquoise",
+   "symbol": "B4",
+   "rarity": null,
+   "image": "/assets/seasonites/sea-58.png",
+   "square": true,
+   "effect": null,
+   "cookies": [],
+   "note": null,
+   "sources": [
+    "src-user-seasonites"
+   ],
+   "missing": [
+    "nom officiel",
+    "effet",
+    "rareté",
+    "valeurs",
+    "effet (non couvert par les captures)"
+   ]
+  },
+  {
+   "id": "sea-59",
+   "number": 59,
+   "nameEn": "Seasonite turquoise — symbole B5",
+   "nameFr": null,
+   "nameFrStatus": "à fournir",
+   "nameStatus": "provisoire : nom officiel à fournir",
+   "category": "Seasonite",
+   "color": "turquoise",
+   "symbol": "B5",
+   "rarity": null,
+   "image": "/assets/seasonites/sea-59.png",
+   "square": true,
+   "effect": null,
+   "cookies": [],
+   "note": null,
+   "sources": [
+    "src-user-seasonites"
+   ],
+   "missing": [
+    "nom officiel",
+    "effet",
+    "rareté",
+    "valeurs",
+    "effet (non couvert par les captures)"
+   ]
+  },
+  {
+   "id": "sea-60",
+   "number": 60,
+   "nameEn": "Seasonite turquoise — symbole B6",
+   "nameFr": null,
+   "nameFrStatus": "à fournir",
+   "nameStatus": "provisoire : nom officiel à fournir",
+   "category": "Seasonite",
+   "color": "turquoise",
+   "symbol": "B6",
+   "rarity": null,
+   "image": "/assets/seasonites/sea-60.png",
+   "square": true,
+   "effect": null,
+   "cookies": [],
+   "note": null,
+   "sources": [
+    "src-user-seasonites"
+   ],
+   "missing": [
+    "nom officiel",
+    "effet",
+    "rareté",
+    "valeurs",
+    "effet (non couvert par les captures)"
+   ]
+  },
+  {
+   "id": "sea-61",
+   "number": 61,
+   "nameEn": "Vanilla Almond: Trusty Breeder",
+   "nameFr": null,
+   "nameFrStatus": "à fournir",
+   "nameStatus": null,
+   "category": "Seasonite",
+   "color": "grise (pâle)",
+   "symbol": "A1",
+   "rarity": "super épique",
+   "image": "/assets/seasonites/sea-61.png",
+   "square": true,
+   "effect": {
+    "nameEn": "Trusty Breeder",
+    "triggerEn": "Summoning grants the Trusty Breeder effect",
+    "textEn": "Trusty Breeder: Elemental Burst damage +75%, Elemental Damage of nearby allies +15% (Duration: 30 sec)",
+    "triggerFr": "Invoquer donne l'effet Trusty Breeder",
+    "textFr": "Trusty Breeder : dégâts d'éclatement élémentaire +75 %, dégâts élémentaires des alliés proches +15 % (durée 30 s)"
+   },
+   "cookies": [],
+   "note": "Pierre « Vanilla Almond » (blanche). Apparence pâle dans le lot d'icônes fourni.",
+   "sources": [
+    "src-user-seasonites"
+   ],
+   "missing": [],
+   "effectId": "eff-3",
+   "stone": "Vanilla Almond",
+   "secondary": {
+    "en": [
+     "Passive Skill damage +15%",
+     "Passive Skill damage +15%",
+     "CRIT Damage +25%"
+    ],
+    "fr": [
+     "Dégâts de la compétence passive +15 %",
+     "Dégâts de la compétence passive +15 %",
+     "Dégâts critiques +25 %"
+    ]
+   }
+  },
+  {
+   "id": "sea-62",
+   "number": 62,
+   "nameEn": "Vanilla Almond: Spiritualist's Efforts",
+   "nameFr": null,
+   "nameFrStatus": "à fournir",
+   "nameStatus": null,
+   "category": "Seasonite",
+   "color": "grise (pâle)",
+   "symbol": "A2",
+   "rarity": "super épique",
+   "image": "/assets/seasonites/sea-62.png",
+   "square": true,
+   "effect": {
+    "nameEn": "Spiritualist's Efforts",
+    "triggerEn": "Elemental Bursts from the equipped Cookie's Elemental Tags grant the Spiritualist's Efforts effect to all allies",
+    "textEn": "Spiritualist's Efforts: Movement Speed +10%, Attack Speed +10%, CRIT Damage +50% (Duration: 15 sec)",
+    "triggerFr": "Les éclatements élémentaires issus des tags élémentaires du Cookie équipé donnent l'effet Spiritualist's Efforts à tous les alliés",
+    "textFr": "Spiritualist's Efforts : vitesse de déplacement +10 %, vitesse d'attaque +10 %, dégâts critiques +50 % (durée 15 s)"
+   },
+   "cookies": [],
+   "note": "Pierre « Vanilla Almond » (blanche). Apparence pâle dans le lot d'icônes fourni.",
+   "sources": [
+    "src-user-seasonites"
+   ],
+   "missing": [],
+   "effectId": "eff-4",
+   "stone": "Vanilla Almond",
+   "secondary": {
+    "en": [
+     "Passive Skill damage +15%",
+     "Passive Skill damage +15%",
+     "CRIT Damage +25%"
+    ],
+    "fr": [
+     "Dégâts de la compétence passive +15 %",
+     "Dégâts de la compétence passive +15 %",
+     "Dégâts critiques +25 %"
+    ]
+   }
+  },
+  {
+   "id": "sea-63",
+   "number": 63,
+   "nameEn": "Vanilla Almond: Solid Fighter",
+   "nameFr": null,
+   "nameFrStatus": "à fournir",
+   "nameStatus": null,
+   "category": "Seasonite",
+   "color": "grise (pâle)",
+   "symbol": "A3",
+   "rarity": "super épique",
+   "image": "/assets/seasonites/sea-63.png",
+   "square": true,
+   "effect": {
+    "nameEn": "Solid Fighter",
+    "triggerEn": "Dashing grants the Bad Joints and Powerful effects",
+    "textEn": "Bad Joints: Movement Speed -40% (Duration: 2 sec). Powerful: Special Skill damage +40%, Ultimate Damage +40% (Duration: 10 sec)",
+    "triggerFr": "Esquiver (dash) donne les effets Bad Joints et Powerful",
+    "textFr": "Bad Joints : vitesse de déplacement −40 % (durée 2 s). Powerful : dégâts de la compétence spéciale +40 %, dégâts de l'ultime +40 % (durée 10 s)"
+   },
+   "cookies": [],
+   "note": "Pierre « Vanilla Almond » (blanche). Apparence pâle dans le lot d'icônes fourni.",
+   "sources": [
+    "src-user-seasonites"
+   ],
+   "missing": [],
+   "effectId": "eff-5",
+   "stone": "Vanilla Almond",
+   "secondary": {
+    "en": [
+     "Passive Skill damage +15%",
+     "Passive Skill damage +15%",
+     "CRIT Damage +25%"
+    ],
+    "fr": [
+     "Dégâts de la compétence passive +15 %",
+     "Dégâts de la compétence passive +15 %",
+     "Dégâts critiques +25 %"
+    ]
+   }
+  },
+  {
+   "id": "sea-64",
+   "number": 64,
+   "nameEn": "Vanilla Almond: Hunter's Instinct",
+   "nameFr": null,
+   "nameFrStatus": "à fournir",
+   "nameStatus": null,
+   "category": "Seasonite",
+   "color": "grise (pâle)",
+   "symbol": "A4",
+   "rarity": "super épique",
+   "image": "/assets/seasonites/sea-64.png",
+   "square": true,
+   "effect": {
+    "nameEn": "Hunter's Instinct",
+    "triggerEn": "Defeating an enemy grants the Hunter's Instinct effect",
+    "textEn": "Hunter's Instinct: Attack Speed +5%, Total Damage +5% (Duration: 15 sec, Stacks up to 6)",
+    "triggerFr": "Vaincre un ennemi donne l'effet Hunter's Instinct",
+    "textFr": "Hunter's Instinct : vitesse d'attaque +5 %, dégâts totaux +5 % (durée 15 s, cumul jusqu'à 6)"
+   },
+   "cookies": [],
+   "note": "Pierre « Vanilla Almond » (blanche). Apparence pâle dans le lot d'icônes fourni.",
+   "sources": [
+    "src-user-seasonites"
+   ],
+   "missing": [],
+   "effectId": "eff-6",
+   "stone": "Vanilla Almond",
+   "secondary": {
+    "en": [
+     "Passive Skill damage +15%",
+     "Passive Skill damage +15%",
+     "CRIT Damage +25%"
+    ],
+    "fr": [
+     "Dégâts de la compétence passive +15 %",
+     "Dégâts de la compétence passive +15 %",
+     "Dégâts critiques +25 %"
+    ]
+   }
+  },
+  {
+   "id": "sea-65",
+   "number": 65,
+   "nameEn": "Vanilla Almond: Great Ruler",
+   "nameFr": null,
+   "nameFrStatus": "à fournir",
+   "nameStatus": null,
+   "category": "Seasonite",
+   "color": "grise (pâle)",
+   "symbol": "A5",
+   "rarity": "super épique",
+   "image": "/assets/seasonites/sea-65.png",
+   "square": true,
+   "effect": {
+    "nameEn": "Great Ruler",
+    "triggerEn": "Using the Ultimate grants the Great Ruler effect",
+    "textEn": "Great Ruler: Ultimate damage +60% (Duration: 15 sec, Cooldown: 25 sec)",
+    "triggerFr": "Utiliser l'ultime donne l'effet Great Ruler",
+    "textFr": "Great Ruler : dégâts de l'ultime +60 % (durée 15 s, recharge 25 s)"
+   },
+   "cookies": [],
+   "note": "Pierre « Vanilla Almond » (blanche). Apparence pâle dans le lot d'icônes fourni.",
+   "sources": [
+    "src-user-seasonites"
+   ],
+   "missing": [],
+   "effectId": "eff-7",
+   "stone": "Vanilla Almond",
+   "secondary": {
+    "en": [
+     "Passive Skill damage +15%",
+     "Passive Skill damage +15%",
+     "CRIT Damage +25%"
+    ],
+    "fr": [
+     "Dégâts de la compétence passive +15 %",
+     "Dégâts de la compétence passive +15 %",
+     "Dégâts critiques +25 %"
+    ]
+   }
+  },
+  {
+   "id": "sea-66",
+   "number": 66,
+   "nameEn": "Vanilla Almond: Unstoppable Raider",
+   "nameFr": null,
+   "nameFrStatus": "à fournir",
+   "nameStatus": null,
+   "category": "Seasonite",
+   "color": "grise (pâle)",
+   "symbol": "A6",
+   "rarity": "super épique",
+   "image": "/assets/seasonites/sea-66.png",
+   "square": true,
+   "effect": {
+    "nameEn": "Unstoppable Raider",
+    "triggerEn": "Using the Special Skill grants the Unstoppable Raider effect",
+    "textEn": "Unstoppable Raider: Special Skill damage +45%, Ultimate damage +30% (Duration: 30 sec)",
+    "triggerFr": "Utiliser la compétence spéciale donne l'effet Unstoppable Raider",
+    "textFr": "Unstoppable Raider : dégâts de la compétence spéciale +45 %, dégâts de l'ultime +30 % (durée 30 s)"
+   },
+   "cookies": [],
+   "note": "Pierre « Vanilla Almond » (blanche). Apparence pâle dans le lot d'icônes fourni.",
+   "sources": [
+    "src-user-seasonites"
+   ],
+   "missing": [],
+   "effectId": "eff-8",
+   "stone": "Vanilla Almond",
+   "secondary": {
+    "en": [
+     "Passive Skill damage +15%",
+     "Passive Skill damage +15%",
+     "CRIT Damage +25%"
+    ],
+    "fr": [
+     "Dégâts de la compétence passive +15 %",
+     "Dégâts de la compétence passive +15 %",
+     "Dégâts critiques +25 %"
+    ]
+   }
+  },
+  {
+   "id": "sea-67",
+   "number": 67,
+   "nameEn": "Vanilla Almond: Honorable Chivalry",
+   "nameFr": null,
+   "nameFrStatus": "à fournir",
+   "nameStatus": null,
+   "category": "Seasonite",
+   "color": "grise (pâle)",
+   "symbol": "A7",
+   "rarity": "super épique",
+   "image": "/assets/seasonites/sea-67.png",
+   "square": true,
+   "effect": {
+    "nameEn": "Honorable Chivalry",
+    "triggerEn": "Direct hits with Basic Attacks grant the Honorable Chivalry effect",
+    "textEn": "Honorable Chivalry: Basic Attack damage +45%, Special Skill damage +30% (Duration: 8 sec)",
+    "triggerFr": "Les coups directs d'attaque de base donnent l'effet Honorable Chivalry",
+    "textFr": "Honorable Chivalry : dégâts de l'attaque de base +45 %, dégâts de la compétence spéciale +30 % (durée 8 s)"
+   },
+   "cookies": [],
+   "note": "Pierre « Vanilla Almond » (blanche). Apparence pâle dans le lot d'icônes fourni.",
+   "sources": [
+    "src-user-seasonites"
+   ],
+   "missing": [],
+   "effectId": "eff-9",
+   "stone": "Vanilla Almond",
+   "secondary": {
+    "en": [
+     "Passive Skill damage +15%",
+     "Passive Skill damage +15%",
+     "CRIT Damage +25%"
+    ],
+    "fr": [
+     "Dégâts de la compétence passive +15 %",
+     "Dégâts de la compétence passive +15 %",
+     "Dégâts critiques +25 %"
+    ]
+   }
+  },
+  {
+   "id": "sea-68",
+   "number": 68,
+   "nameEn": "Vanilla Almond: Charging Chariot",
+   "nameFr": null,
+   "nameFrStatus": "à fournir",
+   "nameStatus": null,
+   "category": "Seasonite",
+   "color": "grise (pâle)",
+   "symbol": "A8",
+   "rarity": "super épique",
+   "image": "/assets/seasonites/sea-68.png",
+   "square": true,
+   "effect": {
+    "nameEn": "Charging Chariot",
+    "triggerEn": "Direct hits with all attacks have increased knockback and grant the Charging Chariot effect",
+    "textEn": "Charging Chariot: Attack Speed +12%, Movement Speed +12%, Total Damage +12% (Duration: 4 sec)",
+    "triggerFr": "Les coups directs de toutes les attaques ont un recul accru et donnent l'effet Charging Chariot",
+    "textFr": "Charging Chariot : vitesse d'attaque +12 %, vitesse de déplacement +12 %, dégâts totaux +12 % (durée 4 s)"
+   },
+   "cookies": [],
+   "note": "Pierre « Vanilla Almond » (blanche). Apparence pâle dans le lot d'icônes fourni.",
+   "sources": [
+    "src-user-seasonites"
+   ],
+   "missing": [],
+   "effectId": "eff-10",
+   "stone": "Vanilla Almond",
+   "secondary": {
+    "en": [
+     "Passive Skill damage +15%",
+     "Passive Skill damage +15%",
+     "CRIT Damage +25%"
+    ],
+    "fr": [
+     "Dégâts de la compétence passive +15 %",
+     "Dégâts de la compétence passive +15 %",
+     "Dégâts critiques +25 %"
+    ]
+   }
+  },
+  {
+   "id": "sea-69",
+   "number": 69,
+   "nameEn": "Vanilla Almond: Shining Galaxy",
+   "nameFr": null,
+   "nameFrStatus": "à fournir",
+   "nameStatus": null,
+   "category": "Seasonite",
+   "color": "grise (pâle)",
+   "symbol": "A9",
+   "rarity": "super épique",
+   "image": "/assets/seasonites/sea-69.png",
+   "square": true,
+   "effect": {
+    "nameEn": "Shining Galaxy",
+    "triggerEn": "Elemental Bursts from your Elemental Tags grant the Shining Galaxy effect to all allies",
+    "textEn": "Shining Galaxy: Elemental Damage +45%, DEF Penetration +8% (Duration: 15 sec)",
+    "triggerFr": "Les éclatements élémentaires de vos tags élémentaires donnent l'effet Shining Galaxy à tous les alliés",
+    "textFr": "Shining Galaxy : dégâts élémentaires +45 %, pénétration de DEF +8 % (durée 15 s)"
+   },
+   "cookies": [],
+   "note": "Pierre « Vanilla Almond » (blanche). Apparence pâle dans le lot d'icônes fourni.",
+   "sources": [
+    "src-user-seasonites"
+   ],
+   "missing": [],
+   "effectId": "eff-11",
+   "stone": "Vanilla Almond",
+   "secondary": {
+    "en": [
+     "Passive Skill damage +15%",
+     "Passive Skill damage +15%",
+     "CRIT Damage +25%"
+    ],
+    "fr": [
+     "Dégâts de la compétence passive +15 %",
+     "Dégâts de la compétence passive +15 %",
+     "Dégâts critiques +25 %"
+    ]
+   }
+  },
+  {
+   "id": "sea-70",
+   "number": 70,
+   "nameEn": "Vanilla Almond: Pursuer's Resolve",
+   "nameFr": null,
+   "nameFrStatus": "à fournir",
+   "nameStatus": null,
+   "category": "Seasonite",
+   "color": "grise (pâle)",
+   "symbol": "A10",
+   "rarity": "super épique",
+   "image": "/assets/seasonites/sea-70.png",
+   "square": true,
+   "effect": {
+    "nameEn": "Pursuer's Resolve",
+    "triggerEn": "The current Cookie gains the Pursuer's Resolve effect while near a boss",
+    "textEn": "Pursuer's Resolve: Movement Speed +10%, Total Damage +30%",
+    "triggerFr": "Le Cookie actuel obtient l'effet Pursuer's Resolve quand il est près d'un boss",
+    "textFr": "Pursuer's Resolve : vitesse de déplacement +10 %, dégâts totaux +30 %"
+   },
+   "cookies": [],
+   "note": "Pierre « Vanilla Almond » (blanche). Apparence pâle dans le lot d'icônes fourni.",
+   "sources": [
+    "src-user-seasonites"
+   ],
+   "missing": [],
+   "effectId": "eff-12",
+   "stone": "Vanilla Almond",
+   "secondary": {
+    "en": [
+     "Passive Skill damage +15%",
+     "Passive Skill damage +15%",
+     "CRIT Damage +25%"
+    ],
+    "fr": [
+     "Dégâts de la compétence passive +15 %",
+     "Dégâts de la compétence passive +15 %",
+     "Dégâts critiques +25 %"
+    ]
+   }
+  }
+ ],
+ "seasoniteEffects": [
+  {
+   "id": "eff-1",
+   "order": 1,
+   "nameEn": "Fierce Vanguard",
+   "triggerEn": "Hits with the Passive Skill grant the Fierce Vanguard effect",
+   "textEn": "Fierce Vanguard: Passive Skill damage +6%, All Elemental damage +6% (Duration: 20 sec, Stacks up to 5)",
+   "triggerFr": "Les coups portés avec la compétence passive donnent l'effet Fierce Vanguard",
+   "textFr": "Fierce Vanguard : dégâts de la compétence passive +6 %, tous les dégâts élémentaires +6 % (durée 20 s, cumul jusqu'à 5)",
+   "frStatus": "traduction du site, provisoire",
+   "source": "src-user-seasonite-effects"
+  },
+  {
+   "id": "eff-2",
+   "order": 2,
+   "nameEn": "Unstoppable Growth",
+   "triggerEn": "Using the Ultimate grants the Unstoppable Growth effect",
+   "textEn": "Unstoppable Growth: All Skill damage +25% (Duration: 30 sec)",
+   "triggerFr": "Utiliser l'ultime donne l'effet Unstoppable Growth",
+   "textFr": "Unstoppable Growth : dégâts de toutes les compétences +25 % (durée 30 s)",
+   "frStatus": "traduction du site, provisoire",
+   "source": "src-user-seasonite-effects"
+  },
+  {
+   "id": "eff-3",
+   "order": 3,
+   "nameEn": "Trusty Breeder",
+   "triggerEn": "Summoning grants the Trusty Breeder effect",
+   "textEn": "Trusty Breeder: Elemental Burst damage +75%, Elemental Damage of nearby allies +15% (Duration: 30 sec)",
+   "triggerFr": "Invoquer donne l'effet Trusty Breeder",
+   "textFr": "Trusty Breeder : dégâts d'éclatement élémentaire +75 %, dégâts élémentaires des alliés proches +15 % (durée 30 s)",
+   "frStatus": "traduction du site, provisoire",
+   "source": "src-user-seasonite-effects"
+  },
+  {
+   "id": "eff-4",
+   "order": 4,
+   "nameEn": "Spiritualist's Efforts",
+   "triggerEn": "Elemental Bursts from the equipped Cookie's Elemental Tags grant the Spiritualist's Efforts effect to all allies",
+   "textEn": "Spiritualist's Efforts: Movement Speed +10%, Attack Speed +10%, CRIT Damage +50% (Duration: 15 sec)",
+   "triggerFr": "Les éclatements élémentaires issus des tags élémentaires du Cookie équipé donnent l'effet Spiritualist's Efforts à tous les alliés",
+   "textFr": "Spiritualist's Efforts : vitesse de déplacement +10 %, vitesse d'attaque +10 %, dégâts critiques +50 % (durée 15 s)",
+   "frStatus": "traduction du site, provisoire",
+   "source": "src-user-seasonite-effects"
+  },
+  {
+   "id": "eff-5",
+   "order": 5,
+   "nameEn": "Solid Fighter",
+   "triggerEn": "Dashing grants the Bad Joints and Powerful effects",
+   "textEn": "Bad Joints: Movement Speed -40% (Duration: 2 sec). Powerful: Special Skill damage +40%, Ultimate Damage +40% (Duration: 10 sec)",
+   "triggerFr": "Esquiver (dash) donne les effets Bad Joints et Powerful",
+   "textFr": "Bad Joints : vitesse de déplacement −40 % (durée 2 s). Powerful : dégâts de la compétence spéciale +40 %, dégâts de l'ultime +40 % (durée 10 s)",
+   "frStatus": "traduction du site, provisoire",
+   "source": "src-user-seasonite-effects"
+  },
+  {
+   "id": "eff-6",
+   "order": 6,
+   "nameEn": "Hunter's Instinct",
+   "triggerEn": "Defeating an enemy grants the Hunter's Instinct effect",
+   "textEn": "Hunter's Instinct: Attack Speed +5%, Total Damage +5% (Duration: 15 sec, Stacks up to 6)",
+   "triggerFr": "Vaincre un ennemi donne l'effet Hunter's Instinct",
+   "textFr": "Hunter's Instinct : vitesse d'attaque +5 %, dégâts totaux +5 % (durée 15 s, cumul jusqu'à 6)",
+   "frStatus": "traduction du site, provisoire",
+   "source": "src-user-seasonite-effects"
+  },
+  {
+   "id": "eff-7",
+   "order": 7,
+   "nameEn": "Great Ruler",
+   "triggerEn": "Using the Ultimate grants the Great Ruler effect",
+   "textEn": "Great Ruler: Ultimate damage +60% (Duration: 15 sec, Cooldown: 25 sec)",
+   "triggerFr": "Utiliser l'ultime donne l'effet Great Ruler",
+   "textFr": "Great Ruler : dégâts de l'ultime +60 % (durée 15 s, recharge 25 s)",
+   "frStatus": "traduction du site, provisoire",
+   "source": "src-user-seasonite-effects"
+  },
+  {
+   "id": "eff-8",
+   "order": 8,
+   "nameEn": "Unstoppable Raider",
+   "triggerEn": "Using the Special Skill grants the Unstoppable Raider effect",
+   "textEn": "Unstoppable Raider: Special Skill damage +45%, Ultimate damage +30% (Duration: 30 sec)",
+   "triggerFr": "Utiliser la compétence spéciale donne l'effet Unstoppable Raider",
+   "textFr": "Unstoppable Raider : dégâts de la compétence spéciale +45 %, dégâts de l'ultime +30 % (durée 30 s)",
+   "frStatus": "traduction du site, provisoire",
+   "source": "src-user-seasonite-effects"
+  },
+  {
+   "id": "eff-9",
+   "order": 9,
+   "nameEn": "Honorable Chivalry",
+   "triggerEn": "Direct hits with Basic Attacks grant the Honorable Chivalry effect",
+   "textEn": "Honorable Chivalry: Basic Attack damage +45%, Special Skill damage +30% (Duration: 8 sec)",
+   "triggerFr": "Les coups directs d'attaque de base donnent l'effet Honorable Chivalry",
+   "textFr": "Honorable Chivalry : dégâts de l'attaque de base +45 %, dégâts de la compétence spéciale +30 % (durée 8 s)",
+   "frStatus": "traduction du site, provisoire",
+   "source": "src-user-seasonite-effects"
+  },
+  {
+   "id": "eff-10",
+   "order": 10,
+   "nameEn": "Charging Chariot",
+   "triggerEn": "Direct hits with all attacks have increased knockback and grant the Charging Chariot effect",
+   "textEn": "Charging Chariot: Attack Speed +12%, Movement Speed +12%, Total Damage +12% (Duration: 4 sec)",
+   "triggerFr": "Les coups directs de toutes les attaques ont un recul accru et donnent l'effet Charging Chariot",
+   "textFr": "Charging Chariot : vitesse d'attaque +12 %, vitesse de déplacement +12 %, dégâts totaux +12 % (durée 4 s)",
+   "frStatus": "traduction du site, provisoire",
+   "source": "src-user-seasonite-effects"
+  },
+  {
+   "id": "eff-11",
+   "order": 11,
+   "nameEn": "Shining Galaxy",
+   "triggerEn": "Elemental Bursts from your Elemental Tags grant the Shining Galaxy effect to all allies",
+   "textEn": "Shining Galaxy: Elemental Damage +45%, DEF Penetration +8% (Duration: 15 sec)",
+   "triggerFr": "Les éclatements élémentaires de vos tags élémentaires donnent l'effet Shining Galaxy à tous les alliés",
+   "textFr": "Shining Galaxy : dégâts élémentaires +45 %, pénétration de DEF +8 % (durée 15 s)",
+   "frStatus": "traduction du site, provisoire",
+   "source": "src-user-seasonite-effects"
+  },
+  {
+   "id": "eff-12",
+   "order": 12,
+   "nameEn": "Pursuer's Resolve",
+   "triggerEn": "The current Cookie gains the Pursuer's Resolve effect while near a boss",
+   "textEn": "Pursuer's Resolve: Movement Speed +10%, Total Damage +30%",
+   "triggerFr": "Le Cookie actuel obtient l'effet Pursuer's Resolve quand il est près d'un boss",
+   "textFr": "Pursuer's Resolve : vitesse de déplacement +10 %, dégâts totaux +30 %",
+   "frStatus": "traduction du site, provisoire",
+   "source": "src-user-seasonite-effects"
+  }
+ ]
+}

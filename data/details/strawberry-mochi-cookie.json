@@ -1,0 +1,142 @@
+{
+ "source": "src-user-sheets-4",
+ "updated": "2026-12-08",
+ "overview": {
+  "quote": "« I'm a proper shrine maiden too, you know! »",
+  "usage": "Fighter Feu : builds DPS et Forgotten Hero.",
+  "usageKind": "recommandation",
+  "strengths": [],
+  "limits": []
+ },
+ "stats": [],
+ "skills": null,
+ "skillLevels": null,
+ "skillPlan": {
+  "firstTarget": "Niveau 9 : choix alternatif marqué d'un pouce levé sur la fiche.",
+  "investMore": "Niveau 12 : marqué « Best » sur la fiche. Le gain chiffré n'est pas indiqué.",
+  "kind": "recommandation"
+ },
+ "promotions": [
+  {
+   "star": 2,
+   "text": "Effet non lisible sur la fiche (icône : renard + flèche)."
+  },
+  {
+   "star": 3,
+   "text": "Effet non lisible sur la fiche (icône : silhouette + flèche)."
+  },
+  {
+   "star": 4,
+   "text": "Effet non lisible sur la fiche (icône : pot + flèche)."
+  },
+  {
+   "star": 5,
+   "text": "Effet non lisible sur la fiche (icône : renard blanc + flèche).",
+   "rating": "meilleur"
+  }
+ ],
+ "affection": {
+  "current": null,
+  "favorites": [
+   "objet 1 (icône : tissu violet) — nom à fournir",
+   "objet 2 (icône : lapin rose) — nom à fournir",
+   "objet 3 (icône : gemme rouge) — nom à fournir"
+  ],
+  "likes": [],
+  "dislikes": [
+   "objet (icône : pochette verte) — nom à fournir"
+  ],
+  "bonuses": [],
+  "title": null
+ },
+ "sesamites": {
+  "kind": "recommandation",
+  "usable": [
+   "Bleue",
+   "Rouge",
+   "Jaune"
+  ],
+  "preferred": [
+   {
+    "name": "Bleue",
+    "why": "Marquée « BEST » sur la fiche ; utilisée dans les deux builds (symbole ω : à confirmer).",
+    "stats": null,
+    "ids": [
+     "sea-18"
+    ]
+   }
+  ],
+  "alternatives": [
+   {
+    "name": "Rouge",
+    "why": "Listée sur la fiche sans précision (symbole ⊗ : à confirmer).",
+    "ids": [
+     "sea-9"
+    ]
+   },
+   {
+    "name": "Jaune",
+    "why": "Listée sur la fiche sans précision.",
+    "ids": []
+   }
+  ],
+  "note": "Symboles affichés : ω et ⊗."
+ },
+ "builds": [
+  {
+   "name": "Build DPS",
+   "setLabel": "Time Management Bureau Uniform Set (« TBD » sur la fiche, d'après vos indications)",
+   "weaponLabel": "Baguette-lanterne rose (nom à fournir)",
+   "seasonite": "Bleue",
+   "seasoniteId": "sea-18",
+   "stats": [
+    "5 taux critique",
+    "3 dégâts critiques"
+   ],
+   "kind": "recommandation"
+  },
+  {
+   "name": "Build Forgotten Hero",
+   "setLabel": "Set casque bleu et orange (nom à fournir)",
+   "weaponLabel": "Baguette-lanterne rose (nom à fournir)",
+   "seasonite": "Bleue",
+   "seasoniteId": "sea-18",
+   "stats": [
+    "2 attaque %",
+    "4 taux critique",
+    "2 dégâts critiques"
+   ],
+   "kind": "recommandation"
+  }
+ ],
+ "artifacts": [
+  {
+   "id": "one-day-with-a-mistake",
+   "rating": "meilleur"
+  }
+ ],
+ "buildNote": "Les stats viennent des builds de la fiche (le chiffre est le nombre de lignes de sous-stats visées). Noms d'armes et de sets non lisibles : décrits par leur icône, à fournir. Pierres rattachées au catalogue d'après leur symbole : à confirmer.",
+ "teams": [
+  {
+   "mode": null,
+   "label": "Équipe de la fiche",
+   "members": [
+    "strawberry-mochi-cookie",
+    "peach-cookie"
+   ],
+   "role": "Composition de la fiche : le Cookie présenté tient son propre slot, les autres sont les choix « BEST ».",
+   "synergies": [
+    "Synergies non précisées sur la fiche."
+   ],
+   "substitutes": [],
+   "why": "Équipe identifiée par comparaison d’icônes : à confirmer. Le Tagger marqué « BEST » n’est pas identifié. Artefact reconnu avec une faible confiance : à confirmer. Autres Cookies listés pour un slot sans « BEST » identifié : mala-sauce-cookie, cherry-cookie.",
+   "kind": "recommandation",
+   "sources": [
+    "src-user-sheets-4"
+   ]
+  }
+ ],
+ "theme": {
+  "fx": "embers"
+ }
+}

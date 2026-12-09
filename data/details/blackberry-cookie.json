@@ -1,0 +1,146 @@
+{
+ "source": "src-user-sheets-3",
+ "updated": "2026-12-08",
+ "overview": {
+  "quote": "« Is there anything I can do for you? »",
+  "usage": "Support Ombre : build débuffs.",
+  "usageKind": "recommandation",
+  "strengths": [],
+  "limits": []
+ },
+ "stats": [],
+ "skills": null,
+ "skillLevels": null,
+ "skillPlan": {
+  "firstTarget": "Niveau 7 : choix alternatif marqué d'un pouce levé sur la fiche.",
+  "investMore": "Niveau 10 : marqué « Best » sur la fiche. Le gain chiffré n'est pas indiqué.",
+  "kind": "recommandation"
+ },
+ "promotions": [
+  {
+   "star": 2,
+   "text": "Effet non lisible sur la fiche (icône : tourbillon).",
+   "rating": "bon choix"
+  },
+  {
+   "star": 3,
+   "text": "Effet non lisible sur la fiche (icône : silhouette + flèche)."
+  },
+  {
+   "star": 4,
+   "text": "Effet non lisible sur la fiche (icône : fantôme + flèche)."
+  },
+  {
+   "star": 5,
+   "text": "Effet non lisible sur la fiche (icône : fantômes + croix).",
+   "rating": "meilleur"
+  }
+ ],
+ "affection": {
+  "current": null,
+  "favorites": [
+   "objet 1 (icône : pierre sombre) — nom à fournir",
+   "objet 2 (icône : cristal de glace) — nom à fournir",
+   "objet 3 (icône : gemme rouge) — nom à fournir"
+  ],
+  "likes": [],
+  "dislikes": [
+   "objet (icône : écharpe blanche à motifs) — nom à fournir"
+  ],
+  "bonuses": [],
+  "title": null
+ },
+ "sesamites": {
+  "kind": "recommandation",
+  "usable": [
+   "Violette",
+   "Verte"
+  ],
+  "preferred": [
+   {
+    "name": "Violette",
+    "why": "Marquée « BEST » sur la fiche ; symbole Z (rattachement à la pierre à confirmer).",
+    "stats": null,
+    "ids": [
+     "sea-51"
+    ]
+   }
+  ],
+  "alternatives": [
+   {
+    "name": "Verte",
+    "why": "Listée sur la fiche sans précision.",
+    "ids": []
+   }
+  ],
+  "note": "Symboles affichés : Z, carré et Ψ."
+ },
+ "builds": [
+  {
+   "name": "Build",
+   "setLabel": "Set chapeau de sorcier bleu étoilé (nom à fournir)",
+   "weaponLabel": "Flamme violette (nom à fournir)",
+   "seasonite": "Violette",
+   "seasoniteId": "sea-51",
+   "stats": [
+    "2 attaque Ombre",
+    "2 attaque %",
+    "4 amplification des débuffs"
+   ],
+   "kind": "recommandation"
+  }
+ ],
+ "artifacts": [
+  {
+   "id": "beyond",
+   "rating": "meilleur"
+  },
+  {
+   "id": "found-a-cheat-key"
+  },
+  {
+   "id": "midnight-waltz"
+  }
+ ],
+ "buildNote": "Les stats viennent des builds de la fiche (le chiffre est le nombre de lignes de sous-stats visées). Noms d'armes et de sets non lisibles : décrits par leur icône, à fournir. Pierres rattachées au catalogue d'après leur symbole : à confirmer.",
+ "teams": [
+  {
+   "mode": null,
+   "label": "Équipe de la fiche",
+   "members": [
+    "melanchream-cookie",
+    "marbleberry-cookie",
+    "blackberry-cookie"
+   ],
+   "role": "Composition de la fiche : le Cookie présenté tient son propre slot, les autres sont les choix « BEST ».",
+   "synergies": [
+    "Synergies non précisées sur la fiche."
+   ],
+   "substitutes": [
+    {
+     "replace": "melanchream-cookie",
+     "with": "kohlrabi-cookie",
+     "why": "Alternative listée sur la fiche (slot Fighter)"
+    },
+    {
+     "replace": "melanchream-cookie",
+     "with": "sundae-cookie",
+     "why": "Alternative listée sur la fiche (slot Fighter)"
+    },
+    {
+     "replace": "marbleberry-cookie",
+     "with": "alchemist-cookie",
+     "why": "Alternative listée sur la fiche (slot Tagger)"
+    }
+   ],
+   "why": "Équipe identifiée par comparaison d’icônes : à confirmer.",
+   "kind": "recommandation",
+   "sources": [
+    "src-user-sheets-3"
+   ]
+  }
+ ],
+ "theme": {
+  "fx": "mist"
+ }
+}

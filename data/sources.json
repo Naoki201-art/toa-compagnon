@@ -1,0 +1,182 @@
+{
+ "src-wiki-upgrading": {
+  "title": "Cookie Upgrading (Tower of Adventures) — Cookie Run Wiki",
+  "url": "https://cookierun.wiki/w/Cookie_Upgrading_(Tower_of_Adventures)",
+  "kind": "wiki-communautaire",
+  "retrieved": "2026-12-06",
+  "note": "Niveaux, ascension, âmes/promotion. Skill Upgrading et Seasonite marqués TBA sur cette page. Total d'âmes incohérent (140 annoncé, 160 par somme)."
+ },
+ "src-wiki-boarding": {
+  "title": "Boarding Log — Cookie Run Wiki",
+  "url": "https://cookierun.wiki/w/Boarding_Log",
+  "kind": "wiki-communautaire",
+  "retrieved": "2026-12-06",
+  "note": "Système d'affection. Page indiquée comme en cours de rédaction."
+ },
+ "src-wiki-seasonite": {
+  "title": "Seasonite — Cookie Run Wiki",
+  "url": "https://cookierun.wiki/w/Seasonite",
+  "kind": "wiki-communautaire",
+  "retrieved": "2026-12-06",
+  "note": "Page en cours de rédaction : pas de valeurs de buffs, pas de liste de Cookies compatibles."
+ },
+ "src-wiki-toa": {
+  "title": "Tower of Adventures — Cookie Run Wiki",
+  "url": "https://cookierun.wiki/w/Tower_of_Adventures",
+  "kind": "wiki-communautaire",
+  "retrieved": "2026-12-06",
+  "note": "Modes, systèmes, éléments/raretés des Cookies des premiers playtests."
+ },
+ "src-wiki-list": {
+  "title": "List of Cookies/Tower of Adventures — Cookie Run Wiki",
+  "url": "https://cookierun.wiki/w/List_of_Cookies/Tower_of_Adventures",
+  "kind": "wiki-communautaire",
+  "retrieved": "2026-12-06",
+  "note": "62 Cookies listés pour 63 annoncés ; élément et rôle absents de cette page."
+ },
+ "src-wiki-chamomile": {
+  "title": "Chamomile Cookie/Tower of Adventures — Cookie Run Wiki",
+  "url": "https://cookierun.wiki/w/Chamomile_Cookie/Tower_of_Adventures",
+  "kind": "wiki-communautaire",
+  "retrieved": "2026-12-06",
+  "note": "Seule fiche Cookie détaillée lue : compétences, niveaux, promotions, affection."
+ },
+ "src-wiki-role": {
+  "title": "Role (Tower of Adventures) — Cookie Run Wiki",
+  "url": "https://cookierun.wiki/w/Role_(Tower_of_Adventures)",
+  "kind": "wiki-communautaire",
+  "retrieved": "2026-12-06",
+  "note": "Rôles Fighter / Tagger / Support et règles de tag élémentaire. Pas de règle de taille d'équipe."
+ },
+ "src-wiki-abyss": {
+  "title": "The Abyss (game mode) — Cookie Run Wiki",
+  "url": "https://cookierun.wiki/w/The_Abyss_(game_mode)",
+  "kind": "wiki-communautaire",
+  "retrieved": "2026-12-06",
+  "note": "Difficultés, Hall of Fame, saisons 2 à 4. Pas de noms de boss ni de records."
+ },
+ "src-wiki-glass": {
+  "title": "Glass Labyrinth (Game Mode) — Cookie Run Wiki",
+  "url": "https://cookierun.wiki/w/Glass_Labyrinth_(Game_Mode)",
+  "kind": "wiki-communautaire",
+  "retrieved": "2026-12-06",
+  "note": "Page ébauche : structure uniquement."
+ },
+ "src-inven-anniv2": {
+  "title": "2nd Anniversary: First 'Mystic' Attribute… — Inven Global",
+  "url": "https://www.invenglobal.com/articles/23133/cookie-run-tower-of-adventures-2nd-anniversary-first-mystic-attribute-bridging-light-and-dark-debuts",
+  "kind": "presse",
+  "retrieved": "2026-12-06",
+  "date": "2026-06-24",
+  "note": "Élément Mystic, Moonlight Cookie, chapitre Dream Train, boss Lord Nightmare."
+ },
+ "src-pockettactics-tier": {
+  "title": "Tier list — Pocket Tactics",
+  "url": "https://pockettactics.com/cookie-run-tower-of-adventures/tier-list",
+  "kind": "communautaire-classement",
+  "retrieved": "2026-12-06",
+  "date": "2025-10-14",
+  "note": "Classement communautaire daté d'octobre 2025, rôles cités pour quelques Cookies seulement, incohérences internes."
+ },
+ "src-gameleap-teams": {
+  "title": "The Best Teams for Beginners — GameLeap",
+  "url": "https://www.gameleap.com/articles/cookierun-tower-of-adventures-the-best-teams-for-beginners",
+  "kind": "recommandation-communautaire",
+  "retrieved": "2026-12-06",
+  "date": "2024-06-27",
+  "note": "Équipes de 3 Cookies. Article ancien (juin 2024) : à réévaluer."
+ },
+ "src-official-x": {
+  "title": "@CookieRunTOA — compte officiel X",
+  "url": "https://x.com/CookieRunTOA",
+  "kind": "officiel",
+  "retrieved": "2026-12-06",
+  "note": "Annonces officielles (ex. Raid stage 5, juillet 2024)."
+ },
+ "src-official-support": {
+  "title": "Support officiel CookieRun: ToA (Devsisters)",
+  "url": "https://cs-cookieruntoa.devsisters.com/hc/en-us",
+  "kind": "officiel",
+  "retrieved": "2026-12-06",
+  "note": "Aucune API publique ni OAuth tiers trouvé."
+ },
+ "src-user": {
+  "title": "Saisie de l'éditeur du site (éléments, rôles, types)",
+  "url": "/credits",
+  "kind": "communautaire-classement",
+  "retrieved": "2026-12-06",
+  "note": "Données fournies par l'éditeur du site, non recoupées avec une source publique."
+ },
+ "src-user-namu": {
+  "title": "Listes de noms de sets et d'armes (transmises par l'éditeur, origine NamuWiki)",
+  "url": "https://en.namu.wiki/w/%EC%BF%A0%ED%82%A4%EB%9F%B0:%20%EB%AA%A8%ED%97%98%EC%9D%98%20%ED%83%91/%EC%9E%A5%EB%B9%84/%EC%84%B8%ED%8A%B8",
+  "kind": "communautaire-classement",
+  "retrieved": "2026-12-06",
+  "note": "Page non ouverte directement (accès refusé) : noms collés par l'éditeur du site."
+ },
+ "src-user-sheet-gb": {
+  "title": "Fiche visuelle Gingerbrave (fournie par l'éditeur)",
+  "url": "/credits",
+  "kind": "communautaire-classement",
+  "retrieved": "2026-12-06",
+  "note": "Image de fiche : lecture visuelle ; plusieurs objets n'ont pas de nom écrit."
+ },
+ "src-user-artifacts": {
+  "title": "Capture de la liste des artefacts (fournie par l'éditeur)",
+  "url": "/credits",
+  "kind": "communautaire-classement",
+  "retrieved": "2026-12-07",
+  "note": "Capture d'écran d'un wiki (origine non précisée) : noms et illustrations ; la section de rareté « Commun » n'est pas visible."
+ },
+ "src-user-seasonites": {
+  "title": "Icônes des Seasonites (fournies par l'éditeur)",
+  "url": "/credits",
+  "kind": "communautaire-classement",
+  "retrieved": "2026-12-07",
+  "note": "70 icônes sans noms : couleur et symbole lus visuellement."
+ },
+ "src-user-seasonite-effects": {
+  "title": "Captures des effets de Seasonites (fournies par l'éditeur)",
+  "url": "/credits",
+  "kind": "communautaire-classement",
+  "retrieved": "2026-12-07",
+  "note": "12 captures d'écran du jeu : pierre rouge Pepper Ruby, rareté Super Epic."
+ },
+ "src-user-seasonite-passives": {
+  "title": "Captures des effets secondaires de Seasonites (fournies par l'éditeur)",
+  "url": "/credits",
+  "kind": "communautaire-classement",
+  "retrieved": "2026-12-07",
+  "note": "5 captures : Pepper Ruby, Sodamarine, Lemongracite, Lychee Coral, Vanilla Almond."
+ },
+ "src-user-sheets-1": {
+  "title": "Fiches Cookie fournies par l'utilisateur (lot 1 : 10 Cookies)",
+  "kind": "fourni-par-utilisateur",
+  "retrieved": "2026-12-08",
+  "note": "Images de fiches lues manuellement et par comparaison d'icônes. Les éléments non lisibles sont marqués « à fournir » ou « à confirmer »."
+ },
+ "src-user-sheets-3": {
+  "title": "Fiches Cookie fournies par l'utilisateur (lot 3 : 9 Cookies)",
+  "kind": "fourni-par-utilisateur",
+  "retrieved": "2026-12-08",
+  "note": "Images de fiches lues manuellement et par comparaison d'icônes. Les éléments non lisibles sont marqués « à fournir » ou « à confirmer »."
+ },
+ "src-user-sheets-4": {
+  "title": "Fiches Cookie fournies par l'utilisateur (lot 4 : 9 Cookies)",
+  "kind": "fourni-par-utilisateur",
+  "retrieved": "2026-12-08",
+  "note": "Images de fiches lues manuellement et par comparaison d'icônes. Les éléments non lisibles sont marqués « à fournir » ou « à confirmer »."
+ },
+ "src-user-sheets-2": {
+  "title": "Fiches Cookie fournies par l'utilisateur (lot 2 : 10 Cookies)",
+  "kind": "fourni-par-utilisateur",
+  "retrieved": "2026-12-08",
+  "note": "Images de fiches lues manuellement et par comparaison d'icônes. Les éléments non lisibles sont marqués « à fournir » ou « à confirmer »."
+ },
+ "src-user-sheets-5-6": {
+  "title": "Fiches Cookie fournies par l'utilisateur (lots 5 et 6 : 18 Cookies)",
+  "kind": "fourni-par-utilisateur",
+  "retrieved": "2026-12-08",
+  "note": "Images de fiches lues manuellement et par comparaison d'icônes. Les éléments non lisibles sont marqués « à fournir » ou « à confirmer »."
+ }
+}

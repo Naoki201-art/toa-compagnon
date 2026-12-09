@@ -1,0 +1,11 @@
+# Déploiement Render (https://render.com) : "New +" > "Blueprint" > choisir ce dépôt.
+services:
+  - type: web
+    name: toa-compagnon
+    runtime: docker
+    plan: starter          # un disque persistant nécessite une offre payante
+    healthCheckPath: /
+    disk:
+      name: data
+      mountPath: /data
+      sizeGB: 1

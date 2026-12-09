@@ -1,0 +1,144 @@
+{
+ "source": "src-user-sheets-5-6",
+ "updated": "2026-12-08",
+ "overview": {
+  "quote": "« The stars are dancing tonight... »",
+  "usage": "Support Mystique (Légendaire) : builds Support et DPS.",
+  "usageKind": "recommandation",
+  "strengths": [],
+  "limits": []
+ },
+ "stats": [],
+ "skills": null,
+ "skillLevels": null,
+ "skillPlan": {
+  "firstTarget": "Niveau 8 : choix alternatif marqué d'un pouce levé sur la fiche.",
+  "investMore": "Niveau 11 : marqué « Best » sur la fiche. Le gain chiffré n'est pas indiqué.",
+  "kind": "recommandation"
+ },
+ "promotions": [
+  {
+   "star": 2,
+   "text": "Effet non lisible sur la fiche (icône : comète).",
+   "rating": "bon choix"
+  },
+  {
+   "star": 3,
+   "text": "Effet non lisible sur la fiche (icône : constellation)."
+  },
+  {
+   "star": 4,
+   "text": "Effet non lisible sur la fiche (icône : lune).",
+   "rating": "meilleur"
+  },
+  {
+   "star": 5,
+   "text": "Effet non lisible sur la fiche (icône : silhouette + flèche)."
+  }
+ ],
+ "affection": {
+  "current": null,
+  "favorites": [
+   "objet 1 (icône : tube vert) — nom à fournir",
+   "objet 2 (icône : gemme turquoise) — nom à fournir",
+   "objet 3 (icône : pierre violette) — nom à fournir"
+  ],
+  "likes": [],
+  "dislikes": [
+   "objet (icône : parfum vert) — nom à fournir"
+  ],
+  "bonuses": [],
+  "title": null
+ },
+ "sesamites": {
+  "kind": "recommandation",
+  "usable": [
+   "Violette",
+   "Turquoise"
+  ],
+  "preferred": [
+   {
+    "name": "Violette",
+    "why": "Marquée « BEST » sur la fiche ; symboles « a », « 2 » et « + » listés (rattachement à confirmer).",
+    "stats": null,
+    "ids": []
+   }
+  ],
+  "alternatives": [
+   {
+    "name": "Turquoise",
+    "why": "Listée sur la fiche sans précision.",
+    "ids": []
+   }
+  ],
+  "note": "Pierre violette non rattachée au catalogue : à confirmer."
+ },
+ "builds": [
+  {
+   "name": "Support Build",
+   "setLabel": "Set chapeau de sorcier bleu étoilé (nom à fournir) ou version 2ᵉ rang (noms à fournir)",
+   "weaponLabel": "Clé étoile-lune (nom à fournir)",
+   "seasonite": "Violette",
+   "seasoniteId": null,
+   "stats": [
+    "4 attaque %",
+    "4 amplification des débuffs",
+    "2 attaque Mystique (seulement avec la promotion ★2)"
+   ],
+   "kind": "recommandation"
+  },
+  {
+   "name": "DPS Build",
+   "setLabel": "Set sombre vert et or (nom à fournir)",
+   "weaponLabel": "Clé étoile-lune (nom à fournir)",
+   "seasonite": "Violette",
+   "seasoniteId": null,
+   "stats": [
+    "2 attaque Mystique",
+    "2 attaque %",
+    "4 amplification des débuffs",
+    "À utiliser seulement avec la promotion ★4"
+   ],
+   "kind": "recommandation"
+  }
+ ],
+ "artifacts": [
+  {
+   "id": "moonlight-flows-quietly",
+   "rating": "meilleur"
+  },
+  {
+   "id": "an-extraordinary-birth"
+  }
+ ],
+ "buildNote": "Les stats viennent des builds de la fiche (le chiffre est le nombre de lignes de sous-stats visées). Noms d'armes et de sets non lisibles : décrits par leur icône, à fournir. Pierres rattachées au catalogue d'après leur symbole : à confirmer.",
+ "teams": [
+  {
+   "mode": null,
+   "label": "Équipe de la fiche",
+   "members": [
+    "wind-asparagus-cookie",
+    "moonlight-cookie"
+   ],
+   "role": "Composition de la fiche : le Cookie présenté tient son propre slot, les autres sont les choix « BEST ».",
+   "synergies": [
+    "Synergies non précisées sur la fiche."
+   ],
+   "substitutes": [
+    {
+     "replace": "moonlight-cookie",
+     "with": "dew-cookie",
+     "why": "Alternative listée sur la fiche (slot Support)"
+    }
+   ],
+   "why": "Équipe identifiée par comparaison d’icônes : à confirmer. Sur la fiche, la première rangée place Moonlight dans le slot Fighter (rôle à vérifier) ; la seconde rangée est l’équipe conseillée avec Moonlight en Support. Autres Cookies listés pour un slot sans « BEST » identifié : phoenix-pepper-cookie, melanchream-cookie.",
+   "kind": "recommandation",
+   "sources": [
+    "src-user-sheets-5-6"
+   ]
+  }
+ ],
+ "theme": {
+  "fx": "sparkle"
+ }
+}

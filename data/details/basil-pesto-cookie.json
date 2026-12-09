@@ -1,0 +1,146 @@
+{
+ "source": "src-user-sheets-3",
+ "updated": "2026-12-08",
+ "overview": {
+  "quote": "« I'll show ya the best cooking on this side of the tower! »",
+  "usage": "Fighter Vent : build critique.",
+  "usageKind": "recommandation",
+  "strengths": [],
+  "limits": []
+ },
+ "stats": [],
+ "skills": null,
+ "skillLevels": null,
+ "skillPlan": {
+  "firstTarget": "Niveau 9 : choix alternatif marqué d'un pouce levé sur la fiche.",
+  "investMore": "Niveau 12 : marqué « Best » sur la fiche. Le gain chiffré n'est pas indiqué.",
+  "kind": "recommandation"
+ },
+ "promotions": [
+  {
+   "star": 2,
+   "text": "Effet non lisible sur la fiche (icône : mégaphone + croix).",
+   "rating": "bon choix"
+  },
+  {
+   "star": 3,
+   "text": "Effet non lisible sur la fiche (icône : silhouette + flèche)."
+  },
+  {
+   "star": 4,
+   "text": "Effet non lisible sur la fiche (icône : fleur + flèche).",
+   "rating": "meilleur"
+  },
+  {
+   "star": 5,
+   "text": "Effet non lisible sur la fiche (icône : fleur + piédestal)."
+  }
+ ],
+ "affection": {
+  "current": null,
+  "favorites": [
+   "objet 1 (icône : brioche à la cannelle) — nom à fournir",
+   "objet 2 (icône : tranches vertes) — nom à fournir",
+   "objet 3 (icône : lapin rose) — nom à fournir"
+  ],
+  "likes": [],
+  "dislikes": [
+   "objet (icône : parchemin) — nom à fournir"
+  ],
+  "bonuses": [],
+  "title": null
+ },
+ "sesamites": {
+  "kind": "recommandation",
+  "usable": [
+   "Rouge",
+   "Jaune",
+   "Bleue"
+  ],
+  "preferred": [
+   {
+    "name": "Rouge",
+    "why": "Marquée « BEST » sur la fiche ; symbole Z.",
+    "stats": null,
+    "ids": [
+     "sea-12"
+    ]
+   }
+  ],
+  "alternatives": [
+   {
+    "name": "Jaune",
+    "why": "Listée sur la fiche sans précision (symbole ⊗ : à confirmer).",
+    "ids": [
+     "sea-29"
+    ]
+   },
+   {
+    "name": "Bleue",
+    "why": "Listée sur la fiche sans précision (symbole 9 : à confirmer).",
+    "ids": [
+     "sea-17"
+    ]
+   }
+  ],
+  "note": "Symboles affichés : Z, ⊗ et 9."
+ },
+ "builds": [
+  {
+   "name": "Build",
+   "setLabel": "Set casque à plumes vert (nom à fournir)",
+   "weaponLabel": "Marteau (nom à fournir)",
+   "seasonite": "Rouge",
+   "seasoniteId": "sea-12",
+   "stats": [
+    "2 attaque Vent",
+    "3 attaque %",
+    "3 taux critique"
+   ],
+   "kind": "recommandation"
+  }
+ ],
+ "artifacts": [
+  {
+   "id": "running-on-the-snow-field",
+   "rating": "meilleur"
+  },
+  {
+   "id": "specialties"
+  },
+  {
+   "id": "betrayal"
+  }
+ ],
+ "buildNote": "Les stats viennent des builds de la fiche (le chiffre est le nombre de lignes de sous-stats visées). Noms d'armes et de sets non lisibles : décrits par leur icône, à fournir. Pierres rattachées au catalogue d'après leur symbole : à confirmer.",
+ "teams": [
+  {
+   "mode": null,
+   "label": "Équipe de la fiche",
+   "members": [
+    "basil-pesto-cookie",
+    "wind-asparagus-cookie",
+    "greenbell-cookie"
+   ],
+   "role": "Composition de la fiche : le Cookie présenté tient son propre slot, les autres sont les choix « BEST ».",
+   "synergies": [
+    "Synergies non précisées sur la fiche."
+   ],
+   "substitutes": [
+    {
+     "replace": "wind-asparagus-cookie",
+     "with": "plantain-cookie",
+     "why": "Alternative listée sur la fiche (slot Tagger)"
+    }
+   ],
+   "why": "Équipe identifiée par comparaison d’icônes : à confirmer.",
+   "kind": "recommandation",
+   "sources": [
+    "src-user-sheets-3"
+   ]
+  }
+ ],
+ "theme": {
+  "fx": "streaks"
+ }
+}

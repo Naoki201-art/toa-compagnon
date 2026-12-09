@@ -1,0 +1,152 @@
+{
+ "source": "src-user-sheets-5-6",
+ "updated": "2026-12-08",
+ "overview": {
+  "quote": "« The most perfect student in the academy is me! »",
+  "usage": "Fighter Eau : builds critiques (Guimauve bleue / Échalote).",
+  "usageKind": "recommandation",
+  "strengths": [],
+  "limits": []
+ },
+ "stats": [],
+ "skills": null,
+ "skillLevels": null,
+ "skillPlan": {
+  "firstTarget": "Niveau 9 : choix alternatif marqué d'un pouce levé sur la fiche.",
+  "investMore": "Niveau 12 : marqué « Best » sur la fiche. Le gain chiffré n'est pas indiqué.",
+  "kind": "recommandation"
+ },
+ "promotions": [
+  {
+   "star": 2,
+   "text": "Effet non lisible sur la fiche (icône : livre)."
+  },
+  {
+   "star": 3,
+   "text": "Effet non lisible sur la fiche (icône non décrite).",
+   "rating": "bon choix"
+  },
+  {
+   "star": 4,
+   "text": "Effet non lisible sur la fiche (icône : étoile).",
+   "rating": "meilleur"
+  },
+  {
+   "star": 5,
+   "text": "Effet non lisible sur la fiche (icône : silhouette + flèche)."
+  }
+ ],
+ "affection": {
+  "current": null,
+  "favorites": [
+   "objet 1 (icône : bouclier turquoise) — nom à fournir",
+   "objet 2 (icône : cloche blanche et or) — nom à fournir",
+   "objet 3 (icône : parfum vert) — nom à fournir"
+  ],
+  "likes": [],
+  "dislikes": [
+   "objet (icône : écharpe verte) — nom à fournir"
+  ],
+  "bonuses": [],
+  "title": null
+ },
+ "sesamites": {
+  "kind": "recommandation",
+  "usable": [
+   "Blanche",
+   "Rouge"
+  ],
+  "preferred": [
+   {
+    "name": "Blanche",
+    "why": "Marquée « BEST » sur la fiche ; pierre affichée en gris translucide (symbole à confirmer).",
+    "stats": null,
+    "ids": [
+     "sea-70"
+    ]
+   }
+  ],
+  "alternatives": [
+   {
+    "name": "Rouge",
+    "why": "Listée sur la fiche sans précision.",
+    "ids": []
+   }
+  ],
+  "note": "Symboles affichés : carré à bouclier, Z et ⊗."
+ },
+ "builds": [
+  {
+   "name": "Build 1",
+   "setLabel": "Set sombre vert et or (nom à fournir)",
+   "weaponLabel": "Grimoire bleu (nom à fournir)",
+   "seasonite": "Blanche",
+   "seasoniteId": "sea-70",
+   "stats": [
+    "2 attaque Eau",
+    "1 attaque %",
+    "3 taux critique",
+    "2 dégâts critiques"
+   ],
+   "kind": "recommandation"
+  },
+  {
+   "name": "Build 2",
+   "setLabel": "Set sombre vert et or (nom à fournir)",
+   "weaponLabel": "Grimoire bleu (nom à fournir)",
+   "seasonite": "Blanche",
+   "seasoniteId": "sea-70",
+   "stats": [
+    "1 attaque Eau",
+    "4 taux critique",
+    "3 dégâts critiques"
+   ],
+   "kind": "recommandation"
+  }
+ ],
+ "artifacts": [
+  {
+   "id": "perfect-today-too",
+   "rating": "meilleur"
+  },
+  {
+   "id": "strong-support"
+  }
+ ],
+ "buildNote": "Les stats viennent des builds de la fiche (le chiffre est le nombre de lignes de sous-stats visées). Noms d'armes et de sets non lisibles : décrits par leur icône, à fournir. Pierres rattachées au catalogue d'après leur symbole : à confirmer.",
+ "teams": [
+  {
+   "mode": null,
+   "label": "Équipe de la fiche",
+   "members": [
+    "blue-mallow-cookie",
+    "cherry-cola-cookie",
+    "dew-cookie"
+   ],
+   "role": "Composition de la fiche : le Cookie présenté tient son propre slot, les autres sont les choix « BEST ».",
+   "synergies": [
+    "Synergies non précisées sur la fiche."
+   ],
+   "substitutes": [
+    {
+     "replace": "cherry-cola-cookie",
+     "with": "wind-asparagus-cookie",
+     "why": "Alternative listée sur la fiche (slot Tagger)"
+    },
+    {
+     "replace": "dew-cookie",
+     "with": "shallot-cookie",
+     "why": "Alternative listée sur la fiche (slot Support)"
+    }
+   ],
+   "why": "Deux équipes sont listées (rangées 1 et 2) ; aucun badge « BEST » n’est lisible. Équipe identifiée par comparaison d’icônes : à confirmer. L’ordre de la ★3 « bon choix » est à confirmer.",
+   "kind": "recommandation",
+   "sources": [
+    "src-user-sheets-5-6"
+   ]
+  }
+ ],
+ "theme": {
+  "fx": "bubbles"
+ }
+}

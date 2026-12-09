@@ -1,0 +1,147 @@
+{
+ "source": "src-user-sheets-4",
+ "updated": "2026-12-08",
+ "overview": {
+  "quote": "« Time to show them what I've got! »",
+  "usage": "Tagger Eau : builds Golden Finery et Falling Stars.",
+  "usageKind": "recommandation",
+  "strengths": [],
+  "limits": []
+ },
+ "stats": [],
+ "skills": null,
+ "skillLevels": null,
+ "skillPlan": {
+  "firstTarget": "Niveau 10 : choix alternatif marqué d'un pouce levé sur la fiche.",
+  "investMore": "Niveau 12 : marqué « Best » sur la fiche. Le gain chiffré n'est pas indiqué.",
+  "kind": "recommandation"
+ },
+ "promotions": [
+  {
+   "star": 2,
+   "text": "Effet non lisible sur la fiche (icône : croissant + flèche)."
+  },
+  {
+   "star": 3,
+   "text": "Effet non lisible sur la fiche (icône : silhouette + flèche)."
+  },
+  {
+   "star": 4,
+   "text": "Effet non lisible sur la fiche (icône : épées + flèche)."
+  },
+  {
+   "star": 5,
+   "text": "Effet non lisible sur la fiche (icône : crâne XX + vague).",
+   "rating": "meilleur"
+  }
+ ],
+ "affection": {
+  "current": null,
+  "favorites": [
+   "objet 1 (icône : écharpe blanche à motifs) — nom à fournir",
+   "objet 2 (icône : bouclier turquoise) — nom à fournir",
+   "objet 3 (icône : sucette rose) — nom à fournir"
+  ],
+  "likes": [],
+  "dislikes": [
+   "objet (icône : lapin rose) — nom à fournir"
+  ],
+  "bonuses": [],
+  "title": null
+ },
+ "sesamites": {
+  "kind": "recommandation",
+  "usable": [
+   "Rose"
+  ],
+  "preferred": [
+   {
+    "name": "Rose",
+    "why": "Marquée « BEST » sur la fiche ; symbole Σ.",
+    "stats": null,
+    "ids": [
+     "sea-41"
+    ]
+   }
+  ],
+  "alternatives": [],
+  "note": "Seule pierre listée. Symboles affichés : Σ et Ψ."
+ },
+ "builds": [
+  {
+   "name": "Golden Finery",
+   "setLabel": "Set lanterne dorée (nom à fournir)",
+   "weaponLabel": "Épée à ailes (nom à fournir)",
+   "seasonite": "Rose",
+   "seasoniteId": "sea-41",
+   "stats": [
+    "2 attaque Eau",
+    "1 attaque %",
+    "4 taux critique",
+    "1 dégâts critiques"
+   ],
+   "kind": "recommandation"
+  },
+  {
+   "name": "Falling Stars",
+   "setLabel": "Set chapeau de sorcier bleu étoilé (nom à fournir)",
+   "weaponLabel": "Épée à ailes (nom à fournir)",
+   "seasonite": "Rose",
+   "seasoniteId": "sea-41",
+   "stats": [
+    "2 attaque Eau",
+    "1 attaque %",
+    "3 taux critique",
+    "2 dégâts critiques"
+   ],
+   "kind": "recommandation"
+  }
+ ],
+ "artifacts": [
+  {
+   "id": "splendid-appearance",
+   "rating": "meilleur"
+  }
+ ],
+ "buildNote": "Les stats viennent des builds de la fiche (le chiffre est le nombre de lignes de sous-stats visées). Noms d'armes et de sets non lisibles : décrits par leur icône, à fournir. Pierres rattachées au catalogue d'après leur symbole : à confirmer.",
+ "teams": [
+  {
+   "mode": null,
+   "label": "Équipe de la fiche",
+   "members": [
+    "iris-cookie",
+    "sonic-water-cookie",
+    "dew-cookie"
+   ],
+   "role": "Composition de la fiche : le Cookie présenté tient son propre slot, les autres sont les choix « BEST ».",
+   "synergies": [
+    "Synergies non précisées sur la fiche."
+   ],
+   "substitutes": [
+    {
+     "replace": "iris-cookie",
+     "with": "cream-soda-cookie",
+     "why": "Alternative listée sur la fiche (slot Fighter)"
+    },
+    {
+     "replace": "iris-cookie",
+     "with": "ice-mint-cookie",
+     "why": "Alternative listée sur la fiche (slot Fighter)"
+    },
+    {
+     "replace": "dew-cookie",
+     "with": "rockstar-cookie",
+     "why": "Alternative listée sur la fiche (slot Support)"
+    }
+   ],
+   "why": "Équipe identifiée par comparaison d’icônes : à confirmer. Artefact reconnu avec une faible confiance : à confirmer.",
+   "kind": "recommandation",
+   "sources": [
+    "src-user-sheets-4"
+   ]
+  }
+ ],
+ "theme": {
+  "fx": "bubbles"
+ }
+}

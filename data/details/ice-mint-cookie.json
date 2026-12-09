@@ -1,0 +1,155 @@
+{
+ "source": "src-user-sheets-4",
+ "updated": "2026-12-08",
+ "overview": {
+  "quote": "« No track's too rough for my board! »",
+  "usage": "Fighter Eau : deux builds critiques.",
+  "usageKind": "recommandation",
+  "strengths": [],
+  "limits": []
+ },
+ "stats": [],
+ "skills": null,
+ "skillLevels": null,
+ "skillPlan": {
+  "firstTarget": "Niveau 10 : choix alternatif marqué d'un pouce levé sur la fiche.",
+  "investMore": "Niveau 12 : marqué « Best » sur la fiche. Le gain chiffré n'est pas indiqué.",
+  "kind": "recommandation"
+ },
+ "promotions": [
+  {
+   "star": 2,
+   "text": "Effet non lisible sur la fiche (icône : cristal + flèche)."
+  },
+  {
+   "star": 3,
+   "text": "Effet non lisible sur la fiche (icône : silhouette + flèche)."
+  },
+  {
+   "star": 4,
+   "text": "Effet non lisible sur la fiche (icône : cristaux + flèche)."
+  },
+  {
+   "star": 5,
+   "text": "Effet non lisible sur la fiche (icône : flocon + flèche).",
+   "rating": "meilleur"
+  }
+ ],
+ "affection": {
+  "current": null,
+  "favorites": [
+   "objet 1 (icône : cristal de glace) — nom à fournir",
+   "objet 2 (icône : sucette rose) — nom à fournir",
+   "objet 3 (icône : ruban rouge) — nom à fournir"
+  ],
+  "likes": [],
+  "dislikes": [
+   "objet (icône : brioche à la cannelle) — nom à fournir"
+  ],
+  "bonuses": [],
+  "title": null
+ },
+ "sesamites": {
+  "kind": "recommandation",
+  "usable": [
+   "Rouge",
+   "Bleue",
+   "Jaune"
+  ],
+  "preferred": [
+   {
+    "name": "Rouge",
+    "why": "Marquée « BEST » sur la fiche ; utilisée dans le build 1 (symbole Z).",
+    "stats": null,
+    "ids": [
+     "sea-12"
+    ]
+   }
+  ],
+  "alternatives": [
+   {
+    "name": "Bleue",
+    "why": "Utilisée dans le build 2 (symbole ω : à confirmer).",
+    "ids": [
+     "sea-18"
+    ]
+   },
+   {
+    "name": "Jaune",
+    "why": "Listée sur la fiche sans précision (symbole ⊗ : à confirmer).",
+    "ids": [
+     "sea-29"
+    ]
+   }
+  ],
+  "note": "Symboles affichés : Z, ⊗ et ω."
+ },
+ "builds": [
+  {
+   "name": "Build 1",
+   "setLabel": "Time Management Bureau Uniform Set (« TBD » sur la fiche, d'après vos indications)",
+   "weaponLabel": "Lame de glace (nom à fournir)",
+   "seasonite": "Rouge",
+   "seasoniteId": "sea-12",
+   "stats": [
+    "2 attaque Eau",
+    "2 attaque %",
+    "3 taux critique",
+    "1 dégâts critiques"
+   ],
+   "kind": "recommandation"
+  },
+  {
+   "name": "Build 2",
+   "setLabel": "Set cristal (nom à fournir)",
+   "weaponLabel": "Lame de glace (nom à fournir)",
+   "seasonite": "Bleue",
+   "seasoniteId": "sea-18",
+   "stats": [
+    "2 attaque %",
+    "4 taux critique",
+    "2 dégâts critiques"
+   ],
+   "kind": "recommandation"
+  }
+ ],
+ "artifacts": [
+  {
+   "id": "running-on-the-snow-field",
+   "rating": "meilleur"
+  },
+  {
+   "id": "betrayal"
+  }
+ ],
+ "buildNote": "Les stats viennent des builds de la fiche (le chiffre est le nombre de lignes de sous-stats visées). Noms d'armes et de sets non lisibles : décrits par leur icône, à fournir. Pierres rattachées au catalogue d'après leur symbole : à confirmer.",
+ "teams": [
+  {
+   "mode": null,
+   "label": "Équipe de la fiche",
+   "members": [
+    "ice-mint-cookie",
+    "dew-cookie"
+   ],
+   "role": "Composition de la fiche : le Cookie présenté tient son propre slot, les autres sont les choix « BEST ».",
+   "synergies": [
+    "Synergies non précisées sur la fiche."
+   ],
+   "substitutes": [
+    {
+     "replace": "dew-cookie",
+     "with": "rockstar-cookie",
+     "why": "Alternative listée sur la fiche (slot Support)"
+    }
+   ],
+   "why": "Équipe identifiée par comparaison d’icônes : à confirmer. Le Tagger marqué « BEST » n’est pas identifié. Autres Cookies listés pour un slot sans « BEST » identifié : gumball-cookie.",
+   "kind": "recommandation",
+   "sources": [
+    "src-user-sheets-4"
+   ]
+  }
+ ],
+ "theme": {
+  "fx": "bubbles"
+ }
+}

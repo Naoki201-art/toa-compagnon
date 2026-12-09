@@ -1,0 +1,141 @@
+{
+ "_aide": "Copiez ce fichier en data/details/<id-du-cookie>.json. Tout champ peut rester null : la page affichera « à vérifier ». kind = 'jeu' (donnée du jeu) ou 'recommandation' (conseil de build).",
+ "source": "src-user",
+ "updated": "AAAA-MM-JJ",
+ "overview": {
+  "usage": "À quoi sert le Cookie",
+  "usageKind": "recommandation",
+  "strengths": [
+   "…"
+  ],
+  "limits": [
+   "…"
+  ]
+ },
+ "stats": [
+  {
+   "label": "PV",
+   "value": "…"
+  }
+ ],
+ "skills": [
+  {
+   "kind": "Spécial",
+   "nameEn": "…",
+   "nameFr": null,
+   "icon": "/assets/skills/<id>-1.png (optionnel)",
+   "summary": "résumé en une phrase (optionnel)",
+   "text": "effet complet. Recharge 14 s. …",
+   "cooldown": "optionnel",
+   "damage": [
+    "optionnel"
+   ],
+   "effects": [
+    "optionnel"
+   ],
+   "conditions": [
+    "optionnel"
+   ],
+   "when": "quand l'utiliser (recommandation)",
+   "whenKind": "recommandation",
+   "recommendedLevel": 6,
+   "why": "pourquoi ce niveau",
+   "priority": 1,
+   "main": true,
+   "levelColumns": [
+    2,
+    3
+   ]
+  }
+ ],
+ "skillLevels": null,
+ "skillPlan": {
+  "firstTarget": "niveau à viser en premier",
+  "investMore": "ce qu'on gagne ensuite",
+  "kind": "recommandation"
+ },
+ "promotions": [
+  {
+   "star": 1,
+   "text": "…"
+  }
+ ],
+ "affection": {
+  "current": null,
+  "favorites": [],
+  "likes": [],
+  "dislikes": [],
+  "bonuses": [
+   {
+    "level": 3,
+    "hp": 0,
+    "atk": 0,
+    "def": 0
+   }
+  ],
+  "title": null
+ },
+ "sesamites": {
+  "kind": "recommandation",
+  "usable": [
+   "…"
+  ],
+  "preferred": [
+   {
+    "name": "…",
+    "why": "…",
+    "stats": "stats ou effets à chercher"
+   }
+  ],
+  "alternatives": [
+   {
+    "name": "…",
+    "why": "…"
+   }
+  ],
+  "note": null
+ },
+ "teams": [
+  {
+   "mode": "abyss",
+   "label": "…",
+   "members": [
+    "id-cookie-1",
+    "id-cookie-2",
+    "id-cookie-3"
+   ],
+   "role": "rôle du Cookie dans l'équipe",
+   "synergies": [
+    "…"
+   ],
+   "substitutes": [
+    {
+     "replace": "id",
+     "with": "id",
+     "why": "…"
+    }
+   ],
+   "kind": "recommandation-communautaire",
+   "reference": "source, date"
+  }
+ ],
+ "equipment": {
+  "artifactEn": null,
+  "weaponEn": null
+ },
+ "tips": [
+  "conseil de progression"
+ ],
+ "theme": {
+  "fx": "mist | embers | bubbles | streaks | dust | sparkle | none (par défaut selon l'élément)",
+  "art": "/assets/art/<id>.png (optionnel : grande illustration)",
+  "vars": {
+   "bg1": "#…",
+   "bg2": "#…",
+   "acc": "#…",
+   "glow": "#…",
+   "pan": "#…"
+  }
+ },
+ "_aide_skills": "levelColumns = indices des colonnes de skillLevels.columns qui concernent cette compétence. main = compétence ouverte par défaut."
+}

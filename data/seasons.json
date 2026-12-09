@@ -1,0 +1,6 @@
+{"modeId":"abyss","current":null,"currentNote":"Aucune source consultée ne donne la saison de l'Abysse en cours au 6 décembre 2026 (dernière saison documentée : Saison 4, avec une mise à jour le 15 juillet 2026). À compléter.",
+"seasons":[
+{"id":"abyss-s2","modeId":"abyss","number":2,"nameEn":"The Witch's Curse","nameFr":null,"nameFrStatus":"à fournir","period":null,"boss":null,"notes":["31 décembre 2025 : placement automatique ajouté.","21 janvier 2026 : difficultés passées de 4 à 6 (Extreme, Chaos)."],"records":[],"recordsNote":"Aucun record ni équipe publique vérifié.","sources":["src-wiki-abyss"]},
+{"id":"abyss-s3","modeId":"abyss","number":3,"nameEn":"Lively Sleepless Streets","nameFr":null,"nameFrStatus":"à fournir","period":null,"boss":null,"notes":["24 juin 2026 : demandes d'aide et niveaux de récompense ajoutés.","Replays vidéo du Hall of Fame disponibles à partir de cette saison."],"records":[],"recordsNote":"Aucun record ni équipe publique vérifié.","sources":["src-wiki-abyss"]},
+{"id":"abyss-s4","modeId":"abyss","number":4,"nameEn":"World of Dreams","nameFr":null,"nameFrStatus":"à fournir","period":null,"boss":null,"notes":["15 juillet 2026 : récompenses Premium ajoutées aux quêtes de l'Abysse."],"records":[],"recordsNote":"Aucun record ni équipe publique vérifié.","sources":["src-wiki-abyss"]}
+]}

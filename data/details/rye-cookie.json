@@ -1,0 +1,140 @@
+{
+ "source": "src-user-sheets-2",
+ "updated": "2026-12-08",
+ "overview": {
+  "quote": "« Howdy ya, softies. Y'all need some toughenin' up. »",
+  "usage": "Fighter Vent : builds TBD et Forgotten.",
+  "usageKind": "recommandation",
+  "strengths": [],
+  "limits": []
+ },
+ "stats": [],
+ "skills": null,
+ "skillLevels": null,
+ "skillPlan": {
+  "firstTarget": "Niveau 10 : choix alternatif marqué d'un pouce levé sur la fiche.",
+  "investMore": "Niveau 12 : marqué « Best » sur la fiche. Le gain chiffré n'est pas indiqué.",
+  "kind": "recommandation"
+ },
+ "promotions": [
+  {
+   "star": 2,
+   "text": "Effet non lisible sur la fiche (icône : étoile de shérif)."
+  },
+  {
+   "star": 3,
+   "text": "Effet non lisible sur la fiche (icône : silhouette)."
+  },
+  {
+   "star": 4,
+   "text": "Effet non lisible sur la fiche (icône : horloge + flèche).",
+   "rating": "bon choix"
+  },
+  {
+   "star": 5,
+   "text": "Effet non lisible sur la fiche (icône : étoile à couronne).",
+   "rating": "meilleur"
+  }
+ ],
+ "affection": {
+  "current": null,
+  "favorites": [
+   "objet 1 (icône : barre de chocolat) — nom à fournir",
+   "objet 2 (icône : pierre sombre) — nom à fournir",
+   "objet 3 (icône : parchemin) — nom à fournir"
+  ],
+  "likes": [],
+  "dislikes": [
+   "objet (icône : orbe jaune) — nom à fournir"
+  ],
+  "bonuses": [],
+  "title": null
+ },
+ "sesamites": {
+  "kind": "recommandation",
+  "usable": [
+   "Bleue",
+   "Rouge"
+  ],
+  "preferred": [
+   {
+    "name": "Bleue",
+    "why": "Marquée « BEST » sur la fiche ; utilisée dans les deux builds (symbole ω : à confirmer).",
+    "stats": null,
+    "ids": [
+     "sea-18"
+    ]
+   }
+  ],
+  "alternatives": [
+   {
+    "name": "Rouge",
+    "why": "Listée sur la fiche sans précision.",
+    "ids": []
+   }
+  ],
+  "note": "Symboles affichés : ω, Z et ⊗."
+ },
+ "builds": [
+  {
+   "name": "Build TBD",
+   "setLabel": "Set sombre vert et or (nom à fournir)",
+   "weaponLabel": "Cor doré (nom à fournir)",
+   "seasonite": "Bleue",
+   "seasoniteId": "sea-18",
+   "stats": [
+    "2 attaque Vent",
+    "1 attaque %",
+    "4 taux critique",
+    "1 dégâts critiques"
+   ],
+   "kind": "recommandation"
+  },
+  {
+   "name": "Build Forgotten",
+   "setLabel": "Set casque bleu et orange (nom à fournir)",
+   "weaponLabel": "Cor doré (nom à fournir)",
+   "seasonite": "Bleue",
+   "seasoniteId": "sea-18",
+   "stats": [
+    "2 attaque Vent",
+    "4 attaque %",
+    "2 taux critique"
+   ],
+   "kind": "recommandation"
+  }
+ ],
+ "artifacts": [
+  {
+   "id": "aiming-in-the-heat",
+   "rating": "meilleur"
+  },
+  {
+   "id": "chase-under-the-sunset"
+  }
+ ],
+ "buildNote": "Les stats viennent des builds de la fiche (le chiffre est le nombre de lignes de sous-stats visées). Noms d'armes et de sets non lisibles : décrits par leur icône, à fournir. Pierres rattachées au catalogue d'après leur symbole : à confirmer.",
+ "teams": [
+  {
+   "mode": null,
+   "label": "Équipe de la fiche",
+   "members": [
+    "rye-cookie",
+    "greenbell-cookie"
+   ],
+   "role": "Composition de la fiche : le Cookie présenté tient son propre slot, les autres sont les choix « BEST ».",
+   "synergies": [
+    "Synergies non précisées sur la fiche."
+   ],
+   "substitutes": [],
+   "why": "Équipe identifiée par comparaison d’icônes : à confirmer. Le Tagger « BEST » n’est pas identifié. L’artefact « BEST » est reconnu avec une confiance moyenne (même visuel que Jalapeño). Autres Cookies listés pour un slot sans « BEST » identifié : plantain-cookie.",
+   "kind": "recommandation",
+   "sources": [
+    "src-user-sheets-2"
+   ]
+  }
+ ],
+ "theme": {
+  "fx": "streaks"
+ }
+}

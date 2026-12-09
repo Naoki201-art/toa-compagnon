@@ -1,0 +1,137 @@
+{
+ "source": "src-user-sheets-5-6",
+ "updated": "2026-12-08",
+ "overview": {
+  "quote": "« Will I ever get shining memories too...? »",
+  "usage": "Tagger Terre : build critique.",
+  "usageKind": "recommandation",
+  "strengths": [],
+  "limits": []
+ },
+ "stats": [],
+ "skills": null,
+ "skillLevels": null,
+ "skillPlan": {
+  "firstTarget": "Niveau 6 : choix alternatif marqué d'un pouce levé sur la fiche.",
+  "investMore": "Niveau 10 : marqué « Best » sur la fiche. Le gain chiffré n'est pas indiqué.",
+  "kind": "recommandation"
+ },
+ "promotions": [
+  {
+   "star": 2,
+   "text": "Effet non lisible sur la fiche (icône : T + croix)."
+  },
+  {
+   "star": 3,
+   "text": "Effet non lisible sur la fiche (icône : démon).",
+   "rating": "meilleur"
+  },
+  {
+   "star": 4,
+   "text": "Effet non lisible sur la fiche (icône : épées + démon)."
+  },
+  {
+   "star": 5,
+   "text": "Effet non lisible sur la fiche (icône : silhouette + flèche)."
+  }
+ ],
+ "affection": {
+  "current": null,
+  "favorites": [
+   "objet 1 (icône : gemme turquoise) — nom à fournir",
+   "objet 2 (icône : lapin rose) — nom à fournir",
+   "objet 3 (icône : écharpe verte) — nom à fournir"
+  ],
+  "likes": [],
+  "dislikes": [
+   "objet (icône : tube vert) — nom à fournir"
+  ],
+  "bonuses": [],
+  "title": null
+ },
+ "sesamites": {
+  "kind": "recommandation",
+  "usable": [
+   "Rose",
+   "Blanche"
+  ],
+  "preferred": [
+   {
+    "name": "Rose",
+    "why": "Marquée « BEST » sur la fiche ; symbole Σ.",
+    "stats": null,
+    "ids": [
+     "sea-41"
+    ]
+   }
+  ],
+  "alternatives": [
+   {
+    "name": "Blanche",
+    "why": "Listée sur la fiche sans précision.",
+    "ids": [
+     "sea-70"
+    ]
+   }
+  ],
+  "note": "Symboles affichés : Σ et Ψ."
+ },
+ "builds": [
+  {
+   "name": "Build",
+   "setLabel": "Set couronne dorée à gemmes (nom à fournir)",
+   "weaponLabel": "Marteau bleu (nom à fournir)",
+   "seasonite": "Rose",
+   "seasoniteId": "sea-41",
+   "stats": [
+    "2 attaque Terre",
+    "3 taux critique",
+    "3 dégâts critiques"
+   ],
+   "kind": "recommandation"
+  }
+ ],
+ "artifacts": [
+  {
+   "id": "dreamy-rest",
+   "rating": "meilleur"
+  },
+  {
+   "id": "beyond"
+  },
+  {
+   "id": "charging-is-timing"
+  }
+ ],
+ "buildNote": "Les stats viennent des builds de la fiche (le chiffre est le nombre de lignes de sous-stats visées). Noms d'armes et de sets non lisibles : décrits par leur icône, à fournir. Pierres rattachées au catalogue d'après leur symbole : à confirmer.",
+ "teams": [
+  {
+   "mode": null,
+   "label": "Équipe de la fiche",
+   "members": [
+    "black-barley-cookie",
+    "stained-nougat-cookie",
+    "honeybear-cookie"
+   ],
+   "role": "Composition de la fiche : le Cookie présenté tient son propre slot, les autres sont les choix « BEST ».",
+   "synergies": [
+    "Synergies non précisées sur la fiche."
+   ],
+   "substitutes": [
+    {
+     "replace": "black-barley-cookie",
+     "with": "werewolf-cookie",
+     "why": "Alternative listée sur la fiche (slot Fighter)"
+    }
+   ],
+   "why": "Équipe identifiée par comparaison d’icônes : à confirmer. Le Fighter « BEST » (Orge noir) et son voisin sont des rapprochements probables. Sur cette fiche la promotion « BEST » est la ★3.",
+   "kind": "recommandation",
+   "sources": [
+    "src-user-sheets-5-6"
+   ]
+  }
+ ],
+ "theme": {
+  "fx": "dust"
+ }
+}

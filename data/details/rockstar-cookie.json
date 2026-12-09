@@ -1,0 +1,118 @@
+{
+ "source": "src-user-sheets-2",
+ "updated": "2026-12-08",
+ "overview": {
+  "quote": "« Rock 'n' Roll, baby! »",
+  "usage": "Support Eau : build amplification de buffs.",
+  "usageKind": "recommandation",
+  "strengths": [],
+  "limits": []
+ },
+ "stats": [],
+ "skills": null,
+ "skillLevels": null,
+ "skillPlan": {
+  "firstTarget": "Niveau 7 : choix alternatif marqué d'un pouce levé sur la fiche.",
+  "investMore": "Niveau 10 : marqué « Best » sur la fiche. Le gain chiffré n'est pas indiqué.",
+  "kind": "recommandation"
+ },
+ "promotions": [
+  {
+   "star": 2,
+   "text": "Effet non lisible sur la fiche (icône : déplacement + cases).",
+   "rating": "bon choix"
+  },
+  {
+   "star": 3,
+   "text": "Effet non lisible sur la fiche (icône : silhouette + flèche)."
+  },
+  {
+   "star": 4,
+   "text": "Effet non lisible sur la fiche (icône : lapin + croix)."
+  },
+  {
+   "star": 5,
+   "text": "Effet non lisible sur la fiche (icône : note de musique).",
+   "rating": "meilleur"
+  }
+ ],
+ "affection": {
+  "current": null,
+  "favorites": [
+   "objet 1 (icône : pierre violette) — nom à fournir",
+   "objet 2 (icône : écharpe verte) — nom à fournir",
+   "objet 3 (icône : gemme turquoise) — nom à fournir"
+  ],
+  "likes": [],
+  "dislikes": [
+   "objet (icône : cloche blanche et or) — nom à fournir"
+  ],
+  "bonuses": [],
+  "title": null
+ },
+ "sesamites": {
+  "kind": "recommandation",
+  "usable": [
+   "Verte"
+  ],
+  "preferred": [
+   {
+    "name": "Verte",
+    "why": "Seule pierre listée (symbole non identifié : à confirmer).",
+    "stats": null,
+    "ids": [
+     "sea-45"
+    ]
+   }
+  ],
+  "alternatives": [],
+  "note": "Aucun badge « BEST » lisible sur la pierre."
+ },
+ "builds": [
+  {
+   "name": "Build",
+   "setLabel": "Set chapeau haut-de-forme violet (nom à fournir)",
+   "weaponLabel": "Guitare rouge (nom à fournir)",
+   "seasonite": "Verte",
+   "seasoniteId": "sea-45",
+   "stats": [
+    "2 attaque Eau",
+    "2 attaque %",
+    "4 amplification des buffs"
+   ],
+   "kind": "recommandation"
+  }
+ ],
+ "artifacts": [
+  {
+   "id": "encore-stage",
+   "rating": "meilleur"
+  },
+  {
+   "id": "a-bite-to-eat"
+  }
+ ],
+ "buildNote": "Les stats viennent des builds de la fiche (le chiffre est le nombre de lignes de sous-stats visées). Noms d'armes et de sets non lisibles : décrits par leur icône, à fournir. Pierres rattachées au catalogue d'après leur symbole : à confirmer.",
+ "teams": [
+  {
+   "mode": null,
+   "label": "Équipe de la fiche",
+   "members": [
+    "rockstar-cookie"
+   ],
+   "role": "Composition de la fiche : le Cookie présenté tient son propre slot, les autres sont les choix « BEST ».",
+   "synergies": [
+    "Synergies non précisées sur la fiche."
+   ],
+   "substitutes": [],
+   "why": "Les Cookies des équipes (Fighters bleus, Taggers) ne sont pas identifiés. La fiche contient aussi une « GVG TEAM » (Fighter, deux Supports dont Rockstar) non intégrée : à fournir.",
+   "kind": "recommandation",
+   "sources": [
+    "src-user-sheets-2"
+   ]
+  }
+ ],
+ "theme": {
+  "fx": "bubbles"
+ }
+}

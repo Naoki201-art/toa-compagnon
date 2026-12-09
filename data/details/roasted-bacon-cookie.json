@@ -1,0 +1,132 @@
+{
+ "source": "src-user-sheets-5-6",
+ "updated": "2026-12-08",
+ "overview": {
+  "quote": "« Perfect weather to play with the baby dragons! »",
+  "usage": "Fighter Vent : build ATK %.",
+  "usageKind": "recommandation",
+  "strengths": [],
+  "limits": []
+ },
+ "stats": [],
+ "skills": null,
+ "skillLevels": null,
+ "skillPlan": {
+  "firstTarget": "Niveau 10 : choix alternatif marqué d'un pouce levé sur la fiche.",
+  "investMore": "Niveau 12 : marqué « Best » sur la fiche. Le gain chiffré n'est pas indiqué.",
+  "kind": "recommandation"
+ },
+ "promotions": [
+  {
+   "star": 2,
+   "text": "Effet non lisible sur la fiche (icône : flèches).",
+   "rating": "bon choix"
+  },
+  {
+   "star": 3,
+   "text": "Effet non lisible sur la fiche (icône : feuille)."
+  },
+  {
+   "star": 4,
+   "text": "Effet non lisible sur la fiche (icône : feuilles).",
+   "rating": "meilleur"
+  },
+  {
+   "star": 5,
+   "text": "Effet non lisible sur la fiche (icône : silhouette + flèche)."
+  }
+ ],
+ "affection": {
+  "current": null,
+  "favorites": [
+   "objet 1 (icône : lapin rose) — nom à fournir",
+   "objet 2 (icône : ruban rouge) — nom à fournir",
+   "objet 3 (icône : biscuit en forme de singe) — nom à fournir"
+  ],
+  "likes": [],
+  "dislikes": [
+   "objet (icône : tampon brun) — nom à fournir"
+  ],
+  "bonuses": [],
+  "title": null
+ },
+ "sesamites": {
+  "kind": "recommandation",
+  "usable": [
+   "Rouge",
+   "Jaune",
+   "Bleue"
+  ],
+  "preferred": [
+   {
+    "name": "Rouge",
+    "why": "Marquée « BEST » sur la fiche ; symbole Z.",
+    "stats": null,
+    "ids": [
+     "sea-12"
+    ]
+   }
+  ],
+  "alternatives": [
+   {
+    "name": "Jaune",
+    "why": "Listée sur la fiche sans précision.",
+    "ids": []
+   },
+   {
+    "name": "Bleue",
+    "why": "Listée sur la fiche sans précision.",
+    "ids": []
+   }
+  ],
+  "note": "Symboles affichés : Z, ◁ et ⊗."
+ },
+ "builds": [
+  {
+   "name": "Build",
+   "setLabel": "Set casque à plumes vert et or (nom à fournir)",
+   "weaponLabel": "Gantelet vert (nom à fournir)",
+   "seasonite": "Rouge",
+   "seasoniteId": "sea-12",
+   "stats": [
+    "2 attaque Vent",
+    "3 attaque %",
+    "1 taux critique",
+    "2 dégâts critiques"
+   ],
+   "kind": "recommandation"
+  }
+ ],
+ "artifacts": [],
+ "buildNote": "Les stats viennent des builds de la fiche (le chiffre est le nombre de lignes de sous-stats visées). Noms d'armes et de sets non lisibles : décrits par leur icône, à fournir. Pierres rattachées au catalogue d'après leur symbole : à confirmer.",
+ "teams": [
+  {
+   "mode": null,
+   "label": "Équipe de la fiche",
+   "members": [
+    "roasted-bacon-cookie",
+    "wind-asparagus-cookie",
+    "greenbell-cookie"
+   ],
+   "role": "Composition de la fiche : le Cookie présenté tient son propre slot, les autres sont les choix « BEST ».",
+   "synergies": [
+    "Synergies non précisées sur la fiche."
+   ],
+   "substitutes": [
+    {
+     "replace": "wind-asparagus-cookie",
+     "with": "plantain-cookie",
+     "why": "Alternative listée sur la fiche (slot Tagger)"
+    }
+   ],
+   "why": "Équipe identifiée par comparaison d’icônes : à confirmer. L’artefact « BEST » n’a pas pu être identifié dans le catalogue (visuel propre au Cookie) : à fournir.",
+   "kind": "recommandation",
+   "sources": [
+    "src-user-sheets-5-6"
+   ]
+  }
+ ],
+ "theme": {
+  "fx": "streaks"
+ }
+}

@@ -1,0 +1,156 @@
+{
+ "source": "src-user-sheets-1",
+ "updated": "2026-12-08",
+ "overview": {
+  "quote": "« As long as the light is with me, I will not hesitate! »",
+  "usage": "Support Lumière : builds Bouclier et Buffs.",
+  "usageKind": "recommandation",
+  "strengths": [],
+  "limits": []
+ },
+ "stats": [],
+ "skills": null,
+ "skillLevels": null,
+ "skillPlan": {
+  "firstTarget": "Niveau 10 : choix alternatif marqué d'un pouce levé sur la fiche.",
+  "investMore": "Niveau 11 : marqué « Best » sur la fiche. Le gain chiffré n'est pas indiqué.",
+  "kind": "recommandation"
+ },
+ "promotions": [
+  {
+   "star": 2,
+   "text": "Effet non lisible sur la fiche (icône : bouclier à feuille)."
+  },
+  {
+   "star": 3,
+   "text": "Effet non lisible sur la fiche (icône : silhouette + flèche)."
+  },
+  {
+   "star": 4,
+   "text": "Effet non lisible sur la fiche (icône : bouclier + flèche)."
+  },
+  {
+   "star": 5,
+   "text": "Effet non lisible sur la fiche (icône : épée + flèche).",
+   "rating": "meilleur"
+  }
+ ],
+ "affection": {
+  "current": null,
+  "favorites": [
+   "objet 1 (icône : gemme turquoise) — nom à fournir",
+   "objet 2 (icône : tampon brun) — nom à fournir",
+   "objet 3 (icône : cloche blanche et or) — nom à fournir"
+  ],
+  "likes": [],
+  "dislikes": [
+   "objet (icône : parchemin) — nom à fournir"
+  ],
+  "bonuses": [],
+  "title": null
+ },
+ "sesamites": {
+  "kind": "recommandation",
+  "usable": [
+   "Verte",
+   "Turquoise"
+  ],
+  "preferred": [
+   {
+    "name": "Verte",
+    "why": "Marquée « BEST » sur la fiche ; utilisée dans les deux builds (symbole R).",
+    "stats": null,
+    "ids": [
+     "sea-45"
+    ]
+   }
+  ],
+  "alternatives": [
+   {
+    "name": "Turquoise",
+    "why": "Listée sur la fiche sans précision.",
+    "ids": []
+   }
+  ],
+  "note": "Trois symboles affichés."
+ },
+ "builds": [
+  {
+   "name": "Build Bouclier",
+   "setLabel": "Set couronne dorée (nom à fournir) + Set givré (nom à fournir)",
+   "weaponLabel": "Bouclier à feuille (nom à fournir)",
+   "seasonite": "Verte",
+   "seasoniteId": "sea-45",
+   "stats": [
+    "4 PV %",
+    "4 bouclier"
+   ],
+   "kind": "recommandation"
+  },
+  {
+   "name": "Build Buffs",
+   "setLabel": "Set chapeau de magicien violet (nom à fournir)",
+   "weaponLabel": "Bouclier à feuille (nom à fournir)",
+   "seasonite": "Verte",
+   "seasoniteId": "sea-45",
+   "stats": [
+    "2 attaque Lumière",
+    "2 attaque %",
+    "4 amplification des buffs"
+   ],
+   "kind": "recommandation"
+  }
+ ],
+ "artifacts": [
+  {
+   "id": "warm-up"
+  },
+  {
+   "id": "beyond"
+  },
+  {
+   "id": "oath-filled-with-the-holy-grail"
+  }
+ ],
+ "buildNote": "Les stats viennent des builds de la fiche (le chiffre est le nombre de lignes de sous-stats visées). Noms d'armes et de sets non lisibles : décrits par leur icône, à fournir. Pierres rattachées au catalogue d'après leur symbole : à confirmer.",
+ "teams": [
+  {
+   "mode": null,
+   "label": "Équipe de la fiche",
+   "members": [
+    "shiningberry-cookie",
+    "banana-roti-cookie",
+    "pistachio-cookie"
+   ],
+   "role": "Composition de la fiche : le Cookie présenté tient son propre slot, les autres sont les choix « BEST ».",
+   "synergies": [
+    "Synergies non précisées sur la fiche."
+   ],
+   "substitutes": [
+    {
+     "replace": "shiningberry-cookie",
+     "with": "lemon-zest-cookie",
+     "why": "Alternative listée sur la fiche (slot Fighter)"
+    },
+    {
+     "replace": "shiningberry-cookie",
+     "with": "buttermilk-cookie",
+     "why": "Alternative listée sur la fiche (slot Fighter)"
+    },
+    {
+     "replace": "banana-roti-cookie",
+     "with": "wizard-cookie",
+     "why": "Alternative listée sur la fiche (slot Tagger)"
+    }
+   ],
+   "why": "Équipe identifiée par comparaison d’icônes : à confirmer.",
+   "kind": "recommandation",
+   "sources": [
+    "src-user-sheets-1"
+   ]
+  }
+ ],
+ "theme": {
+  "fx": "sparkle"
+ }
+}

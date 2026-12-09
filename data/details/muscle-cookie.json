@@ -1,0 +1,145 @@
+{
+ "source": "src-user-sheets-1",
+ "updated": "2026-12-08",
+ "overview": {
+  "quote": "« Let's show them how it's done! »",
+  "usage": "Support Terre : build PV.",
+  "usageKind": "recommandation",
+  "strengths": [],
+  "limits": [],
+  "quoteNote": "Cette phrase est identique à celle de la fiche de GingerBrave : possible erreur de la fiche, à vérifier."
+ },
+ "stats": [],
+ "skills": null,
+ "skillLevels": null,
+ "skillPlan": {
+  "firstTarget": "Niveau 10 : choix alternatif marqué d'un pouce levé sur la fiche.",
+  "investMore": "Niveau 12 : marqué « Best » sur la fiche. Le gain chiffré n'est pas indiqué.",
+  "kind": "recommandation"
+ },
+ "promotions": [
+  {
+   "star": 2,
+   "text": "Effet non lisible sur la fiche (icône : biceps + flèche)."
+  },
+  {
+   "star": 3,
+   "text": "Effet non lisible sur la fiche (icône : silhouette + flèche)."
+  },
+  {
+   "star": 4,
+   "text": "Effet non lisible sur la fiche (icône : biceps)."
+  },
+  {
+   "star": 5,
+   "text": "Effet non lisible sur la fiche (icône : bouclier + flèche).",
+   "rating": "meilleur"
+  }
+ ],
+ "affection": {
+  "current": null,
+  "favorites": [
+   "objet 1 (icône : barre chocolatée) — nom à fournir",
+   "objet 2 (icône : tampon brun) — nom à fournir",
+   "objet 3 (icône : biscuit en forme de singe) — nom à fournir"
+  ],
+  "likes": [],
+  "dislikes": [
+   "objet (icône : ruban rouge) — nom à fournir"
+  ],
+  "bonuses": [],
+  "title": null
+ },
+ "sesamites": {
+  "kind": "recommandation",
+  "usable": [
+   "Turquoise",
+   "Verte"
+  ],
+  "preferred": [
+   {
+    "name": "Turquoise",
+    "why": "Marquée « BEST » sur la fiche ; utilisée dans le build (symbole ▽).",
+    "stats": null,
+    "ids": [
+     "sea-59"
+    ]
+   }
+  ],
+  "alternatives": [
+   {
+    "name": "Verte",
+    "why": "Listée sur la fiche sans précision (symbole non rattaché).",
+    "ids": []
+   }
+  ],
+  "note": "Trois symboles affichés (▽ et deux autres)."
+ },
+ "builds": [
+  {
+   "name": "Build PV",
+   "setLabel": "Set couronne dorée (nom à fournir) + Set givré (nom à fournir)",
+   "weaponLabel": "Haltère (nom à fournir)",
+   "seasonite": "Turquoise",
+   "seasoniteId": "sea-59",
+   "stats": [
+    "8 PV %"
+   ],
+   "kind": "recommandation"
+  }
+ ],
+ "artifacts": [
+  {
+   "id": "spicy-mania",
+   "rating": "meilleur"
+  },
+  {
+   "id": "warm-up"
+  }
+ ],
+ "buildNote": "Les stats viennent des builds de la fiche (le chiffre est le nombre de lignes de sous-stats visées). Noms d'armes et de sets non lisibles : décrits par leur icône, à fournir. Pierres rattachées au catalogue d'après leur symbole : à confirmer.",
+ "teams": [
+  {
+   "mode": null,
+   "label": "Équipe de la fiche",
+   "members": [
+    "black-barley-cookie",
+    "muscle-cookie"
+   ],
+   "role": "Composition de la fiche : le Cookie présenté tient son propre slot, les autres sont les choix « BEST ».",
+   "synergies": [
+    "Synergies non précisées sur la fiche."
+   ],
+   "substitutes": [
+    {
+     "replace": "black-barley-cookie",
+     "with": "frostrock-cookie",
+     "why": "Alternative listée sur la fiche (slot Fighter)"
+    },
+    {
+     "replace": "black-barley-cookie",
+     "with": "sting-durian-cookie",
+     "why": "Alternative listée sur la fiche (slot Fighter)"
+    },
+    {
+     "replace": "black-barley-cookie",
+     "with": "twisted-donut-cookie",
+     "why": "Alternative listée sur la fiche (slot Tagger)"
+    },
+    {
+     "replace": "black-barley-cookie",
+     "with": "candy-drop-cookie",
+     "why": "Alternative listée sur la fiche (slot Tagger)"
+    }
+   ],
+   "why": "Équipe identifiée par comparaison d’icônes : à confirmer. Le Tagger marqué « BEST » (3e icône) n’est pas identifié.",
+   "kind": "recommandation",
+   "sources": [
+    "src-user-sheets-1"
+   ]
+  }
+ ],
+ "theme": {
+  "fx": "dust"
+ }
+}

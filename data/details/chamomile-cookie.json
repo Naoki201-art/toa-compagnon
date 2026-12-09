@@ -1,0 +1,322 @@
+{
+ "source": "src-wiki-chamomile",
+ "updated": "2026-12-06",
+ "overview": {
+  "usage": "Support de soin et de dégâts d'appoint (théière). Équipe type de débutant avec un Fighter de n'importe quel élément (source GameLeap, juin 2024).",
+  "usageKind": "recommandation",
+  "strengths": [],
+  "limits": [],
+  "quote": "« Let the warm fragrance put your mind at ease... »"
+ },
+ "stats": [
+  {
+   "label": "Vitesse de déplacement",
+   "value": "800"
+  },
+  {
+   "label": "PV par ascension",
+   "value": "+10 %"
+  },
+  {
+   "label": "Sortie",
+   "value": "26 juin 2024"
+  },
+  {
+   "label": "Obtention",
+   "value": "Gacha de Cookies"
+  }
+ ],
+ "skills": [
+  {
+   "kind": "Passif",
+   "nameEn": "Hospitality",
+   "text": "Dégâts et soins de la théière +10 %.",
+   "priority": null,
+   "recommendedLevel": null
+  },
+  {
+   "kind": "Attaque de base",
+   "nameEn": "Floating Flower",
+   "text": "7 % des PV max ×2.",
+   "priority": null,
+   "recommendedLevel": null,
+   "levelColumns": [
+    1
+   ]
+  },
+  {
+   "kind": "Attaque chargée",
+   "nameEn": "Flower Swing",
+   "text": "7,5 % des PV max ×3.",
+   "priority": null,
+   "recommendedLevel": null
+  },
+  {
+   "kind": "Spécial",
+   "nameEn": "Tea Time",
+   "text": "Recharge 14 s. Théière : dégâts 24,8 % des PV max, soin 0,8 % des PV max, 10 s ; la ramasser réduit la recharge de 3 s.",
+   "priority": null,
+   "recommendedLevel": null,
+   "levelColumns": [
+    2,
+    3
+   ]
+  },
+  {
+   "kind": "Ultime",
+   "nameEn": "Chamomile Breeze",
+   "text": "Recharge 32 s. Soigne les alliés de 1,8 % des PV max de Chamomile sur 10 s.",
+   "priority": null,
+   "recommendedLevel": null,
+   "levelColumns": [
+    4
+   ]
+  }
+ ],
+ "skillLevels": {
+  "columns": [
+   "Niveau",
+   "Dégâts base",
+   "Dégâts spécial",
+   "Effet spécial",
+   "Effet ultime"
+  ],
+  "rows": [
+   [
+    1,
+    "+10,5 %",
+    "—",
+    "—",
+    "—"
+   ],
+   [
+    2,
+    "+10,5 %",
+    "+10,5 %",
+    "+3 %",
+    "—"
+   ],
+   [
+    3,
+    "+10,5 %",
+    "+10,5 %",
+    "+3 %",
+    "+3 %"
+   ],
+   [
+    4,
+    "+21 %",
+    "+10,5 %",
+    "+3 %",
+    "+3 %"
+   ],
+   [
+    5,
+    "+21 %",
+    "+21 %",
+    "+6 %",
+    "+3 %"
+   ],
+   [
+    6,
+    "+21 %",
+    "+21 %",
+    "+6 %",
+    "+6 %"
+   ],
+   [
+    7,
+    "+31,5 %",
+    "+21 %",
+    "+6 %",
+    "+6 %"
+   ],
+   [
+    8,
+    "+31,5 %",
+    "+31,5 %",
+    "+9 %",
+    "+6 %"
+   ],
+   [
+    9,
+    "+31,5 %",
+    "+31,5 %",
+    "+9 %",
+    "+9 %"
+   ],
+   [
+    10,
+    "+42 %",
+    "+31,5 %",
+    "+9 %",
+    "+9 %"
+   ],
+   [
+    11,
+    "+42 %",
+    "+42 %",
+    "+12 %",
+    "+9 %"
+   ],
+   [
+    12,
+    "+42 %",
+    "+42 %",
+    "+12 %",
+    "+12 %"
+   ]
+  ]
+ },
+ "skillPlan": {
+  "firstTarget": "Niveau 9 : choix alternatif marqué d'un pouce levé sur la fiche.",
+  "investMore": "Niveau 12 : marqué « Best » sur la fiche. Le gain chiffré n'est pas indiqué.",
+  "kind": "recommandation"
+ },
+ "promotions": [
+  {
+   "star": 1,
+   "text": "Vitesse d'attaque de la théière +33 %."
+  },
+  {
+   "star": 2,
+   "text": "ATK, DEF, PV +8 %.",
+   "rating": "bon choix"
+  },
+  {
+   "star": 3,
+   "text": "Soins +20 % sous 50 % de PV."
+  },
+  {
+   "star": 4,
+   "text": "Chamomile Breeze ressuscite un allié à 10 % de PV. Recharge 300 s."
+  },
+  {
+   "star": 5,
+   "text": "Effet non lisible sur la fiche (icône non décrite) : à fournir.",
+   "rating": "meilleur"
+  }
+ ],
+ "affection": {
+  "current": null,
+  "favorites": [
+   "Soft Cinnamon Roll",
+   "Soft Jelly Muffler",
+   "Fresh Mint Biscuit"
+  ],
+  "likes": [
+   "Fresh Herbal Perfume",
+   "Wobbly Toy Bunny",
+   "Gold-Embroidered Gloves"
+  ],
+  "dislikes": [
+   "Frozen Snowflake Decoration"
+  ],
+  "bonuses": [
+   {
+    "level": 3,
+    "hp": 115,
+    "atk": 14,
+    "def": 11
+   },
+   {
+    "level": 6,
+    "hp": 230,
+    "atk": 28,
+    "def": 22
+   },
+   {
+    "level": 9,
+    "hp": 345,
+    "atk": 42,
+    "def": 33
+   }
+  ],
+  "title": "Tea Enjoyer (niveau 10)"
+ },
+ "sesamites": {
+  "kind": "recommandation",
+  "usable": [
+   "Turquoise"
+  ],
+  "preferred": [
+   {
+    "name": "Turquoise",
+    "why": "Marquée « BEST » sur la fiche ; seule pierre listée (rattachement au catalogue à confirmer).",
+    "stats": null,
+    "ids": []
+   }
+  ],
+  "alternatives": [],
+  "note": "Symboles affichés : carré, Ψ et Z."
+ },
+ "teams": [
+  {
+   "mode": null,
+   "label": "Équipe de la fiche",
+   "members": [
+    "roasted-bacon-cookie",
+    "wind-asparagus-cookie",
+    "chamomile-cookie"
+   ],
+   "role": "Composition de la fiche : le Cookie présenté tient son propre slot, les autres sont les choix « BEST ».",
+   "synergies": [
+    "Synergies non précisées sur la fiche."
+   ],
+   "substitutes": [
+    {
+     "replace": "roasted-bacon-cookie",
+     "with": "basil-pesto-cookie",
+     "why": "Alternative listée sur la fiche (slot Fighter)"
+    },
+    {
+     "replace": "wind-asparagus-cookie",
+     "with": "plantain-cookie",
+     "why": "Alternative listée sur la fiche (slot Tagger)"
+    }
+   ],
+   "why": "Équipe identifiée par comparaison d’icônes : à confirmer. Le Fighter « BEST » (cheveux rouges, yeux turquoise) est un rapprochement visuel : à confirmer. Artefact reconnu avec une faible confiance : à confirmer.",
+   "kind": "recommandation",
+   "sources": [
+    "src-user-sheets-2"
+   ]
+  }
+ ],
+ "equipment": {
+  "artifactEn": "Afternoon Tea",
+  "weaponEn": "Aromatic Flower Teaspoon"
+ },
+ "tips": [],
+ "theme": {
+  "fx": "sparkle",
+  "vars": {
+   "bg1": "#1d2412",
+   "bg2": "#4c5e22",
+   "acc": "#f2e27a",
+   "glow": "#e8d65a44",
+   "pan": "#242c14"
+  }
+ },
+ "builds": [
+  {
+   "name": "Build",
+   "setLabel": "Set couronne dorée à gemme bleue (nom à fournir) ou set feuillage sombre (nom à fournir)",
+   "weaponLabel": "Miroir doré (nom à fournir)",
+   "seasonite": "Turquoise",
+   "seasoniteId": null,
+   "stats": [
+    "4 PV %",
+    "4 soins %"
+   ],
+   "kind": "recommandation"
+  }
+ ],
+ "artifacts": [
+  {
+   "id": "afternoon-tea",
+   "rating": "meilleur"
+  }
+ ],
+ "buildNote": "Les stats viennent des builds de la fiche (le chiffre est le nombre de lignes de sous-stats visées). Noms d'armes et de sets non lisibles : décrits par leur icône, à fournir. Pierres rattachées au catalogue d'après leur symbole : à confirmer. Fiche reçue : le détail des promotions ★2 à ★4 et l’affection ci-dessus viennent de la source existante, non de la fiche.",
+ "sheetSource": "src-user-sheets-2"
+}

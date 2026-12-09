@@ -1,0 +1,138 @@
+{
+ "source": "src-user-sheets-5-6",
+ "updated": "2026-12-08",
+ "overview": {
+  "quote": "« You cannot pass without permission. »",
+  "usage": "Fighter Eau : build ATK %.",
+  "usageKind": "recommandation",
+  "strengths": [],
+  "limits": []
+ },
+ "stats": [],
+ "skills": null,
+ "skillLevels": null,
+ "skillPlan": {
+  "firstTarget": "Niveau 10 : choix alternatif marqué d'un pouce levé sur la fiche.",
+  "investMore": "Niveau 12 : marqué « Best » sur la fiche. Le gain chiffré n'est pas indiqué.",
+  "kind": "recommandation"
+ },
+ "promotions": [
+  {
+   "star": 2,
+   "text": "Effet non lisible sur la fiche (icône : fleur)."
+  },
+  {
+   "star": 3,
+   "text": "Effet non lisible sur la fiche (icône : lotus)."
+  },
+  {
+   "star": 4,
+   "text": "Effet non lisible sur la fiche (icône : fleur étoilée).",
+   "rating": "meilleur"
+  },
+  {
+   "star": 5,
+   "text": "Effet non lisible sur la fiche (icône : silhouette + flèche)."
+  }
+ ],
+ "affection": {
+  "current": null,
+  "favorites": [
+   "objet 1 (icône : cristal de glace) — nom à fournir",
+   "objet 2 (icône : parfum vert) — nom à fournir",
+   "objet 3 (icône : biscuit en forme de singe) — nom à fournir"
+  ],
+  "likes": [],
+  "dislikes": [
+   "objet (icône : pierre sombre) — nom à fournir"
+  ],
+  "bonuses": [],
+  "title": null
+ },
+ "sesamites": {
+  "kind": "recommandation",
+  "usable": [
+   "Rouge",
+   "Bleue",
+   "Jaune"
+  ],
+  "preferred": [
+   {
+    "name": "Rouge",
+    "why": "Marquée « BEST » sur la fiche ; symbole Z.",
+    "stats": null,
+    "ids": [
+     "sea-12"
+    ]
+   }
+  ],
+  "alternatives": [
+   {
+    "name": "Bleue",
+    "why": "Listée sur la fiche sans précision.",
+    "ids": []
+   },
+   {
+    "name": "Jaune",
+    "why": "Listée sur la fiche sans précision.",
+    "ids": []
+   }
+  ],
+  "note": "Symboles affichés : Z, ⊗ et ◁."
+ },
+ "builds": [
+  {
+   "name": "Build",
+   "setLabel": "Set casque à plumes vert et or (nom à fournir)",
+   "weaponLabel": "Lance fleurie bleue (nom à fournir)",
+   "seasonite": "Rouge",
+   "seasoniteId": "sea-12",
+   "stats": [
+    "2 attaque Eau",
+    "4 attaque %",
+    "2 taux critique"
+   ],
+   "kind": "recommandation"
+  }
+ ],
+ "artifacts": [
+  {
+   "id": "news-that-rain-will-deliver",
+   "rating": "meilleur"
+  },
+  {
+   "id": "start-of-operation"
+  }
+ ],
+ "buildNote": "Les stats viennent des builds de la fiche (le chiffre est le nombre de lignes de sous-stats visées). Noms d'armes et de sets non lisibles : décrits par leur icône, à fournir. Pierres rattachées au catalogue d'après leur symbole : à confirmer.",
+ "teams": [
+  {
+   "mode": null,
+   "label": "Équipe de la fiche",
+   "members": [
+    "iris-cookie",
+    "cherry-cola-cookie",
+    "dew-cookie"
+   ],
+   "role": "Composition de la fiche : le Cookie présenté tient son propre slot, les autres sont les choix « BEST ».",
+   "synergies": [
+    "Synergies non précisées sur la fiche."
+   ],
+   "substitutes": [
+    {
+     "replace": "cherry-cola-cookie",
+     "with": "gumball-cookie",
+     "why": "Alternative listée sur la fiche (slot Tagger)"
+    }
+   ],
+   "why": "Équipe identifiée par comparaison d’icônes : à confirmer. Le Tagger « BEST » (rouge sombre) est probablement Cerise-Cola ; les autres Cookies de la fiche ne sont pas identifiés.",
+   "kind": "recommandation",
+   "sources": [
+    "src-user-sheets-5-6"
+   ]
+  }
+ ],
+ "theme": {
+  "fx": "bubbles"
+ }
+}

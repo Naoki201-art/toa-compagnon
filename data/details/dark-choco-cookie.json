@@ -1,0 +1,123 @@
+{
+ "source": "src-user-sheets-2",
+ "updated": "2026-12-08",
+ "overview": {
+  "quote": "« If only I could undo my deeds... »",
+  "usage": "Fighter Ombre : build critique.",
+  "usageKind": "recommandation",
+  "strengths": [],
+  "limits": []
+ },
+ "stats": [],
+ "skills": null,
+ "skillLevels": null,
+ "skillPlan": {
+  "firstTarget": "Niveau 9 : choix alternatif marqué d'un pouce levé sur la fiche.",
+  "investMore": "Niveau 12 : marqué « Best » sur la fiche. Le gain chiffré n'est pas indiqué.",
+  "kind": "recommandation"
+ },
+ "promotions": [
+  {
+   "star": 2,
+   "text": "Effet non lisible sur la fiche (icône : tête + flèche).",
+   "rating": "bon choix"
+  },
+  {
+   "star": 3,
+   "text": "Effet non lisible sur la fiche (icône : silhouette rouge)."
+  },
+  {
+   "star": 4,
+   "text": "Effet non lisible sur la fiche (icône : lame rouge)."
+  },
+  {
+   "star": 5,
+   "text": "Effet non lisible sur la fiche (icône : tête étoilée + flèche).",
+   "rating": "meilleur"
+  }
+ ],
+ "affection": {
+  "current": null,
+  "favorites": [
+   "objet 1 (icône : pierre sombre) — nom à fournir",
+   "objet 2 (icône : parchemin) — nom à fournir",
+   "objet 3 (icône : cloche blanche et or) — nom à fournir"
+  ],
+  "likes": [],
+  "dislikes": [
+   "objet (icône : pierre violette) — nom à fournir"
+  ],
+  "bonuses": [],
+  "title": null
+ },
+ "sesamites": {
+  "kind": "recommandation",
+  "usable": [
+   "Jaune",
+   "Bleue"
+  ],
+  "preferred": [
+   {
+    "name": "Jaune",
+    "why": "Marquée « BEST » sur la fiche ; symbole 9.",
+    "stats": null,
+    "ids": [
+     "sea-27"
+    ]
+   }
+  ],
+  "alternatives": [
+   {
+    "name": "Bleue",
+    "why": "Listée sur la fiche sans précision.",
+    "ids": []
+   }
+  ],
+  "note": "Symboles affichés : 9, Z et ω."
+ },
+ "builds": [
+  {
+   "name": "Build",
+   "setLabel": "Set sombre vert et or (nom à fournir)",
+   "weaponLabel": "Lame sombre à gemme rouge (nom à fournir)",
+   "seasonite": "Jaune",
+   "seasoniteId": "sea-27",
+   "stats": [
+    "1 attaque Ombre",
+    "1 attaque %",
+    "5 taux critique",
+    "1 dégâts critiques"
+   ],
+   "kind": "recommandation"
+  }
+ ],
+ "artifacts": [
+  {
+   "id": "an-irreversible-choice",
+   "rating": "meilleur"
+  }
+ ],
+ "buildNote": "Les stats viennent des builds de la fiche (le chiffre est le nombre de lignes de sous-stats visées). Noms d'armes et de sets non lisibles : décrits par leur icône, à fournir. Pierres rattachées au catalogue d'après leur symbole : à confirmer.",
+ "teams": [
+  {
+   "mode": null,
+   "label": "Équipe de la fiche",
+   "members": [
+    "dark-choco-cookie"
+   ],
+   "role": "Composition de la fiche : le Cookie présenté tient son propre slot, les autres sont les choix « BEST ».",
+   "synergies": [
+    "Synergies non précisées sur la fiche."
+   ],
+   "substitutes": [],
+   "why": "Équipe identifiée par comparaison d’icônes : à confirmer. Les Cookies « BEST » des slots Tagger et Support ne sont pas identifiés. Artefact reconnu avec une faible confiance : à confirmer. Autres Cookies listés pour un slot sans « BEST » identifié : alchemist-cookie, blackberry-cookie.",
+   "kind": "recommandation",
+   "sources": [
+    "src-user-sheets-2"
+   ]
+  }
+ ],
+ "theme": {
+  "fx": "mist"
+ }
+}

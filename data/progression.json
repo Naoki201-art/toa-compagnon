@@ -1,0 +1,305 @@
+{
+ "systems": [
+  {
+   "id": "level",
+   "nameEn": "Cookie Level",
+   "nameFr": "Niveau du Cookie",
+   "scope": "Tous les Cookies",
+   "max": 60,
+   "info": "Niveau 1 à 60 ; plafond de 30 avant la première ascension. Matériaux : potions d'EXP et pièces.",
+   "source": "src-wiki-upgrading"
+  },
+  {
+   "id": "ascension",
+   "nameEn": "Ascension",
+   "nameFr": "Ascension",
+   "scope": "Tous les Cookies",
+   "steps": [
+    {
+     "level": 31,
+     "cost": "50 Ascensionite + 22 potions d'EXP moyennes"
+    },
+    {
+     "level": 41,
+     "cost": "300 Ascensionite + 2 grandes potions d'EXP"
+    },
+    {
+     "level": 51,
+     "cost": "800 Ascensionite + 25 grandes potions d'EXP"
+    }
+   ],
+   "info": "Relève le plafond de niveau. Ascensionite de l'élément du Cookie.",
+   "source": "src-wiki-upgrading"
+  },
+  {
+   "id": "promotion",
+   "nameEn": "Promotion (Soulstones)",
+   "nameFr": "Promotion (pierres d'âme)",
+   "scope": "Tous les Cookies",
+   "max": 5,
+   "info": "Étoiles ★1 à ★5 ; augmente PV/ATK/DEF et débloque des effets. Âmes par palier : ★1 20, ★2 20, ★3 30, ★4 40, ★5 50 (la page annonce 140 au total mais la somme fait 160 : valeur incertaine).",
+   "source": "src-wiki-upgrading"
+  },
+  {
+   "id": "skill",
+   "nameEn": "Skill Level",
+   "nameFr": "Niveau de compétence",
+   "scope": "Tous les Cookies",
+   "max": 12,
+   "info": "Niveaux 1 à 12 observés sur la fiche de Chamomile. Coûts non documentés sur la page de progression (TBA).",
+   "source": "src-wiki-chamomile"
+  },
+  {
+   "id": "affection",
+   "nameEn": "Affection (Boarding Log)",
+   "nameFr": "Affection (Journal de bord)",
+   "scope": "Tous les Cookies",
+   "max": 20,
+   "info": "Niveaux 1 à 20, 60 000 points max. Gains : Raid +50, Faille de la Tour / Abysse +100, cadeaux. Bonus de stats aux niveaux 3, 6, 9. Arme unique au niveau 7. Titre au niveau 10.",
+   "source": "src-wiki-boarding"
+  },
+  {
+   "id": "seasonite",
+   "nameEn": "Seasonite",
+   "nameFr": "Seasonite (« saisonnite » probable)",
+   "scope": "Équipement du Cookie (compatibilité non documentée)",
+   "info": "Objet de buff ajouté avec la mise à jour Enter the Abyss. 5 raretés ; dès Rare, 8 couleurs. Un même Seasonite peut équiper plusieurs Cookies. Valeurs des buffs non documentées.",
+   "source": "src-wiki-seasonite"
+  }
+ ],
+ "affectionLevels": [
+  [
+   1,
+   0
+  ],
+  [
+   2,
+   2000
+  ],
+  [
+   3,
+   4000
+  ],
+  [
+   4,
+   6000
+  ],
+  [
+   5,
+   9000
+  ],
+  [
+   6,
+   12000
+  ],
+  [
+   7,
+   15000
+  ],
+  [
+   8,
+   18000
+  ],
+  [
+   9,
+   21000
+  ],
+  [
+   10,
+   24000
+  ],
+  [
+   11,
+   27000
+  ],
+  [
+   12,
+   30000
+  ],
+  [
+   13,
+   33000
+  ],
+  [
+   14,
+   36000
+  ],
+  [
+   15,
+   39000
+  ],
+  [
+   16,
+   43000
+  ],
+  [
+   17,
+   47000
+  ],
+  [
+   18,
+   51000
+  ],
+  [
+   19,
+   55000
+  ],
+  [
+   20,
+   60000
+  ]
+ ],
+ "affectionTiers": [
+  {
+   "level": 1,
+   "points": 0,
+   "reward": "50 cristaux"
+  },
+  {
+   "level": 2,
+   "points": 2000,
+   "reward": "200 cristaux, 3 coffres d'Ascensionite"
+  },
+  {
+   "level": 3,
+   "points": 4000,
+   "reward": "Bonus de stats (PV, DEF, ATK)"
+  },
+  {
+   "level": 4,
+   "points": 6000,
+   "reward": "10 coffres de Rouleaux de potentiel (élément au choix)"
+  },
+  {
+   "level": 5,
+   "points": 9000,
+   "reward": "20 coffres de Rouleaux de potentiel"
+  },
+  {
+   "level": 6,
+   "points": 12000,
+   "reward": "Bonus de stats (PV, DEF, ATK)"
+  },
+  {
+   "level": 7,
+   "points": 15000,
+   "reward": "Arme unique du Cookie ×1"
+  },
+  {
+   "level": 8,
+   "points": 18000,
+   "reward": "20 coffres de Rouleaux de potentiel avancés"
+  },
+  {
+   "level": 9,
+   "points": 21000,
+   "reward": "Bonus de stats (PV, DEF, ATK)"
+  },
+  {
+   "level": 10,
+   "points": 24000,
+   "reward": "Titre du Cookie"
+  },
+  {
+   "level": 11,
+   "points": 27000,
+   "reward": "100 cristaux, nouvelle réplique"
+  },
+  {
+   "level": 12,
+   "points": 30000,
+   "reward": "300 cubes arc-en-ciel, 20 coffres avancés"
+  },
+  {
+   "level": 13,
+   "points": 33000,
+   "reward": "100 cristaux, nouvelle réplique"
+  },
+  {
+   "level": 14,
+   "points": 36000,
+   "reward": "300 cubes arc-en-ciel, 20 coffres avancés"
+  },
+  {
+   "level": 15,
+   "points": 39000,
+   "reward": "100 cristaux, nouvelle réplique"
+  },
+  {
+   "level": 16,
+   "points": 43000,
+   "reward": "300 cubes arc-en-ciel, 20 coffres avancés"
+  },
+  {
+   "level": 17,
+   "points": 47000,
+   "reward": "100 cristaux, nouvelle réplique"
+  },
+  {
+   "level": 18,
+   "points": 51000,
+   "reward": "300 cubes arc-en-ciel"
+  },
+  {
+   "level": 19,
+   "points": 55000,
+   "reward": "100 cristaux, nouvelle réplique"
+  },
+  {
+   "level": 20,
+   "points": 60000,
+   "reward": "Autocollant de profil, 300 cubes arc-en-ciel"
+  }
+ ],
+ "affectionHow": [
+  "Terminer un Raid : +50 points.",
+  "Terminer une Faille de la Tour ou un donjon de l'Abysse : +100 points.",
+  "Offrir des cadeaux (20 cadeaux, 5 raretés) : de 180 à 6 000 points selon la rareté et les goûts du Cookie (3 préférés, 3 appréciés, 1 détesté).",
+  "Maximum : 60 000 points (niveau 20)."
+ ],
+ "affectionGifts": {
+  "cols": [
+   "Goût",
+   "Peu commun",
+   "Rare",
+   "Épique",
+   "Super épique",
+   "Unique"
+  ],
+  "rows": [
+   [
+    "Préféré",
+    240,
+    420,
+    900,
+    1920,
+    6000
+   ],
+   [
+    "Apprécié",
+    220,
+    385,
+    825,
+    1760,
+    5500
+   ],
+   [
+    "Neutre",
+    200,
+    350,
+    750,
+    1600,
+    5000
+   ],
+   [
+    "Détesté",
+    180,
+    315,
+    675,
+    1440,
+    4500
+   ]
+  ],
+  "source": "src-wiki-boarding"
+ }
+}

@@ -1,0 +1,1365 @@
+{
+ "meta": {
+  "count": 62,
+  "announced": 63,
+  "note": "La source liste 62 Cookies pour 63 annoncés : au moins une entrée manque.",
+  "elements": [
+   "fire",
+   "water",
+   "earth",
+   "wind",
+   "light",
+   "dark",
+   "mystic"
+  ],
+  "roles": [
+   "fighter",
+   "tagger",
+   "support"
+  ],
+  "attackTypes": [
+   "smash",
+   "slash",
+   "magic",
+   "ranged",
+   "assist"
+  ],
+  "releaseOrderNote": "Ordre de parution et noms français fournis par l'utilisateur (liste du 2026-12-08). Rapprochements confirmés par l'utilisateur (2026-12-09) : Perle de sucre = Candy Drop, Globe de Sucre = Sugar Globe."
+ },
+ "cookies": [
+  {
+   "id": "ninja-cookie",
+   "nameEn": "Ninja Cookie",
+   "nameFr": "Ninja",
+   "nameFrStatus": "fourni par l'utilisateur",
+   "rarity": "commun",
+   "element": "wind",
+   "role": "tagger",
+   "attackType": "ranged",
+   "sources": [
+    "src-wiki-toa",
+    "src-wiki-list",
+    "src-user"
+   ],
+   "missing": [
+    "skills",
+    "builds",
+    "teams"
+   ],
+   "portrait": "/assets/cookies/ninja-cookie.png",
+   "releaseOrder": 2
+  },
+  {
+   "id": "muscle-cookie",
+   "nameEn": "Muscle Cookie",
+   "nameFr": "Costaud",
+   "nameFrStatus": "fourni par l'utilisateur",
+   "rarity": "commun",
+   "element": "earth",
+   "role": "support",
+   "attackType": "smash",
+   "sources": [
+    "src-wiki-toa",
+    "src-wiki-list",
+    "src-user"
+   ],
+   "missing": [
+    "skills",
+    "builds",
+    "teams"
+   ],
+   "portrait": "/assets/cookies/muscle-cookie.png",
+   "releaseOrder": 4
+  },
+  {
+   "id": "gingerbrave",
+   "nameEn": "GingerBrave",
+   "nameFr": "Téméraire",
+   "nameFrStatus": "fourni par l'utilisateur",
+   "rarity": "commun",
+   "element": "earth",
+   "role": "fighter",
+   "attackType": "smash",
+   "sources": [
+    "src-wiki-toa",
+    "src-wiki-list",
+    "src-user"
+   ],
+   "missing": [
+    "skills",
+    "builds",
+    "teams"
+   ],
+   "portrait": "/assets/cookies/gingerbrave.png",
+   "releaseOrder": 1
+  },
+  {
+   "id": "cherry-cookie",
+   "nameEn": "Cherry Cookie",
+   "nameFr": "Cerise",
+   "nameFrStatus": "fourni par l'utilisateur",
+   "rarity": "commun",
+   "element": "fire",
+   "role": "tagger",
+   "attackType": "ranged",
+   "sources": [
+    "src-wiki-toa",
+    "src-pockettactics-tier",
+    "src-wiki-list",
+    "src-user"
+   ],
+   "missing": [
+    "skills",
+    "builds",
+    "teams"
+   ],
+   "portrait": "/assets/cookies/cherry-cookie.png",
+   "releaseOrder": 7
+  },
+  {
+   "id": "angel-cookie",
+   "nameEn": "Angel Cookie",
+   "nameFr": "Ange",
+   "nameFrStatus": "fourni par l'utilisateur",
+   "rarity": "commun",
+   "element": "light",
+   "role": "support",
+   "attackType": "assist",
+   "sources": [
+    "src-wiki-toa",
+    "src-wiki-list",
+    "src-user"
+   ],
+   "missing": [
+    "skills",
+    "builds",
+    "teams"
+   ],
+   "portrait": "/assets/cookies/angel-cookie.png",
+   "releaseOrder": 3
+  },
+  {
+   "id": "mala-sauce-cookie",
+   "nameEn": "Mala Sauce Cookie",
+   "nameFr": "Mala",
+   "nameFrStatus": "fourni par l'utilisateur",
+   "rarity": "rare",
+   "element": "fire",
+   "role": "tagger",
+   "attackType": "smash",
+   "sources": [
+    "src-wiki-list",
+    "src-user"
+   ],
+   "missing": [
+    "skills",
+    "builds",
+    "teams"
+   ],
+   "portrait": "/assets/cookies/mala-sauce-cookie.png",
+   "releaseOrder": 22
+  },
+  {
+   "id": "werewolf-cookie",
+   "nameEn": "Werewolf Cookie",
+   "nameFr": "Loup-garou",
+   "nameFrStatus": "fourni par l'utilisateur",
+   "rarity": "rare",
+   "element": "dark",
+   "role": "fighter",
+   "attackType": "slash",
+   "sources": [
+    "src-wiki-toa",
+    "src-wiki-list",
+    "src-user"
+   ],
+   "missing": [
+    "skills",
+    "builds",
+    "teams"
+   ],
+   "portrait": "/assets/cookies/werewolf-cookie.png",
+   "releaseOrder": 10
+  },
+  {
+   "id": "twisted-donut-cookie",
+   "nameEn": "Twisted Donut Cookie",
+   "nameFr": "Beignet torsadé",
+   "nameFrStatus": "fourni par l'utilisateur",
+   "rarity": "rare",
+   "element": "earth",
+   "role": "tagger",
+   "attackType": "ranged",
+   "sources": [
+    "src-wiki-toa",
+    "src-wiki-list",
+    "src-user"
+   ],
+   "missing": [
+    "skills",
+    "builds",
+    "teams"
+   ],
+   "portrait": "/assets/cookies/twisted-donut-cookie.png",
+   "releaseOrder": 16
+  },
+  {
+   "id": "pistachio-cookie",
+   "nameEn": "Pistachio Cookie",
+   "nameFr": "Pistache",
+   "nameFrStatus": "fourni par l'utilisateur",
+   "rarity": "rare",
+   "element": "light",
+   "role": "support",
+   "attackType": "slash",
+   "sources": [
+    "src-wiki-toa",
+    "src-wiki-list",
+    "src-user"
+   ],
+   "missing": [
+    "skills",
+    "builds",
+    "teams"
+   ],
+   "portrait": "/assets/cookies/pistachio-cookie.png",
+   "releaseOrder": 8
+  },
+  {
+   "id": "gumball-cookie",
+   "nameEn": "Gumball Cookie",
+   "nameFr": "Boule de gomme",
+   "nameFrStatus": "fourni par l'utilisateur",
+   "rarity": "rare",
+   "element": "water",
+   "role": "tagger",
+   "attackType": "ranged",
+   "sources": [
+    "src-wiki-list",
+    "src-user"
+   ],
+   "missing": [
+    "skills",
+    "builds",
+    "teams"
+   ],
+   "portrait": "/assets/cookies/gumball-cookie.png",
+   "releaseOrder": 11
+  },
+  {
+   "id": "alchemist-cookie",
+   "nameEn": "Alchemist Cookie",
+   "nameFr": "Alchimiste",
+   "nameFrStatus": "fourni par l'utilisateur",
+   "rarity": "rare",
+   "element": "dark",
+   "role": "tagger",
+   "attackType": "magic",
+   "sources": [
+    "src-wiki-list",
+    "src-user"
+   ],
+   "missing": [
+    "skills",
+    "builds",
+    "teams"
+   ],
+   "portrait": "/assets/cookies/alchemist-cookie.png",
+   "releaseOrder": 9
+  },
+  {
+   "id": "opera-cake-cookie",
+   "nameEn": "Opera Cake Cookie",
+   "nameFr": "Gâteau Opéra",
+   "nameFrStatus": "fourni par l'utilisateur",
+   "rarity": "épique",
+   "element": "wind",
+   "role": "fighter",
+   "attackType": "slash",
+   "sources": [
+    "src-wiki-list",
+    "src-user"
+   ],
+   "missing": [
+    "skills",
+    "builds",
+    "teams"
+   ],
+   "portrait": "/assets/cookies/opera-cake-cookie.png",
+   "releaseOrder": 62
+  },
+  {
+   "id": "vinaigrette-cookie",
+   "nameEn": "Vinaigrette Cookie",
+   "nameFr": "Vinaigrette",
+   "nameFrStatus": "fourni par l'utilisateur",
+   "rarity": "épique",
+   "element": "light",
+   "role": "tagger",
+   "attackType": "smash",
+   "sources": [
+    "src-wiki-list",
+    "src-user"
+   ],
+   "missing": [
+    "skills",
+    "builds",
+    "teams"
+   ],
+   "portrait": "/assets/cookies/vinaigrette-cookie.png",
+   "releaseOrder": 61
+  },
+  {
+   "id": "sancho-cookie",
+   "nameEn": "Sancho Cookie",
+   "nameFr": "Sancho",
+   "nameFrStatus": "fourni par l'utilisateur",
+   "rarity": "épique",
+   "element": "earth",
+   "role": "support",
+   "attackType": "smash",
+   "sources": [
+    "src-wiki-list",
+    "src-user"
+   ],
+   "missing": [
+    "skills",
+    "builds",
+    "teams"
+   ],
+   "portrait": "/assets/cookies/sancho-cookie.png",
+   "releaseOrder": 59
+  },
+  {
+   "id": "jackfruit-cookie",
+   "nameEn": "Jackfruit Cookie",
+   "nameFr": "Jacquier",
+   "nameFrStatus": "fourni par l'utilisateur",
+   "rarity": "épique",
+   "element": "earth",
+   "role": "fighter",
+   "attackType": "slash",
+   "sources": [
+    "src-wiki-list",
+    "src-user"
+   ],
+   "missing": [
+    "skills",
+    "builds",
+    "teams"
+   ],
+   "portrait": "/assets/cookies/jackfruit-cookie.png",
+   "releaseOrder": 58
+  },
+  {
+   "id": "stardust-cookie",
+   "nameEn": "Stardust Cookie",
+   "nameFr": "Poussière d'étoiles",
+   "nameFrStatus": "fourni par l'utilisateur",
+   "rarity": "épique",
+   "element": "mystic",
+   "role": "fighter",
+   "attackType": "ranged",
+   "sources": [
+    "src-wiki-list",
+    "src-user"
+   ],
+   "missing": [
+    "skills",
+    "builds",
+    "teams"
+   ],
+   "portrait": "/assets/cookies/stardust-cookie.png",
+   "releaseOrder": 57
+  },
+  {
+   "id": "milky-way-cookie",
+   "nameEn": "Milky Way Cookie",
+   "nameFr": "Cookie au goût de la voie lactée",
+   "nameFrStatus": "fourni par l'utilisateur",
+   "rarity": "épique",
+   "element": "dark",
+   "role": "fighter",
+   "attackType": "slash",
+   "sources": [
+    "src-wiki-list",
+    "src-user"
+   ],
+   "missing": [
+    "skills",
+    "builds",
+    "teams"
+   ],
+   "portrait": "/assets/cookies/milky-way-cookie.png",
+   "releaseOrder": 56
+  },
+  {
+   "id": "blue-mallow-cookie",
+   "nameEn": "Blue Mallow Cookie",
+   "nameFr": "Guimauve bleue",
+   "nameFrStatus": "fourni par l'utilisateur",
+   "rarity": "épique",
+   "element": "water",
+   "role": "fighter",
+   "attackType": "magic",
+   "sources": [
+    "src-wiki-list",
+    "src-user"
+   ],
+   "missing": [
+    "skills",
+    "builds",
+    "teams"
+   ],
+   "portrait": "/assets/cookies/blue-mallow-cookie.png",
+   "releaseOrder": 54
+  },
+  {
+   "id": "cherry-cola-cookie",
+   "nameEn": "Cherry Cola Cookie",
+   "nameFr": "Cerise-Cola",
+   "nameFrStatus": "fourni par l'utilisateur",
+   "rarity": "épique",
+   "element": "water",
+   "role": "tagger",
+   "attackType": "slash",
+   "sources": [
+    "src-wiki-list",
+    "src-user"
+   ],
+   "missing": [
+    "skills",
+    "builds",
+    "teams"
+   ],
+   "portrait": "/assets/cookies/cherry-cola-cookie.png",
+   "releaseOrder": 53
+  },
+  {
+   "id": "mala-longxia-cookie",
+   "nameEn": "Mala Longxia Cookie",
+   "nameFr": "Mala Longxia",
+   "nameFrStatus": "fourni par l'utilisateur",
+   "rarity": "épique",
+   "element": "fire",
+   "role": "tagger",
+   "attackType": "smash",
+   "sources": [
+    "src-wiki-list",
+    "src-user"
+   ],
+   "missing": [
+    "skills",
+    "builds",
+    "teams"
+   ],
+   "portrait": "/assets/cookies/mala-longxia-cookie.png",
+   "releaseOrder": 52
+  },
+  {
+   "id": "neon-danish-cookie",
+   "nameEn": "Neon Danish Cookie",
+   "nameFr": "Danois néon",
+   "nameFrStatus": "fourni par l'utilisateur",
+   "rarity": "épique",
+   "element": "light",
+   "role": "support",
+   "attackType": "assist",
+   "sources": [
+    "src-wiki-list",
+    "src-user"
+   ],
+   "missing": [
+    "skills",
+    "builds",
+    "teams"
+   ],
+   "portrait": "/assets/cookies/neon-danish-cookie.png",
+   "releaseOrder": 50
+  },
+  {
+   "id": "shiningberry-cookie",
+   "nameEn": "Shiningberry Cookie",
+   "nameFr": "Shiningberry",
+   "nameFrStatus": "fourni par l'utilisateur",
+   "rarity": "épique",
+   "element": "light",
+   "role": "fighter",
+   "attackType": "slash",
+   "sources": [
+    "src-wiki-list",
+    "src-user"
+   ],
+   "missing": [
+    "skills",
+    "builds",
+    "teams"
+   ],
+   "portrait": "/assets/cookies/shiningberry-cookie.png",
+   "releaseOrder": 49
+  },
+  {
+   "id": "shallot-cookie",
+   "nameEn": "Shallot Cookie",
+   "nameFr": "Échalote",
+   "nameFrStatus": "fourni par l'utilisateur",
+   "rarity": "épique",
+   "element": "dark",
+   "role": "support",
+   "attackType": "assist",
+   "sources": [
+    "src-wiki-list",
+    "src-user"
+   ],
+   "missing": [
+    "skills",
+    "builds",
+    "teams"
+   ],
+   "portrait": "/assets/cookies/shallot-cookie.png",
+   "releaseOrder": 48
+  },
+  {
+   "id": "stained-nougat-cookie",
+   "nameEn": "Stained Nougat Cookie",
+   "nameFr": "Nougat vitrail",
+   "nameFrStatus": "fourni par l'utilisateur",
+   "rarity": "épique",
+   "element": "earth",
+   "role": "tagger",
+   "attackType": "smash",
+   "sources": [
+    "src-wiki-list",
+    "src-user"
+   ],
+   "missing": [
+    "skills",
+    "builds",
+    "teams"
+   ],
+   "portrait": "/assets/cookies/stained-nougat-cookie.png",
+   "releaseOrder": 46
+  },
+  {
+   "id": "black-barley-cookie",
+   "nameEn": "Black Barley Cookie",
+   "nameFr": "Orge noir",
+   "nameFrStatus": "fourni par l'utilisateur",
+   "rarity": "épique",
+   "element": "earth",
+   "role": "fighter",
+   "attackType": "ranged",
+   "sources": [
+    "src-wiki-list",
+    "src-user"
+   ],
+   "missing": [
+    "skills",
+    "builds",
+    "teams"
+   ],
+   "portrait": "/assets/cookies/black-barley-cookie.png",
+   "releaseOrder": 45
+  },
+  {
+   "id": "roasted-bacon-cookie",
+   "nameEn": "Roasted Bacon Cookie",
+   "nameFr": "Bacon rosé",
+   "nameFrStatus": "fourni par l'utilisateur",
+   "rarity": "épique",
+   "element": "wind",
+   "role": "fighter",
+   "attackType": "magic",
+   "sources": [
+    "src-wiki-list",
+    "src-user"
+   ],
+   "missing": [
+    "skills",
+    "builds",
+    "teams"
+   ],
+   "portrait": "/assets/cookies/roasted-bacon-cookie.png",
+   "releaseOrder": 44
+  },
+  {
+   "id": "dew-cookie",
+   "nameEn": "Dew Cookie",
+   "nameFr": "Rosée",
+   "nameFrStatus": "fourni par l'utilisateur",
+   "rarity": "épique",
+   "element": "water",
+   "role": "support",
+   "attackType": "assist",
+   "sources": [
+    "src-wiki-list",
+    "src-user"
+   ],
+   "missing": [
+    "skills",
+    "builds",
+    "teams"
+   ],
+   "portrait": "/assets/cookies/dew-cookie.png",
+   "releaseOrder": 42
+  },
+  {
+   "id": "iris-cookie",
+   "nameEn": "Iris Cookie",
+   "nameFr": "Iris",
+   "nameFrStatus": "fourni par l'utilisateur",
+   "rarity": "épique",
+   "element": "water",
+   "role": "fighter",
+   "attackType": "slash",
+   "sources": [
+    "src-wiki-list",
+    "src-user"
+   ],
+   "missing": [
+    "skills",
+    "builds",
+    "teams"
+   ],
+   "portrait": "/assets/cookies/iris-cookie.png",
+   "releaseOrder": 41
+  },
+  {
+   "id": "buttermilk-cookie",
+   "nameEn": "Buttermilk Cookie",
+   "nameFr": "Babeurre",
+   "nameFrStatus": "fourni par l'utilisateur",
+   "rarity": "épique",
+   "element": "light",
+   "role": "fighter",
+   "attackType": "smash",
+   "sources": [
+    "src-wiki-list",
+    "src-user"
+   ],
+   "missing": [
+    "skills",
+    "builds",
+    "teams"
+   ],
+   "portrait": "/assets/cookies/buttermilk-cookie.png",
+   "releaseOrder": 40
+  },
+  {
+   "id": "banana-roti-cookie",
+   "nameEn": "Banana Roti Cookie",
+   "nameFr": "Banane rôtie",
+   "nameFrStatus": "fourni par l'utilisateur",
+   "rarity": "épique",
+   "element": "light",
+   "role": "tagger",
+   "attackType": "smash",
+   "sources": [
+    "src-wiki-list",
+    "src-user"
+   ],
+   "missing": [
+    "skills",
+    "builds",
+    "teams"
+   ],
+   "portrait": "/assets/cookies/banana-roti-cookie.png",
+   "releaseOrder": 39
+  },
+  {
+   "id": "sundae-cookie",
+   "nameEn": "Sundae Cookie",
+   "nameFr": "Sundae",
+   "nameFrStatus": "fourni par l'utilisateur",
+   "rarity": "épique",
+   "element": "dark",
+   "role": "fighter",
+   "attackType": "smash",
+   "sources": [
+    "src-wiki-list",
+    "src-user"
+   ],
+   "missing": [
+    "skills",
+    "builds",
+    "teams"
+   ],
+   "portrait": "/assets/cookies/sundae-cookie.png",
+   "releaseOrder": 38
+  },
+  {
+   "id": "sonic-water-cookie",
+   "nameEn": "Sonic Water Cookie",
+   "nameFr": "Aquasonique",
+   "nameFrStatus": "fourni par l'utilisateur",
+   "rarity": "épique",
+   "element": "water",
+   "role": "tagger",
+   "attackType": "slash",
+   "sources": [
+    "src-wiki-list",
+    "src-user"
+   ],
+   "missing": [
+    "skills",
+    "builds",
+    "teams"
+   ],
+   "portrait": "/assets/cookies/sonic-water-cookie.png",
+   "releaseOrder": 37
+  },
+  {
+   "id": "strawberry-mochi-cookie",
+   "nameEn": "Strawberry Mochi Cookie",
+   "nameFr": "Mochi aux fraises",
+   "nameFrStatus": "fourni par l'utilisateur",
+   "rarity": "épique",
+   "element": "fire",
+   "role": "fighter",
+   "attackType": "magic",
+   "sources": [
+    "src-wiki-list",
+    "src-user"
+   ],
+   "missing": [
+    "skills",
+    "builds",
+    "teams"
+   ],
+   "portrait": "/assets/cookies/strawberry-mochi-cookie.png",
+   "releaseOrder": 36
+  },
+  {
+   "id": "greenbell-cookie",
+   "nameEn": "Greenbell Cookie",
+   "nameFr": "Cloche verte",
+   "nameFrStatus": "fourni par l'utilisateur",
+   "rarity": "épique",
+   "element": "wind",
+   "role": "support",
+   "attackType": "assist",
+   "sources": [
+    "src-wiki-list",
+    "src-user"
+   ],
+   "missing": [
+    "skills",
+    "builds",
+    "teams"
+   ],
+   "portrait": "/assets/cookies/greenbell-cookie.png",
+   "releaseOrder": 35
+  },
+  {
+   "id": "marbleberry-cookie",
+   "nameEn": "Marbleberry Cookie",
+   "nameFr": "Baie de marbre",
+   "nameFrStatus": "fourni par l'utilisateur",
+   "rarity": "épique",
+   "element": "dark",
+   "role": "tagger",
+   "attackType": "smash",
+   "sources": [
+    "src-wiki-list",
+    "src-user"
+   ],
+   "missing": [
+    "skills",
+    "builds",
+    "teams"
+   ],
+   "portrait": "/assets/cookies/marbleberry-cookie.png",
+   "releaseOrder": 34
+  },
+  {
+   "id": "honeybear-cookie",
+   "nameEn": "Honeybear Cookie",
+   "nameFr": "Ourson de miel",
+   "nameFrStatus": "fourni par l'utilisateur",
+   "rarity": "épique",
+   "element": "earth",
+   "role": "support",
+   "attackType": "assist",
+   "sources": [
+    "src-wiki-list",
+    "src-user"
+   ],
+   "missing": [
+    "skills",
+    "builds",
+    "teams"
+   ],
+   "portrait": "/assets/cookies/honeybear-cookie.png",
+   "releaseOrder": 33
+  },
+  {
+   "id": "frostrock-cookie",
+   "nameEn": "Frostrock Cookie",
+   "nameFr": "Roc Algide",
+   "nameFrStatus": "fourni par l'utilisateur",
+   "rarity": "épique",
+   "element": "earth",
+   "role": "fighter",
+   "attackType": "slash",
+   "sources": [
+    "src-wiki-list",
+    "src-user"
+   ],
+   "missing": [
+    "skills",
+    "builds",
+    "teams"
+   ],
+   "portrait": "/assets/cookies/frostrock-cookie.png",
+   "releaseOrder": 32
+  },
+  {
+   "id": "ice-mint-cookie",
+   "nameEn": "Ice Mint Cookie",
+   "nameFr": "Menthe givré",
+   "nameFrStatus": "fourni par l'utilisateur",
+   "rarity": "épique",
+   "element": "water",
+   "role": "fighter",
+   "attackType": "smash",
+   "sources": [
+    "src-wiki-list",
+    "src-user"
+   ],
+   "missing": [
+    "skills",
+    "builds",
+    "teams"
+   ],
+   "portrait": "/assets/cookies/ice-mint-cookie.png",
+   "releaseOrder": 31
+  },
+  {
+   "id": "peach-cookie",
+   "nameEn": "Peach Cookie",
+   "nameFr": "Pêche",
+   "nameFrStatus": "fourni par l'utilisateur",
+   "rarity": "épique",
+   "element": "fire",
+   "role": "support",
+   "attackType": "assist",
+   "sources": [
+    "src-wiki-list",
+    "src-user"
+   ],
+   "missing": [
+    "skills",
+    "builds",
+    "teams"
+   ],
+   "portrait": "/assets/cookies/peach-cookie.png",
+   "releaseOrder": 30
+  },
+  {
+   "id": "sugar-globe-cookie",
+   "nameEn": "Sugar Globe Cookie",
+   "nameFr": "Globe de Sucre",
+   "nameFrStatus": "fourni par l'utilisateur",
+   "rarity": "épique",
+   "element": "light",
+   "role": "fighter",
+   "attackType": "magic",
+   "sources": [
+    "src-wiki-list",
+    "src-user"
+   ],
+   "missing": [
+    "skills",
+    "builds",
+    "teams"
+   ],
+   "portrait": "/assets/cookies/sugar-globe-cookie.png",
+   "releaseOrder": 29
+  },
+  {
+   "id": "basil-pesto-cookie",
+   "nameEn": "Basil Pesto Cookie",
+   "nameFr": "Pesto",
+   "nameFrStatus": "fourni par l'utilisateur",
+   "rarity": "épique",
+   "element": "wind",
+   "role": "fighter",
+   "attackType": "smash",
+   "sources": [
+    "src-wiki-list",
+    "src-user"
+   ],
+   "missing": [
+    "skills",
+    "builds",
+    "teams"
+   ],
+   "portrait": "/assets/cookies/basil-pesto-cookie.png",
+   "releaseOrder": 28
+  },
+  {
+   "id": "lemon-cookie",
+   "nameEn": "Lemon Cookie",
+   "nameFr": "Citron Jaune",
+   "nameFrStatus": "fourni par l'utilisateur",
+   "rarity": "épique",
+   "element": "light",
+   "role": "support",
+   "attackType": "assist",
+   "sources": [
+    "src-wiki-list",
+    "src-user"
+   ],
+   "missing": [
+    "skills",
+    "builds",
+    "teams"
+   ],
+   "portrait": "/assets/cookies/lemon-cookie.png",
+   "releaseOrder": 27
+  },
+  {
+   "id": "jalapeno-cookie",
+   "nameEn": "Jalapeño Cookie",
+   "nameFr": "Jalapeño",
+   "nameFrStatus": "fourni par l'utilisateur",
+   "rarity": "épique",
+   "element": "fire",
+   "role": "fighter",
+   "attackType": "ranged",
+   "sources": [
+    "src-pockettactics-tier",
+    "src-wiki-list",
+    "src-user"
+   ],
+   "missing": [
+    "skills",
+    "builds",
+    "teams"
+   ],
+   "portrait": "/assets/cookies/jalapeno-cookie.png",
+   "releaseOrder": 26
+  },
+  {
+   "id": "candy-drop-cookie",
+   "nameEn": "Candy Drop Cookie",
+   "nameFr": "Perle de sucre",
+   "nameFrStatus": "fourni par l'utilisateur",
+   "rarity": "épique",
+   "element": "earth",
+   "role": "tagger",
+   "attackType": "magic",
+   "sources": [
+    "src-pockettactics-tier",
+    "src-wiki-list",
+    "src-user"
+   ],
+   "missing": [
+    "skills",
+    "builds",
+    "teams"
+   ],
+   "portrait": "/assets/cookies/candy-drop-cookie.png",
+   "conflicts": [
+    "rôle : source publique « support », valeur de l'éditeur « tagger » — à vérifier"
+   ],
+   "releaseOrder": 25
+  },
+  {
+   "id": "blackberry-cookie",
+   "nameEn": "Blackberry Cookie",
+   "nameFr": "Mûre",
+   "nameFrStatus": "fourni par l'utilisateur",
+   "rarity": "épique",
+   "element": "dark",
+   "role": "support",
+   "attackType": "assist",
+   "sources": [
+    "src-wiki-list",
+    "src-user"
+   ],
+   "missing": [
+    "skills",
+    "builds",
+    "teams"
+   ],
+   "portrait": "/assets/cookies/blackberry-cookie.png",
+   "releaseOrder": 24
+  },
+  {
+   "id": "kohlrabi-cookie",
+   "nameEn": "Kohlrabi Cookie",
+   "nameFr": "Chou-rave",
+   "nameFrStatus": "fourni par l'utilisateur",
+   "rarity": "épique",
+   "element": "dark",
+   "role": "fighter",
+   "attackType": "magic",
+   "sources": [
+    "src-pockettactics-tier",
+    "src-wiki-list",
+    "src-user"
+   ],
+   "missing": [
+    "skills",
+    "builds",
+    "teams"
+   ],
+   "portrait": "/assets/cookies/kohlrabi-cookie.png",
+   "releaseOrder": 23
+  },
+  {
+   "id": "lemon-zest-cookie",
+   "nameEn": "Lemon Zest Cookie",
+   "nameFr": "Zeste de Citron",
+   "nameFrStatus": "fourni par l'utilisateur",
+   "rarity": "épique",
+   "element": "light",
+   "role": "fighter",
+   "attackType": "ranged",
+   "sources": [
+    "src-wiki-toa",
+    "src-pockettactics-tier",
+    "src-wiki-list",
+    "src-user"
+   ],
+   "missing": [
+    "skills",
+    "builds",
+    "teams"
+   ],
+   "portrait": "/assets/cookies/lemon-zest-cookie.png",
+   "releaseOrder": 21
+  },
+  {
+   "id": "wizard-cookie",
+   "nameEn": "Wizard Cookie",
+   "nameFr": "Sorcier",
+   "nameFrStatus": "fourni par l'utilisateur",
+   "rarity": "épique",
+   "element": "light",
+   "role": "tagger",
+   "attackType": "magic",
+   "sources": [
+    "src-wiki-toa",
+    "src-wiki-list",
+    "src-user"
+   ],
+   "missing": [
+    "skills",
+    "builds",
+    "teams"
+   ],
+   "portrait": "/assets/cookies/wizard-cookie.png",
+   "releaseOrder": 5
+  },
+  {
+   "id": "sting-durian-cookie",
+   "nameEn": "Sting Durian Cookie",
+   "nameFr": "Durian Piquant",
+   "nameFrStatus": "fourni par l'utilisateur",
+   "rarity": "épique",
+   "element": "earth",
+   "role": "fighter",
+   "attackType": "ranged",
+   "sources": [
+    "src-wiki-list",
+    "src-user"
+   ],
+   "missing": [
+    "skills",
+    "builds",
+    "teams"
+   ],
+   "portrait": "/assets/cookies/sting-durian-cookie.png",
+   "releaseOrder": 19
+  },
+  {
+   "id": "rye-cookie",
+   "nameEn": "Rye Cookie",
+   "nameFr": "Seigle",
+   "nameFrStatus": "fourni par l'utilisateur",
+   "rarity": "épique",
+   "element": "wind",
+   "role": "fighter",
+   "attackType": "ranged",
+   "sources": [
+    "src-wiki-toa",
+    "src-wiki-list",
+    "src-user"
+   ],
+   "missing": [
+    "skills",
+    "builds",
+    "teams"
+   ],
+   "portrait": "/assets/cookies/rye-cookie.png",
+   "conflicts": [
+    "élément : le wiki (playtest de 2023) indique Feu ; l'éditeur indique Vent, ce que confirme GameLeap (juin 2024, équipe Vent). Valeur retenue : Vent."
+   ],
+   "releaseOrder": 14
+  },
+  {
+   "id": "rockstar-cookie",
+   "nameEn": "Rockstar Cookie",
+   "nameFr": "Rockstar",
+   "nameFrStatus": "fourni par l'utilisateur",
+   "rarity": "épique",
+   "element": "water",
+   "role": "support",
+   "attackType": "assist",
+   "sources": [
+    "src-wiki-toa",
+    "src-pockettactics-tier",
+    "src-wiki-list",
+    "src-user"
+   ],
+   "missing": [
+    "skills",
+    "builds",
+    "teams"
+   ],
+   "portrait": "/assets/cookies/rockstar-cookie.png",
+   "releaseOrder": 6
+  },
+  {
+   "id": "plantain-cookie",
+   "nameEn": "Plantain Cookie",
+   "nameFr": "Plantain",
+   "nameFrStatus": "fourni par l'utilisateur",
+   "rarity": "épique",
+   "element": "wind",
+   "role": "tagger",
+   "attackType": "smash",
+   "sources": [
+    "src-wiki-toa",
+    "src-pockettactics-tier",
+    "src-wiki-list",
+    "src-user"
+   ],
+   "missing": [
+    "skills",
+    "builds",
+    "teams"
+   ],
+   "portrait": "/assets/cookies/plantain-cookie.png",
+   "releaseOrder": 15
+  },
+  {
+   "id": "dark-choco-cookie",
+   "nameEn": "Dark Choco Cookie",
+   "nameFr": "Choco Noir",
+   "nameFrStatus": "fourni par l'utilisateur",
+   "rarity": "épique",
+   "element": "dark",
+   "role": "fighter",
+   "attackType": "slash",
+   "sources": [
+    "src-wiki-toa",
+    "src-wiki-list",
+    "src-user"
+   ],
+   "missing": [
+    "skills",
+    "builds",
+    "teams"
+   ],
+   "portrait": "/assets/cookies/dark-choco-cookie.png",
+   "releaseOrder": 12
+  },
+  {
+   "id": "crushed-pepper-cookie",
+   "nameEn": "Crushed Pepper Cookie",
+   "nameFr": "Cayenne extrême",
+   "nameFrStatus": "fourni par l'utilisateur",
+   "rarity": "épique",
+   "element": "fire",
+   "role": "fighter",
+   "attackType": "smash",
+   "sources": [
+    "src-wiki-toa",
+    "src-wiki-list",
+    "src-user"
+   ],
+   "missing": [
+    "skills",
+    "builds",
+    "teams"
+   ],
+   "portrait": "/assets/cookies/crushed-pepper-cookie.png",
+   "releaseOrder": 17
+  },
+  {
+   "id": "cream-soda-cookie",
+   "nameEn": "Cream Soda Cookie",
+   "nameFr": "Soda Mousse",
+   "nameFrStatus": "fourni par l'utilisateur",
+   "rarity": "épique",
+   "element": "water",
+   "role": "fighter",
+   "attackType": "slash",
+   "sources": [
+    "src-wiki-toa",
+    "src-wiki-list",
+    "src-user"
+   ],
+   "missing": [
+    "skills",
+    "builds",
+    "teams"
+   ],
+   "portrait": "/assets/cookies/cream-soda-cookie.png",
+   "releaseOrder": 20
+  },
+  {
+   "id": "chili-pepper-cookie",
+   "nameEn": "Chili Pepper Cookie",
+   "nameFr": "Piment",
+   "nameFrStatus": "fourni par l'utilisateur",
+   "rarity": "épique",
+   "element": "fire",
+   "role": "fighter",
+   "attackType": "slash",
+   "sources": [
+    "src-wiki-toa",
+    "src-wiki-list",
+    "src-user"
+   ],
+   "missing": [
+    "skills",
+    "builds",
+    "teams"
+   ],
+   "portrait": "/assets/cookies/chili-pepper-cookie.png",
+   "releaseOrder": 13
+  },
+  {
+   "id": "chamomile-cookie",
+   "nameEn": "Chamomile Cookie",
+   "nameFr": "Camomille",
+   "nameFrStatus": "fourni par l'utilisateur",
+   "rarity": "épique",
+   "element": "wind",
+   "role": "support",
+   "attackType": "assist",
+   "sources": [
+    "src-wiki-chamomile",
+    "src-wiki-list",
+    "src-user"
+   ],
+   "missing": [
+    "builds",
+    "teams"
+   ],
+   "portrait": "/assets/cookies/chamomile-cookie.png",
+   "releaseDate": "2024-06-26",
+   "releaseOrder": 18
+  },
+  {
+   "id": "mad-syrup-cookie",
+   "nameEn": "Mad Syrup Cookie",
+   "nameFr": "Sirop fou",
+   "nameFrStatus": "fourni par l'utilisateur",
+   "rarity": "légendaire",
+   "element": "light",
+   "role": "fighter",
+   "attackType": "ranged",
+   "sources": [
+    "src-wiki-list",
+    "src-user"
+   ],
+   "missing": [
+    "skills",
+    "builds",
+    "teams"
+   ],
+   "portrait": "/assets/cookies/mad-syrup-cookie.png",
+   "releaseOrder": 60
+  },
+  {
+   "id": "moonlight-cookie",
+   "nameEn": "Moonlight Cookie",
+   "nameFr": "Sorcier au clair de lune",
+   "nameFrStatus": "fourni par l'utilisateur",
+   "rarity": "légendaire",
+   "element": "mystic",
+   "role": "support",
+   "attackType": "magic",
+   "sources": [
+    "src-inven-anniv2",
+    "src-wiki-list",
+    "src-user"
+   ],
+   "missing": [
+    "skills",
+    "builds",
+    "teams"
+   ],
+   "portrait": "/assets/cookies/moonlight-cookie.png",
+   "releaseOrder": 55
+  },
+  {
+   "id": "phoenix-pepper-cookie",
+   "nameEn": "Phoenix Pepper Cookie",
+   "nameFr": "Phoénix poivré",
+   "nameFrStatus": "fourni par l'utilisateur",
+   "rarity": "légendaire",
+   "element": "fire",
+   "role": "fighter",
+   "attackType": "ranged",
+   "sources": [
+    "src-wiki-list",
+    "src-user"
+   ],
+   "missing": [
+    "skills",
+    "builds",
+    "teams"
+   ],
+   "portrait": "/assets/cookies/phoenix-pepper-cookie.png",
+   "releaseOrder": 51
+  },
+  {
+   "id": "melanchream-cookie",
+   "nameEn": "Melanchream Cookie",
+   "nameFr": "Crémancolie",
+   "nameFrStatus": "fourni par l'utilisateur",
+   "rarity": "légendaire",
+   "element": "dark",
+   "role": "fighter",
+   "attackType": "slash",
+   "sources": [
+    "src-wiki-list",
+    "src-user"
+   ],
+   "missing": [
+    "skills",
+    "builds",
+    "teams"
+   ],
+   "portrait": "/assets/cookies/melanchream-cookie.png",
+   "releaseOrder": 47
+  },
+  {
+   "id": "wind-asparagus-cookie",
+   "nameEn": "Wind Asparagus Cookie",
+   "nameFr": "Asperge zéphyr",
+   "nameFrStatus": "fourni par l'utilisateur",
+   "rarity": "légendaire",
+   "element": "wind",
+   "role": "tagger",
+   "attackType": "magic",
+   "sources": [
+    "src-wiki-list",
+    "src-user"
+   ],
+   "missing": [
+    "skills",
+    "builds",
+    "teams"
+   ],
+   "portrait": "/assets/cookies/wind-asparagus-cookie.png",
+   "releaseOrder": 43
+  }
+ ]
+}

@@ -1,0 +1,152 @@
+{
+ "source": "src-user-sheets-4",
+ "updated": "2026-12-08",
+ "overview": {
+  "quote": "« Target location traced. I'm on the move. »",
+  "usage": "Tagger Ombre : builds Golden Finery et Falling Stars.",
+  "usageKind": "recommandation",
+  "strengths": [],
+  "limits": []
+ },
+ "stats": [],
+ "skills": null,
+ "skillLevels": null,
+ "skillPlan": {
+  "firstTarget": "Niveau 10 : choix alternatif marqué d'un pouce levé sur la fiche.",
+  "investMore": "Niveau 12 : marqué « Best » sur la fiche. Le gain chiffré n'est pas indiqué.",
+  "kind": "recommandation"
+ },
+ "promotions": [
+  {
+   "star": 2,
+   "text": "Effet non lisible sur la fiche (icône : crâne XX + lune)."
+  },
+  {
+   "star": 3,
+   "text": "Effet non lisible sur la fiche (icône : silhouette + flèche)."
+  },
+  {
+   "star": 4,
+   "text": "Effet non lisible sur la fiche (icône : fleur + flèche)."
+  },
+  {
+   "star": 5,
+   "text": "Effet non lisible sur la fiche (icône : cercle + flèche).",
+   "rating": "meilleur"
+  }
+ ],
+ "affection": {
+  "current": null,
+  "favorites": [
+   "objet 1 (icône : pierre sombre) — nom à fournir",
+   "objet 2 (icône : cristal de glace) — nom à fournir",
+   "objet 3 (icône : gemme rouge) — nom à fournir"
+  ],
+  "likes": [],
+  "dislikes": [
+   "objet (icône : brioche à la cannelle) — nom à fournir"
+  ],
+  "bonuses": [],
+  "title": null
+ },
+ "sesamites": {
+  "kind": "recommandation",
+  "usable": [
+   "Rose",
+   "Jaune"
+  ],
+  "preferred": [
+   {
+    "name": "Rose",
+    "why": "Marquée « BEST » sur la fiche ; symbole Σ.",
+    "stats": null,
+    "ids": [
+     "sea-41"
+    ]
+   }
+  ],
+  "alternatives": [
+   {
+    "name": "Jaune",
+    "why": "Listée sur la fiche sans précision (symbole Ψ : à confirmer).",
+    "ids": [
+     "sea-24"
+    ]
+   }
+  ],
+  "note": "Symboles affichés : Σ et Ψ."
+ },
+ "builds": [
+  {
+   "name": "Golden Finery",
+   "setLabel": "Set lanterne dorée (nom à fournir)",
+   "weaponLabel": "Appareil bleu (nom à fournir)",
+   "seasonite": "Rose",
+   "seasoniteId": "sea-41",
+   "stats": [
+    "2 attaque Ombre",
+    "1 attaque %",
+    "3 taux critique",
+    "2 dégâts critiques"
+   ],
+   "kind": "recommandation"
+  },
+  {
+   "name": "Falling Stars",
+   "setLabel": "Set chapeau de sorcier bleu étoilé (nom à fournir)",
+   "weaponLabel": "Appareil bleu (nom à fournir)",
+   "seasonite": "Rose",
+   "seasoniteId": "sea-41",
+   "stats": [
+    "2 attaque Ombre",
+    "6 attaque %"
+   ],
+   "kind": "recommandation"
+  }
+ ],
+ "artifacts": [
+  {
+   "id": "charging-is-timing",
+   "rating": "meilleur"
+  },
+  {
+   "id": "jewelry"
+  }
+ ],
+ "buildNote": "Les stats viennent des builds de la fiche (le chiffre est le nombre de lignes de sous-stats visées). Noms d'armes et de sets non lisibles : décrits par leur icône, à fournir. Pierres rattachées au catalogue d'après leur symbole : à confirmer.",
+ "teams": [
+  {
+   "mode": null,
+   "label": "Équipe de la fiche",
+   "members": [
+    "melanchream-cookie",
+    "marbleberry-cookie",
+    "blackberry-cookie"
+   ],
+   "role": "Composition de la fiche : le Cookie présenté tient son propre slot, les autres sont les choix « BEST ».",
+   "synergies": [
+    "Synergies non précisées sur la fiche."
+   ],
+   "substitutes": [
+    {
+     "replace": "melanchream-cookie",
+     "with": "sundae-cookie",
+     "why": "Alternative listée sur la fiche (slot Fighter)"
+    },
+    {
+     "replace": "blackberry-cookie",
+     "with": "shallot-cookie",
+     "why": "Alternative listée sur la fiche (slot Support)"
+    }
+   ],
+   "why": "Équipe identifiée par comparaison d’icônes : à confirmer.",
+   "kind": "recommandation",
+   "sources": [
+    "src-user-sheets-4"
+   ]
+  }
+ ],
+ "theme": {
+  "fx": "mist"
+ }
+}

@@ -1,0 +1,163 @@
+{
+ "source": "src-user-sheets-3",
+ "updated": "2026-12-08",
+ "overview": {
+  "quote": "« Careful... Static shocks can sting. »",
+  "usage": "Support Lumière : builds Support (buffs) et Laby (critique).",
+  "usageKind": "recommandation",
+  "strengths": [],
+  "limits": []
+ },
+ "stats": [],
+ "skills": null,
+ "skillLevels": null,
+ "skillPlan": {
+  "firstTarget": "Niveau 10 : choix alternatif marqué d'un pouce levé sur la fiche.",
+  "investMore": "Niveau 12 : marqué « Best » sur la fiche. Le gain chiffré n'est pas indiqué.",
+  "kind": "recommandation"
+ },
+ "promotions": [
+  {
+   "star": 2,
+   "text": "Effet non lisible sur la fiche (icône : crâne XX + flèche)."
+  },
+  {
+   "star": 3,
+   "text": "Effet non lisible sur la fiche (icône : silhouette + flèche)."
+  },
+  {
+   "star": 4,
+   "text": "Effet non lisible sur la fiche (icône : silhouette orange)."
+  },
+  {
+   "star": 5,
+   "text": "Effet non lisible sur la fiche (icône : cube jaune).",
+   "rating": "meilleur"
+  }
+ ],
+ "affection": {
+  "current": null,
+  "favorites": [
+   "objet 1 (icône : orbe doré) — nom à fournir",
+   "objet 2 (icône : tranches vertes) — nom à fournir",
+   "objet 3 (icône : bouclier turquoise) — nom à fournir"
+  ],
+  "likes": [],
+  "dislikes": [
+   "objet (icône : biscuit en forme de singe) — nom à fournir"
+  ],
+  "bonuses": [],
+  "title": null
+ },
+ "sesamites": {
+  "kind": "recommandation",
+  "usable": [
+   "Verte",
+   "Turquoise",
+   "Jaune"
+  ],
+  "preferred": [
+   {
+    "name": "Verte",
+    "why": "Marquée « BEST » sur la fiche ; utilisée dans le build Support.",
+    "stats": null,
+    "ids": [
+     "sea-45"
+    ]
+   }
+  ],
+  "alternatives": [
+   {
+    "name": "Turquoise",
+    "why": "Listée sur la fiche sans précision (symbole ▽).",
+    "ids": [
+     "sea-59"
+    ]
+   },
+   {
+    "name": "Jaune",
+    "why": "Utilisée dans le build Laby (symbole 9).",
+    "ids": [
+     "sea-27"
+    ]
+   }
+  ],
+  "note": "Symboles affichés : Z, ▽ et 9."
+ },
+ "builds": [
+  {
+   "name": "Build Support",
+   "setLabel": "Set chapeau haut-de-forme violet (nom à fournir)",
+   "weaponLabel": "Cube jaune (nom à fournir)",
+   "seasonite": "Verte",
+   "seasoniteId": "sea-45",
+   "stats": [
+    "2 attaque Lumière",
+    "2 attaque %",
+    "4 amplification des buffs"
+   ],
+   "kind": "recommandation"
+  },
+  {
+   "name": "Build Laby",
+   "setLabel": "Set cristal (nom à fournir)",
+   "weaponLabel": "Cube jaune (nom à fournir)",
+   "seasonite": "Jaune",
+   "seasoniteId": "sea-27",
+   "stats": [
+    "2 attaque Lumière",
+    "3 attaque %",
+    "2 taux critique",
+    "1 dégâts critiques"
+   ],
+   "kind": "recommandation"
+  }
+ ],
+ "artifacts": [
+  {
+   "id": "a-leisurely-afternoon",
+   "rating": "meilleur"
+  }
+ ],
+ "buildNote": "Les stats viennent des builds de la fiche (le chiffre est le nombre de lignes de sous-stats visées). Noms d'armes et de sets non lisibles : décrits par leur icône, à fournir. Pierres rattachées au catalogue d'après leur symbole : à confirmer.",
+ "teams": [
+  {
+   "mode": null,
+   "label": "Équipe de la fiche",
+   "members": [
+    "shiningberry-cookie",
+    "banana-roti-cookie",
+    "lemon-cookie"
+   ],
+   "role": "Composition de la fiche : le Cookie présenté tient son propre slot, les autres sont les choix « BEST ».",
+   "synergies": [
+    "Synergies non précisées sur la fiche."
+   ],
+   "substitutes": [
+    {
+     "replace": "shiningberry-cookie",
+     "with": "buttermilk-cookie",
+     "why": "Alternative listée sur la fiche (slot Fighter)"
+    },
+    {
+     "replace": "shiningberry-cookie",
+     "with": "sugar-globe-cookie",
+     "why": "Alternative listée sur la fiche (slot Fighter)"
+    },
+    {
+     "replace": "banana-roti-cookie",
+     "with": "wizard-cookie",
+     "why": "Alternative listée sur la fiche (slot Tagger)"
+    }
+   ],
+   "why": "Équipe identifiée par comparaison d’icônes : à confirmer.",
+   "kind": "recommandation",
+   "sources": [
+    "src-user-sheets-3"
+   ]
+  }
+ ],
+ "theme": {
+  "fx": "sparkle"
+ }
+}

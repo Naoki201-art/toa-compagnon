@@ -1,0 +1,140 @@
+{
+ "source": "src-user-sheets-3",
+ "updated": "2026-12-08",
+ "overview": {
+  "quote": "« I can take on anyone with my bo-staff! »",
+  "usage": "Support Feu : build buffs.",
+  "usageKind": "recommandation",
+  "strengths": [],
+  "limits": []
+ },
+ "stats": [],
+ "skills": null,
+ "skillLevels": null,
+ "skillPlan": {
+  "firstTarget": "Niveau 9 : choix alternatif marqué d'un pouce levé sur la fiche.",
+  "investMore": "Niveau 10 : marqué « Best » sur la fiche. Le gain chiffré n'est pas indiqué.",
+  "kind": "recommandation"
+ },
+ "promotions": [
+  {
+   "star": 2,
+   "text": "Effet non lisible sur la fiche (icône : pêche).",
+   "rating": "bon choix"
+  },
+  {
+   "star": 3,
+   "text": "Effet non lisible sur la fiche (icône : silhouette + flèche)."
+  },
+  {
+   "star": 4,
+   "text": "Effet non lisible sur la fiche (icône : crâne XX + flamme)."
+  },
+  {
+   "star": 5,
+   "text": "Effet non lisible sur la fiche (icône : pêche + flèches).",
+   "rating": "meilleur"
+  }
+ ],
+ "affection": {
+  "current": null,
+  "favorites": [
+   "objet 1 (icône : brioche à la cannelle) — nom à fournir",
+   "objet 2 (icône : tissu violet) — nom à fournir",
+   "objet 3 (icône : tranches vertes) — nom à fournir"
+  ],
+  "likes": [],
+  "dislikes": [
+   "objet (icône : sucette rose) — nom à fournir"
+  ],
+  "bonuses": [],
+  "title": null
+ },
+ "sesamites": {
+  "kind": "recommandation",
+  "usable": [
+   "Verte",
+   "Turquoise"
+  ],
+  "preferred": [
+   {
+    "name": "Verte",
+    "why": "Marquée « BEST » sur la fiche ; symbole Z (rattachement à la pierre à confirmer).",
+    "stats": null,
+    "ids": [
+     "sea-45"
+    ]
+   }
+  ],
+  "alternatives": [
+   {
+    "name": "Turquoise",
+    "why": "Listée sur la fiche sans précision.",
+    "ids": []
+   }
+  ],
+  "note": "Symboles affichés : Z, carré et Ψ."
+ },
+ "builds": [
+  {
+   "name": "Build",
+   "setLabel": "Set chapeau haut-de-forme violet (nom à fournir)",
+   "weaponLabel": "Bâton rouge (nom à fournir)",
+   "seasonite": "Verte",
+   "seasoniteId": "sea-45",
+   "stats": [
+    "2 attaque Feu",
+    "2 attaque %",
+    "4 amplification des buffs"
+   ],
+   "kind": "recommandation"
+  }
+ ],
+ "artifacts": [
+  {
+   "id": "a-bite-to-eat",
+   "rating": "meilleur"
+  },
+  {
+   "id": "a-friendly-wish"
+  },
+  {
+   "id": "encore-stage"
+  }
+ ],
+ "buildNote": "Les stats viennent des builds de la fiche (le chiffre est le nombre de lignes de sous-stats visées). Noms d'armes et de sets non lisibles : décrits par leur icône, à fournir. Pierres rattachées au catalogue d'après leur symbole : à confirmer.",
+ "teams": [
+  {
+   "mode": null,
+   "label": "Équipe de la fiche",
+   "members": [
+    "phoenix-pepper-cookie",
+    "peach-cookie"
+   ],
+   "role": "Composition de la fiche : le Cookie présenté tient son propre slot, les autres sont les choix « BEST ».",
+   "synergies": [
+    "Synergies non précisées sur la fiche."
+   ],
+   "substitutes": [
+    {
+     "replace": "phoenix-pepper-cookie",
+     "with": "jalapeno-cookie",
+     "why": "Alternative listée sur la fiche (slot Fighter)"
+    },
+    {
+     "replace": "phoenix-pepper-cookie",
+     "with": "strawberry-mochi-cookie",
+     "why": "Alternative listée sur la fiche (slot Fighter)"
+    }
+   ],
+   "why": "Équipe identifiée par comparaison d’icônes : à confirmer. Le Tagger marqué « BEST » n’est pas identifié. Autres Cookies listés pour un slot sans « BEST » identifié : mala-sauce-cookie, cherry-cookie.",
+   "kind": "recommandation",
+   "sources": [
+    "src-user-sheets-3"
+   ]
+  }
+ ],
+ "theme": {
+  "fx": "embers"
+ }
+}

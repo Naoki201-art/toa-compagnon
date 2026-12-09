@@ -1,0 +1,134 @@
+{
+ "source": "src-user-sheets-5-6",
+ "updated": "2026-12-08",
+ "overview": {
+  "quote": "« Will i, too find a star to call my own ? »",
+  "usage": "Fighter Mystique : builds DPS et Sub-DPS.",
+  "usageKind": "recommandation",
+  "strengths": [],
+  "limits": []
+ },
+ "stats": [],
+ "skills": null,
+ "skillLevels": null,
+ "skillPlan": {
+  "firstTarget": "Niveau 10 : choix alternatif marqué d'un pouce levé sur la fiche.",
+  "investMore": "Niveau 12 : marqué « Best » sur la fiche. Le gain chiffré n'est pas indiqué.",
+  "kind": "recommandation"
+ },
+ "promotions": [
+  {
+   "star": 2,
+   "text": "Effet non lisible sur la fiche (icône : phénix blanc).",
+   "rating": "bon choix"
+  },
+  {
+   "star": 3,
+   "text": "Effet non lisible sur la fiche (icône : étoile)."
+  },
+  {
+   "star": 4,
+   "text": "Effet non lisible sur la fiche (icône : étoiles + croix).",
+   "rating": "meilleur"
+  },
+  {
+   "star": 5,
+   "text": "Effet non lisible sur la fiche (icône : silhouette + flèche)."
+  }
+ ],
+ "affection": {
+  "current": null,
+  "favorites": [
+   "objet 1 (icône : pierre sombre) — nom à fournir",
+   "objet 2 (icône : gemme turquoise) — nom à fournir",
+   "objet 3 (icône : écharpe verte) — nom à fournir"
+  ],
+  "likes": [],
+  "dislikes": [
+   "objet (icône : parchemin) — nom à fournir"
+  ],
+  "bonuses": [],
+  "title": null
+ },
+ "sesamites": {
+  "kind": "recommandation",
+  "usable": [
+   "Rouge",
+   "Bleue"
+  ],
+  "preferred": [
+   {
+    "name": "Rouge",
+    "why": "Marquée « BEST » sur la fiche ; symbole ◁ (rattachement à confirmer).",
+    "stats": null,
+    "ids": []
+   }
+  ],
+  "alternatives": [
+   {
+    "name": "Bleue",
+    "why": "Listée sur la fiche sans précision.",
+    "ids": []
+   }
+  ],
+  "note": "Symboles affichés : ◁, ⊗ et Z. Le build Sub-DPS affiche une pierre arc-en-ciel : à identifier."
+ },
+ "builds": [
+  {
+   "name": "DPS",
+   "setLabel": "Set sombre vert et or (nom à fournir)",
+   "weaponLabel": "Étoile blanche (nom à fournir)",
+   "seasonite": "Rouge",
+   "seasoniteId": null,
+   "stats": [
+    "2 attaque Mystique",
+    "5 taux critique",
+    "1 dégâts critiques"
+   ],
+   "kind": "recommandation"
+  },
+  {
+   "name": "Sub-DPS",
+   "setLabel": "Set sombre vert et or (nom à fournir)",
+   "weaponLabel": "Étoile blanche (nom à fournir)",
+   "seasonite": "Pierre arc-en-ciel (à identifier)",
+   "seasoniteId": null,
+   "stats": [
+    "2 attaque Mystique",
+    "5 taux critique",
+    "1 dégâts critiques"
+   ],
+   "kind": "recommandation"
+  }
+ ],
+ "artifacts": [
+  {
+   "id": "aiming-in-the-heat"
+  }
+ ],
+ "buildNote": "Les stats viennent des builds de la fiche (le chiffre est le nombre de lignes de sous-stats visées). Noms d'armes et de sets non lisibles : décrits par leur icône, à fournir. Pierres rattachées au catalogue d'après leur symbole : à confirmer.",
+ "teams": [
+  {
+   "mode": null,
+   "label": "Équipe de la fiche",
+   "members": [
+    "stardust-cookie",
+    "milky-way-cookie",
+    "moonlight-cookie"
+   ],
+   "role": "Composition de la fiche : le Cookie présenté tient son propre slot, les autres sont les choix « BEST ».",
+   "synergies": [
+    "Synergies non précisées sur la fiche."
+   ],
+   "substitutes": [],
+   "why": "Équipe identifiée par comparaison d’icônes : à confirmer. Aucun badge « BEST » lisible ; l’artefact principal n’est pas identifié (visuel propre au Cookie) : à fournir.",
+   "kind": "recommandation",
+   "sources": [
+    "src-user-sheets-5-6"
+   ]
+  }
+ ],
+ "theme": {
+  "fx": "sparkle"
+ }
+}
