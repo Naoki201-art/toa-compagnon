@@ -251,7 +251,7 @@ export function createApp({ dbFile = path.join(ROOT, 'db', 'toa.sqlite'), secure
       target = path.join(PUBLIC, 'index.html'); // routes SPA (URLs directes)
     }
     const ext = path.extname(target);
-    send(res, 200, fs.readFileSync(target), { 'Content-Type': MIME[ext] || 'application/octet-stream', 'Cache-Control': ext === '.html' ? 'no-cache' : 'public, max-age=604800' });
+    send(res, 200, fs.readFileSync(target), { 'Content-Type': MIME[ext] || 'application/octet-stream', 'Cache-Control': ext === '.html' ? 'no-cache' : (['.png', '.webp', '.svg', '.ico'].includes(ext) ? 'public, max-age=604800' : 'public, max-age=300') });
   }
 
   const server = http.createServer(async (req, res) => {
