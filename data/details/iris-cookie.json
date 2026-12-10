@@ -12,42 +12,37 @@
  "skills": null,
  "skillLevels": null,
  "skillPlan": {
-  "firstTarget": "Niveau 10 : choix alternatif marqué d'un pouce levé sur la fiche.",
-  "investMore": "Niveau 12 : marqué « Best » sur la fiche. Le gain chiffré n'est pas indiqué.",
-  "kind": "recommandation"
+  "kind": "recommandation",
+  "levels": [
+   {
+    "level": 10,
+    "best": false
+   },
+   {
+    "level": 12,
+    "best": true
+   }
+  ]
  },
  "promotions": [
   {
-   "star": 2,
-   "text": "Effet non lisible sur la fiche (icône : fleur)."
+   "star": 2
   },
   {
-   "star": 3,
-   "text": "Effet non lisible sur la fiche (icône : lotus)."
+   "star": 3
   },
   {
    "star": 4,
-   "text": "Effet non lisible sur la fiche (icône : fleur étoilée).",
-   "rating": "meilleur"
+   "best": true
   },
   {
-   "star": 5,
-   "text": "Effet non lisible sur la fiche (icône : silhouette + flèche)."
+   "star": 5
   }
  ],
  "affection": {
-  "current": null,
-  "favorites": [
-   "objet 1 (icône : cristal de glace) — nom à fournir",
-   "objet 2 (icône : parfum vert) — nom à fournir",
-   "objet 3 (icône : biscuit en forme de singe) — nom à fournir"
-  ],
-  "likes": [],
-  "dislikes": [
-   "objet (icône : pierre sombre) — nom à fournir"
-  ],
+  "title": null,
   "bonuses": [],
-  "title": null
+  "images": true
  },
  "sesamites": {
   "kind": "recommandation",
@@ -59,8 +54,6 @@
   "preferred": [
    {
     "name": "Rouge",
-    "why": "Marquée « BEST » sur la fiche ; symbole Z.",
-    "stats": null,
     "ids": [
      "sea-12"
     ]
@@ -69,22 +62,19 @@
   "alternatives": [
    {
     "name": "Bleue",
-    "why": "Listée sur la fiche sans précision.",
     "ids": []
    },
    {
     "name": "Jaune",
-    "why": "Listée sur la fiche sans précision.",
     "ids": []
    }
-  ],
-  "note": "Symboles affichés : Z, ⊗ et ◁."
+  ]
  },
  "builds": [
   {
    "name": "Build",
-   "setLabel": "Set casque à plumes vert et or (nom à fournir)",
-   "weaponLabel": "Lance fleurie bleue (nom à fournir)",
+   "setLabel": "Set casque à plumes vert et or",
+   "weaponLabel": "Lance fleurie bleue",
    "seasonite": "Rouge",
    "seasoniteId": "sea-12",
    "stats": [
@@ -104,32 +94,22 @@
    "id": "start-of-operation"
   }
  ],
- "buildNote": "Les stats viennent des builds de la fiche (le chiffre est le nombre de lignes de sous-stats visées). Noms d'armes et de sets non lisibles : décrits par leur icône, à fournir. Pierres rattachées au catalogue d'après leur symbole : à confirmer.",
  "teams": [
   {
    "mode": null,
-   "label": "Équipe de la fiche",
+   "label": "Équipe type",
    "members": [
     "iris-cookie",
     "cherry-cola-cookie",
     "dew-cookie"
    ],
-   "role": "Composition de la fiche : le Cookie présenté tient son propre slot, les autres sont les choix « BEST ».",
-   "synergies": [
-    "Synergies non précisées sur la fiche."
-   ],
    "substitutes": [
     {
      "replace": "cherry-cola-cookie",
-     "with": "gumball-cookie",
-     "why": "Alternative listée sur la fiche (slot Tagger)"
+     "with": "gumball-cookie"
     }
    ],
-   "why": "Équipe identifiée par comparaison d’icônes : à confirmer. Le Tagger « BEST » (rouge sombre) est probablement Cerise-Cola ; les autres Cookies de la fiche ne sont pas identifiés.",
-   "kind": "recommandation",
-   "sources": [
-    "src-user-sheets-5-6"
-   ]
+   "kind": "recommandation"
   }
  ],
  "theme": {

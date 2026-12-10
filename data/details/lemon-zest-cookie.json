@@ -12,42 +12,37 @@
  "skills": null,
  "skillLevels": null,
  "skillPlan": {
-  "firstTarget": "Niveau 9 : choix alternatif marqué d'un pouce levé sur la fiche.",
-  "investMore": "Niveau 12 : marqué « Best » sur la fiche. Le gain chiffré n'est pas indiqué.",
-  "kind": "recommandation"
+  "kind": "recommandation",
+  "levels": [
+   {
+    "level": 9,
+    "best": false
+   },
+   {
+    "level": 12,
+    "best": true
+   }
+  ]
  },
  "promotions": [
   {
-   "star": 2,
-   "text": "Effet non lisible sur la fiche (icône : lignes + flèche)."
+   "star": 2
   },
   {
-   "star": 3,
-   "text": "Effet non lisible sur la fiche (icône : silhouette + flèche)."
+   "star": 3
   },
   {
-   "star": 4,
-   "text": "Effet non lisible sur la fiche (icône : ornement doré)."
+   "star": 4
   },
   {
    "star": 5,
-   "text": "Effet non lisible sur la fiche (icône : ornement doré étoilé).",
-   "rating": "meilleur"
+   "best": true
   }
  ],
  "affection": {
-  "current": null,
-  "favorites": [
-   "objet 1 (icône : sucette rose) — nom à fournir",
-   "objet 2 (icône : pochette verte) — nom à fournir",
-   "objet 3 (icône : ruban rouge) — nom à fournir"
-  ],
-  "likes": [],
-  "dislikes": [
-   "objet (icône : lapin rose) — nom à fournir"
-  ],
+  "title": null,
   "bonuses": [],
-  "title": null
+  "images": true
  },
  "sesamites": {
   "kind": "recommandation",
@@ -59,8 +54,6 @@
   "preferred": [
    {
     "name": "Rouge",
-    "why": "Marquée « BEST » sur la fiche ; utilisée dans les deux builds (symbole Z).",
-    "stats": null,
     "ids": [
      "sea-12"
     ]
@@ -69,26 +62,23 @@
   "alternatives": [
    {
     "name": "Jaune",
-    "why": "Listée sur la fiche sans précision (symbole ⊗ : à confirmer).",
     "ids": [
      "sea-29"
     ]
    },
    {
     "name": "Bleue",
-    "why": "Listée sur la fiche sans précision (symbole carré : à confirmer).",
     "ids": [
      "sea-16"
     ]
    }
-  ],
-  "note": "Symboles affichés : Z, ⊗ et carré."
+  ]
  },
  "builds": [
   {
    "name": "Build Suspicious",
-   "setLabel": "Set casque à plumes vert (nom à fournir)",
-   "weaponLabel": "Faucille éclair (nom à fournir)",
+   "setLabel": "Set casque à plumes vert",
+   "weaponLabel": "Faucille éclair",
    "seasonite": "Rouge",
    "seasoniteId": "sea-12",
    "stats": [
@@ -100,8 +90,8 @@
   },
   {
    "name": "Build Sugar",
-   "setLabel": "Set ailes blanches et roses (nom à fournir)",
-   "weaponLabel": "Faucille éclair (nom à fournir)",
+   "setLabel": "Set ailes blanches et roses",
+   "weaponLabel": "Faucille éclair",
    "seasonite": "Rouge",
    "seasoniteId": "sea-12",
    "stats": [
@@ -121,37 +111,26 @@
    "id": "penetrating-light"
   }
  ],
- "buildNote": "Les stats viennent des builds de la fiche (le chiffre est le nombre de lignes de sous-stats visées). Noms d'armes et de sets non lisibles : décrits par leur icône, à fournir. Pierres rattachées au catalogue d'après leur symbole : à confirmer.",
  "teams": [
   {
    "mode": null,
-   "label": "Équipe de la fiche",
+   "label": "Équipe type",
    "members": [
     "lemon-zest-cookie",
     "banana-roti-cookie",
     "neon-danish-cookie"
    ],
-   "role": "Composition de la fiche : le Cookie présenté tient son propre slot, les autres sont les choix « BEST ».",
-   "synergies": [
-    "Synergies non précisées sur la fiche."
-   ],
    "substitutes": [
     {
      "replace": "banana-roti-cookie",
-     "with": "wizard-cookie",
-     "why": "Alternative listée sur la fiche (slot Tagger)"
+     "with": "wizard-cookie"
     },
     {
      "replace": "neon-danish-cookie",
-     "with": "lemon-cookie",
-     "why": "Alternative listée sur la fiche (slot Support)"
+     "with": "lemon-cookie"
     }
    ],
-   "why": "Équipe identifiée par comparaison d’icônes : à confirmer.",
-   "kind": "recommandation",
-   "sources": [
-    "src-user-sheets-3"
-   ]
+   "kind": "recommandation"
   }
  ],
  "theme": {

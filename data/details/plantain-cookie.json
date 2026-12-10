@@ -12,43 +12,37 @@
  "skills": null,
  "skillLevels": null,
  "skillPlan": {
-  "firstTarget": "Niveau 10 : choix alternatif marqué d'un pouce levé sur la fiche.",
-  "investMore": "Niveau 12 : marqué « Best » sur la fiche. Le gain chiffré n'est pas indiqué.",
-  "kind": "recommandation"
+  "kind": "recommandation",
+  "levels": [
+   {
+    "level": 10,
+    "best": false
+   },
+   {
+    "level": 12,
+    "best": true
+   }
+  ]
  },
  "promotions": [
   {
-   "star": 2,
-   "text": "Effet non lisible sur la fiche (icône : bouclier vent + flèche).",
-   "rating": "bon choix"
+   "star": 2
   },
   {
-   "star": 3,
-   "text": "Effet non lisible sur la fiche (icône : silhouette + flèche)."
+   "star": 3
   },
   {
-   "star": 4,
-   "text": "Effet non lisible sur la fiche (icône : pousses)."
+   "star": 4
   },
   {
    "star": 5,
-   "text": "Effet non lisible sur la fiche (icône : bouclier + flèche).",
-   "rating": "meilleur"
+   "best": true
   }
  ],
  "affection": {
-  "current": null,
-  "favorites": [
-   "objet 1 (icône : cristal de glace) — nom à fournir",
-   "objet 2 (icône : tranches vertes) — nom à fournir",
-   "objet 3 (icône : tampon brun) — nom à fournir"
-  ],
-  "likes": [],
-  "dislikes": [
-   "objet (icône : cloche blanche et or) — nom à fournir"
-  ],
+  "title": null,
   "bonuses": [],
-  "title": null
+  "images": true
  },
  "sesamites": {
   "kind": "recommandation",
@@ -59,8 +53,6 @@
   "preferred": [
    {
     "name": "Rose",
-    "why": "Marquée « BEST » sur la fiche ; build Tag (symbole Σ).",
-    "stats": null,
     "ids": [
      "sea-41"
     ]
@@ -69,19 +61,17 @@
   "alternatives": [
    {
     "name": "Bleue",
-    "why": "Build Laby (symbole ω : à confirmer).",
     "ids": [
      "sea-18"
     ]
    }
-  ],
-  "note": "Symboles affichés : Σ, Ψ et ω. Aucun artefact n’est marqué « BEST » sur cette fiche."
+  ]
  },
  "builds": [
   {
    "name": "Build Tag",
-   "setLabel": "Set chapeau de sorcier violet étoilé (nom à fournir)",
-   "weaponLabel": "Corne jaune (nom à fournir)",
+   "setLabel": "Set chapeau de sorcier violet étoilé",
+   "weaponLabel": "Corne jaune",
    "seasonite": "Rose",
    "seasoniteId": "sea-41",
    "stats": [
@@ -93,8 +83,8 @@
   },
   {
    "name": "Build Laby",
-   "setLabel": "Set casque bleu et orange (nom à fournir)",
-   "weaponLabel": "Corne jaune (nom à fournir)",
+   "setLabel": "Set casque bleu et orange",
+   "weaponLabel": "Corne jaune",
    "seasonite": "Bleue",
    "seasoniteId": "sea-18",
    "stats": [
@@ -119,37 +109,26 @@
    "id": "eat-a-hearty-meal"
   }
  ],
- "buildNote": "Les stats viennent des builds de la fiche (le chiffre est le nombre de lignes de sous-stats visées). Noms d'armes et de sets non lisibles : décrits par leur icône, à fournir. Pierres rattachées au catalogue d'après leur symbole : à confirmer.",
  "teams": [
   {
    "mode": null,
-   "label": "Équipe de la fiche",
+   "label": "Équipe type",
    "members": [
     "roasted-bacon-cookie",
     "plantain-cookie",
     "greenbell-cookie"
    ],
-   "role": "Composition de la fiche : le Cookie présenté tient son propre slot, les autres sont les choix « BEST ».",
-   "synergies": [
-    "Synergies non précisées sur la fiche."
-   ],
    "substitutes": [
     {
      "replace": "roasted-bacon-cookie",
-     "with": "rye-cookie",
-     "why": "Alternative listée sur la fiche (slot Fighter)"
+     "with": "rye-cookie"
     },
     {
      "replace": "roasted-bacon-cookie",
-     "with": "basil-pesto-cookie",
-     "why": "Alternative listée sur la fiche (slot Fighter)"
+     "with": "basil-pesto-cookie"
     }
    ],
-   "why": "Équipe identifiée par comparaison d’icônes : à confirmer. Le Fighter « BEST » (cheveux rouges, yeux turquoise) est un rapprochement visuel : à confirmer.",
-   "kind": "recommandation",
-   "sources": [
-    "src-user-sheets-2"
-   ]
+   "kind": "recommandation"
   }
  ],
  "theme": {

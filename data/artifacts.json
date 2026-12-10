@@ -2016,7 +2016,7 @@
    "nameFrStatus": "à fournir",
    "category": "arme",
    "effect": null,
-   "image": null,
+   "image": "/assets/weapons/brave-candy-cane.webp",
    "sources": [
     "src-user-namu"
    ],
@@ -2024,7 +2024,10 @@
     "effet",
     "image",
     "nom officiel à confirmer"
-   ]
+   ],
+   "cookie": "gingerbrave",
+   "cookieConfidence": "sure",
+   "square": true
   },
   {
    "id": "ripe-cherry-bomb",
@@ -2033,7 +2036,7 @@
    "nameFrStatus": "à fournir",
    "category": "arme",
    "effect": null,
-   "image": null,
+   "image": "/assets/weapons/ripe-cherry-bomb.webp",
    "sources": [
     "src-user-namu"
    ],
@@ -2041,7 +2044,10 @@
     "effet",
     "image",
     "nom officiel à confirmer"
-   ]
+   ],
+   "cookie": "cherry-cookie",
+   "cookieConfidence": "sure",
+   "square": true
   },
   {
    "id": "angel-wand-full-of-starlight",
@@ -2050,7 +2056,7 @@
    "nameFrStatus": "à fournir",
    "category": "arme",
    "effect": null,
-   "image": null,
+   "image": "/assets/weapons/angel-wand-full-of-starlight.webp",
    "sources": [
     "src-user-namu"
    ],
@@ -2058,7 +2064,10 @@
     "effet",
     "image",
     "nom officiel à confirmer"
-   ]
+   ],
+   "cookie": "angel-cookie",
+   "cookieConfidence": "sure",
+   "square": true
   },
   {
    "id": "swift-ninja-shuriken",
@@ -2067,7 +2076,7 @@
    "nameFrStatus": "à fournir",
    "category": "arme",
    "effect": null,
-   "image": null,
+   "image": "/assets/weapons/swift-ninja-shuriken.webp",
    "sources": [
     "src-user-namu"
    ],
@@ -2075,7 +2084,10 @@
     "effet",
     "image",
     "nom officiel à confirmer"
-   ]
+   ],
+   "cookie": "ninja-cookie",
+   "cookieConfidence": "sure",
+   "square": true
   },
   {
    "id": "hot-hot-giant-dumbbell",
@@ -2084,7 +2096,7 @@
    "nameFrStatus": "à fournir",
    "category": "arme",
    "effect": null,
-   "image": null,
+   "image": "/assets/weapons/hot-hot-giant-dumbbell.webp",
    "sources": [
     "src-user-namu"
    ],
@@ -2092,7 +2104,10 @@
     "effet",
     "image",
     "nom officiel à confirmer"
-   ]
+   ],
+   "cookie": "muscle-cookie",
+   "cookieConfidence": "sure",
+   "square": true
   },
   {
    "id": "tick-tock-tock-wrench",
@@ -2101,7 +2116,7 @@
    "nameFrStatus": "à fournir",
    "category": "arme",
    "effect": null,
-   "image": null,
+   "image": "/assets/weapons/tick-tock-tock-wrench.webp",
    "sources": [
     "src-user-namu"
    ],
@@ -2109,7 +2124,10 @@
     "effet",
     "image",
     "nom officiel à confirmer"
-   ]
+   ],
+   "cookie": "twisted-donut-cookie",
+   "cookieConfidence": "to confirm",
+   "square": true
   },
   {
    "id": "werewolf-knuckles",
@@ -2118,7 +2136,7 @@
    "nameFrStatus": "à fournir",
    "category": "arme",
    "effect": null,
-   "image": null,
+   "image": "/assets/weapons/werewolf-knuckles.webp",
    "sources": [
     "src-user-namu"
    ],
@@ -2126,7 +2144,10 @@
     "effet",
     "image",
     "nom officiel à confirmer"
-   ]
+   ],
+   "cookie": "werewolf-cookie",
+   "cookieConfidence": "sure",
+   "square": true
   },
   {
    "id": "pistachio-shield-with-a-mission",
@@ -2135,7 +2156,7 @@
    "nameFrStatus": "à fournir",
    "category": "arme",
    "effect": null,
-   "image": null,
+   "image": "/assets/weapons/pistachio-shield-with-a-mission.webp",
    "sources": [
     "src-user-namu"
    ],
@@ -2143,7 +2164,10 @@
     "effet",
     "image",
     "nom officiel à confirmer"
-   ]
+   ],
+   "cookie": "pistachio-cookie",
+   "cookieConfidence": "sure",
+   "square": true
   },
   {
    "id": "suspicious-alchemy-flask",
@@ -2152,7 +2176,7 @@
    "nameFrStatus": "à fournir",
    "category": "arme",
    "effect": null,
-   "image": null,
+   "image": "/assets/weapons/suspicious-alchemy-flask.webp",
    "sources": [
     "src-user-namu"
    ],
@@ -2160,7 +2184,10 @@
     "effet",
     "image",
     "nom officiel à confirmer"
-   ]
+   ],
+   "cookie": "alchemist-cookie",
+   "cookieConfidence": "sure",
+   "square": true
   },
   {
    "id": "chewy-bubble-gum-foam",
@@ -2169,7 +2196,7 @@
    "nameFrStatus": "à fournir",
    "category": "arme",
    "effect": null,
-   "image": null,
+   "image": "/assets/weapons/chewy-bubble-gum-foam.webp",
    "sources": [
     "src-user-namu"
    ],
@@ -2177,7 +2204,10 @@
     "effet",
     "image",
     "nom officiel à confirmer"
-   ]
+   ],
+   "cookie": "gumball-cookie",
+   "cookieConfidence": "sure",
+   "square": true
   },
   {
    "id": "eagle-eagle-octagonal-hammer",
@@ -2186,7 +2216,7 @@
    "nameFrStatus": "à fournir",
    "category": "arme",
    "effect": null,
-   "image": null,
+   "image": "/assets/weapons/eagle-eagle-octagonal-hammer.webp",
    "sources": [
     "src-user-namu"
    ],
@@ -2194,7 +2224,10 @@
     "effet",
     "image",
     "nom officiel à confirmer"
-   ]
+   ],
+   "cookie": "mala-sauce-cookie",
+   "cookieConfidence": "to confirm",
+   "square": true
   },
   {
    "id": "rock-and-roll-electric-guitar",
@@ -2203,7 +2236,7 @@
    "nameFrStatus": "à fournir",
    "category": "arme",
    "effect": null,
-   "image": null,
+   "image": "/assets/weapons/rock-and-roll-electric-guitar.webp",
    "sources": [
     "src-user-namu"
    ],
@@ -2211,7 +2244,10 @@
     "effet",
     "image",
     "nom officiel à confirmer"
-   ]
+   ],
+   "cookie": "rockstar-cookie",
+   "cookieConfidence": "sure",
+   "square": true
   },
   {
    "id": "triple-hot-pepper-gauntlet",
@@ -2220,7 +2256,7 @@
    "nameFrStatus": "à fournir",
    "category": "arme",
    "effect": null,
-   "image": null,
+   "image": "/assets/weapons/triple-hot-pepper-gauntlet.webp",
    "sources": [
     "src-user-namu"
    ],
@@ -2228,7 +2264,10 @@
     "effet",
     "image",
     "nom officiel à confirmer"
-   ]
+   ],
+   "cookie": "crushed-pepper-cookie",
+   "cookieConfidence": "to confirm",
+   "square": true
   },
   {
    "id": "bitter-rye-double-pistol",
@@ -2237,7 +2276,7 @@
    "nameFrStatus": "à fournir",
    "category": "arme",
    "effect": null,
-   "image": null,
+   "image": "/assets/weapons/bitter-rye-double-pistol.webp",
    "sources": [
     "src-user-namu"
    ],
@@ -2245,7 +2284,10 @@
     "effet",
     "image",
     "nom officiel à confirmer"
-   ]
+   ],
+   "cookie": "rye-cookie",
+   "cookieConfidence": "to confirm",
+   "square": true
   },
   {
    "id": "cool-soda-rapier",
@@ -2254,7 +2296,7 @@
    "nameFrStatus": "à fournir",
    "category": "arme",
    "effect": null,
-   "image": null,
+   "image": "/assets/weapons/cool-soda-rapier.webp",
    "sources": [
     "src-user-namu"
    ],
@@ -2262,7 +2304,10 @@
     "effet",
     "image",
     "nom officiel à confirmer"
-   ]
+   ],
+   "cookie": "cream-soda-cookie",
+   "cookieConfidence": "sure",
+   "square": true
   },
   {
    "id": "spicy-chili-dagger",
@@ -2271,7 +2316,7 @@
    "nameFrStatus": "à fournir",
    "category": "arme",
    "effect": null,
-   "image": null,
+   "image": "/assets/weapons/spicy-chili-dagger.webp",
    "sources": [
     "src-user-namu"
    ],
@@ -2279,7 +2324,10 @@
     "effet",
     "image",
     "nom officiel à confirmer"
-   ]
+   ],
+   "cookie": "chili-pepper-cookie",
+   "cookieConfidence": "sure",
+   "square": true
   },
   {
    "id": "forbidden-strawberry-jam-magic-sword",
@@ -2288,7 +2336,7 @@
    "nameFrStatus": "à fournir",
    "category": "arme",
    "effect": null,
-   "image": null,
+   "image": "/assets/weapons/forbidden-strawberry-jam-magic-sword.webp",
    "sources": [
     "src-user-namu"
    ],
@@ -2296,7 +2344,10 @@
     "effet",
     "image",
     "nom officiel à confirmer"
-   ]
+   ],
+   "cookie": "dark-choco-cookie",
+   "cookieConfidence": "to confirm",
+   "square": true
   },
   {
    "id": "special-magic-candy-wand",
@@ -2305,7 +2356,7 @@
    "nameFrStatus": "à fournir",
    "category": "arme",
    "effect": null,
-   "image": null,
+   "image": "/assets/weapons/special-magic-candy-wand.webp",
    "sources": [
     "src-user-namu"
    ],
@@ -2313,7 +2364,10 @@
     "effet",
     "image",
     "nom officiel à confirmer"
-   ]
+   ],
+   "cookie": "wizard-cookie",
+   "cookieConfidence": "to confirm",
+   "square": true
   },
   {
    "id": "hard-plantain-boomerang",
@@ -2322,7 +2376,7 @@
    "nameFrStatus": "à fournir",
    "category": "arme",
    "effect": null,
-   "image": null,
+   "image": "/assets/weapons/hard-plantain-boomerang.webp",
    "sources": [
     "src-user-namu"
    ],
@@ -2330,7 +2384,10 @@
     "effet",
     "image",
     "nom officiel à confirmer"
-   ]
+   ],
+   "cookie": "plantain-cookie",
+   "cookieConfidence": "sure",
+   "square": true
   },
   {
    "id": "fragrant-flower-teaspoon",
@@ -2339,7 +2396,7 @@
    "nameFrStatus": "à fournir",
    "category": "arme",
    "effect": null,
-   "image": null,
+   "image": "/assets/weapons/fragrant-flower-teaspoon.webp",
    "sources": [
     "src-user-namu"
    ],
@@ -2347,7 +2404,10 @@
     "effet",
     "image",
     "nom officiel à confirmer"
-   ]
+   ],
+   "cookie": "chamomile-cookie",
+   "cookieConfidence": "sure",
+   "square": true
   },
   {
    "id": "spiky-spiky-durian-bazooka",
@@ -2356,7 +2416,7 @@
    "nameFrStatus": "à fournir",
    "category": "arme",
    "effect": null,
-   "image": null,
+   "image": "/assets/weapons/spiky-spiky-durian-bazooka.webp",
    "sources": [
     "src-user-namu"
    ],
@@ -2364,7 +2424,10 @@
     "effet",
     "image",
     "nom officiel à confirmer"
-   ]
+   ],
+   "cookie": "sting-durian-cookie",
+   "cookieConfidence": "sure",
+   "square": true
   },
   {
    "id": "lightning-lemonbow",
@@ -2373,7 +2436,7 @@
    "nameFrStatus": "à fournir",
    "category": "arme",
    "effect": null,
-   "image": null,
+   "image": "/assets/weapons/lightning-lemonbow.webp",
    "sources": [
     "src-user-namu"
    ],
@@ -2381,7 +2444,10 @@
     "effet",
     "image",
     "nom officiel à confirmer"
-   ]
+   ],
+   "cookie": "lemon-zest-cookie",
+   "cookieConfidence": "sure",
+   "square": true
   },
   {
    "id": "mystic-colabi-ring",
@@ -2390,7 +2456,7 @@
    "nameFrStatus": "à fournir",
    "category": "arme",
    "effect": null,
-   "image": null,
+   "image": "/assets/weapons/mystic-colabi-ring.webp",
    "sources": [
     "src-user-namu"
    ],
@@ -2398,7 +2464,10 @@
     "effet",
     "image",
     "nom officiel à confirmer"
-   ]
+   ],
+   "cookie": "kohlrabi-cookie",
+   "cookieConfidence": "sure",
+   "square": true
   },
   {
    "id": "spooky-blackberry-candle",
@@ -2407,7 +2476,7 @@
    "nameFrStatus": "à fournir",
    "category": "arme",
    "effect": null,
-   "image": null,
+   "image": "/assets/weapons/spooky-blackberry-candle.webp",
    "sources": [
     "src-user-namu"
    ],
@@ -2415,7 +2484,10 @@
     "effet",
     "image",
     "nom officiel à confirmer"
-   ]
+   ],
+   "cookie": "blackberry-cookie",
+   "cookieConfidence": "sure",
+   "square": true
   },
   {
    "id": "jangle-jangle-al-candy-seokjang",
@@ -2424,7 +2496,7 @@
    "nameFrStatus": "à fournir",
    "category": "arme",
    "effect": null,
-   "image": null,
+   "image": "/assets/weapons/jangle-jangle-al-candy-seokjang.webp",
    "sources": [
     "src-user-namu"
    ],
@@ -2432,7 +2504,10 @@
     "effet",
     "image",
     "nom officiel à confirmer"
-   ]
+   ],
+   "cookie": "candy-drop-cookie",
+   "cookieConfidence": "sure",
+   "square": true
   },
   {
    "id": "blazing-pepper-crossbow",
@@ -2441,7 +2516,7 @@
    "nameFrStatus": "à fournir",
    "category": "arme",
    "effect": null,
-   "image": null,
+   "image": "/assets/weapons/blazing-pepper-crossbow.webp",
    "sources": [
     "src-user-namu"
    ],
@@ -2449,7 +2524,10 @@
     "effet",
     "image",
     "nom officiel à confirmer"
-   ]
+   ],
+   "cookie": "jalapeno-cookie",
+   "cookieConfidence": "sure",
+   "square": true
   },
   {
    "id": "jiririt-lemon-candy-cube",
@@ -2458,7 +2536,7 @@
    "nameFrStatus": "à fournir",
    "category": "arme",
    "effect": null,
-   "image": null,
+   "image": "/assets/weapons/jiririt-lemon-candy-cube.webp",
    "sources": [
     "src-user-namu"
    ],
@@ -2466,7 +2544,10 @@
     "effet",
     "image",
     "nom officiel à confirmer"
-   ]
+   ],
+   "cookie": "lemon-cookie",
+   "cookieConfidence": "sure",
+   "square": true
   },
   {
    "id": "giant-basil-pesto-hammer",
@@ -2475,7 +2556,7 @@
    "nameFrStatus": "à fournir",
    "category": "arme",
    "effect": null,
-   "image": null,
+   "image": "/assets/weapons/giant-basil-pesto-hammer.webp",
    "sources": [
     "src-user-namu"
    ],
@@ -2483,7 +2564,10 @@
     "effet",
     "image",
     "nom officiel à confirmer"
-   ]
+   ],
+   "cookie": "basil-pesto-cookie",
+   "cookieConfidence": "sure",
+   "square": true
   },
   {
    "id": "glowing-snow-wand",
@@ -2492,7 +2576,7 @@
    "nameFrStatus": "à fournir",
    "category": "arme",
    "effect": null,
-   "image": null,
+   "image": "/assets/weapons/glowing-snow-wand.webp",
    "sources": [
     "src-user-namu"
    ],
@@ -2500,7 +2584,10 @@
     "effet",
     "image",
     "nom officiel à confirmer"
-   ]
+   ],
+   "cookie": "sugar-globe-cookie",
+   "cookieConfidence": "to confirm",
+   "square": true
   },
   {
    "id": "fragrant-peach",
@@ -2509,7 +2596,7 @@
    "nameFrStatus": "à fournir",
    "category": "arme",
    "effect": null,
-   "image": null,
+   "image": "/assets/weapons/fragrant-peach.webp",
    "sources": [
     "src-user-namu"
    ],
@@ -2517,7 +2604,10 @@
     "effet",
     "image",
     "nom officiel à confirmer"
-   ]
+   ],
+   "cookie": "peach-cookie",
+   "cookieConfidence": "sure",
+   "square": true
   },
   {
    "id": "cold-ice-snowboard",
@@ -2526,7 +2616,7 @@
    "nameFrStatus": "à fournir",
    "category": "arme",
    "effect": null,
-   "image": null,
+   "image": "/assets/weapons/cold-ice-snowboard.webp",
    "sources": [
     "src-user-namu"
    ],
@@ -2534,7 +2624,10 @@
     "effet",
     "image",
     "nom officiel à confirmer"
-   ]
+   ],
+   "cookie": "ice-mint-cookie",
+   "cookieConfidence": "to confirm",
+   "square": true
   },
   {
    "id": "cool-dry-ice-sword",
@@ -2543,7 +2636,7 @@
    "nameFrStatus": "à fournir",
    "category": "arme",
    "effect": null,
-   "image": null,
+   "image": "/assets/weapons/cool-dry-ice-sword.webp",
    "sources": [
     "src-user-namu"
    ],
@@ -2551,7 +2644,10 @@
     "effet",
     "image",
     "nom officiel à confirmer"
-   ]
+   ],
+   "cookie": "frostrock-cookie",
+   "cookieConfidence": "to confirm",
+   "square": true
   },
   {
    "id": "sweet-honey-dipper",
@@ -2560,7 +2656,7 @@
    "nameFrStatus": "à fournir",
    "category": "arme",
    "effect": null,
-   "image": null,
+   "image": "/assets/weapons/sweet-honey-dipper.webp",
    "sources": [
     "src-user-namu"
    ],
@@ -2568,7 +2664,10 @@
     "effet",
     "image",
     "nom officiel à confirmer"
-   ]
+   ],
+   "cookie": "honeybear-cookie",
+   "cookieConfidence": "sure",
+   "square": true
   },
   {
    "id": "sophisticated-neon-gauntlet",
@@ -2577,7 +2676,7 @@
    "nameFrStatus": "à fournir",
    "category": "arme",
    "effect": null,
-   "image": null,
+   "image": "/assets/weapons/sophisticated-neon-gauntlet.webp",
    "sources": [
     "src-user-namu"
    ],
@@ -2585,7 +2684,10 @@
     "effet",
     "image",
     "nom officiel à confirmer"
-   ]
+   ],
+   "cookie": "neon-danish-cookie",
+   "cookieConfidence": "to confirm",
+   "square": true
   },
   {
    "id": "a-grievous-buds",
@@ -2594,7 +2696,7 @@
    "nameFrStatus": "à fournir",
    "category": "arme",
    "effect": null,
-   "image": null,
+   "image": "/assets/weapons/a-grievous-buds.webp",
    "sources": [
     "src-user-namu"
    ],
@@ -2602,7 +2704,10 @@
     "effet",
     "image",
     "nom officiel à confirmer"
-   ]
+   ],
+   "cookie": "mala-longxia-cookie",
+   "cookieConfidence": "to confirm",
+   "square": true
   },
   {
    "id": "subtle-strawberry-lantern",
@@ -2611,7 +2716,7 @@
    "nameFrStatus": "à fournir",
    "category": "arme",
    "effect": null,
-   "image": null,
+   "image": "/assets/weapons/subtle-strawberry-lantern.webp",
    "sources": [
     "src-user-namu"
    ],
@@ -2619,7 +2724,10 @@
     "effet",
     "image",
     "nom officiel à confirmer"
-   ]
+   ],
+   "cookie": "strawberry-mochi-cookie",
+   "cookieConfidence": "sure",
+   "square": true
   },
   {
    "id": "sonic-dual-blade",
@@ -2628,7 +2736,7 @@
    "nameFrStatus": "à fournir",
    "category": "arme",
    "effect": null,
-   "image": null,
+   "image": "/assets/weapons/sonic-dual-blade.webp",
    "sources": [
     "src-user-namu"
    ],
@@ -2636,7 +2744,10 @@
     "effet",
     "image",
     "nom officiel à confirmer"
-   ]
+   ],
+   "cookie": "sonic-water-cookie",
+   "cookieConfidence": "sure",
+   "square": true
   },
   {
    "id": "sugar-hammer",
@@ -2645,7 +2756,7 @@
    "nameFrStatus": "à fournir",
    "category": "arme",
    "effect": null,
-   "image": null,
+   "image": "/assets/weapons/sugar-hammer.webp",
    "sources": [
     "src-user-namu"
    ],
@@ -2653,7 +2764,10 @@
     "effet",
     "image",
     "nom officiel à confirmer"
-   ]
+   ],
+   "cookie": "sundae-cookie",
+   "cookieConfidence": "to confirm",
+   "square": true
   },
   {
    "id": "mega-roong-mega-loti-phone",
@@ -2662,7 +2776,7 @@
    "nameFrStatus": "à fournir",
    "category": "arme",
    "effect": null,
-   "image": null,
+   "image": "/assets/weapons/mega-roong-mega-loti-phone.webp",
    "sources": [
     "src-user-namu"
    ],
@@ -2670,7 +2784,10 @@
     "effet",
     "image",
     "nom officiel à confirmer"
-   ]
+   ],
+   "cookie": "banana-roti-cookie",
+   "cookieConfidence": "to confirm",
+   "square": true
   },
   {
    "id": "holy-butter-cross",
@@ -2679,7 +2796,7 @@
    "nameFrStatus": "à fournir",
    "category": "arme",
    "effect": null,
-   "image": null,
+   "image": "/assets/weapons/holy-butter-cross.webp",
    "sources": [
     "src-user-namu"
    ],
@@ -2687,7 +2804,10 @@
     "effet",
     "image",
     "nom officiel à confirmer"
-   ]
+   ],
+   "cookie": "buttermilk-cookie",
+   "cookieConfidence": "sure",
+   "square": true
   },
   {
    "id": "bent",
@@ -2696,7 +2816,7 @@
    "nameFrStatus": "à fournir",
    "category": "arme",
    "effect": null,
-   "image": null,
+   "image": "/assets/weapons/bent.webp",
    "sources": [
     "src-user-namu"
    ],
@@ -2704,7 +2824,10 @@
     "effet",
     "image",
     "nom officiel à confirmer"
-   ]
+   ],
+   "cookie": "roasted-bacon-cookie",
+   "cookieConfidence": "to confirm",
+   "square": true
   },
   {
    "id": "the-drop-of-water-is-water-umbrella",
@@ -2713,7 +2836,7 @@
    "nameFrStatus": "à fournir",
    "category": "arme",
    "effect": null,
-   "image": null,
+   "image": "/assets/weapons/the-drop-of-water-is-water-umbrella.webp",
    "sources": [
     "src-user-namu"
    ],
@@ -2721,7 +2844,10 @@
     "effet",
     "image",
     "nom officiel à confirmer"
-   ]
+   ],
+   "cookie": "dew-cookie",
+   "cookieConfidence": "sure",
+   "square": true
   },
   {
    "id": "staff",
@@ -2730,7 +2856,7 @@
    "nameFrStatus": "à fournir",
    "category": "arme",
    "effect": null,
-   "image": null,
+   "image": "/assets/weapons/staff.webp",
    "sources": [
     "src-user-namu"
    ],
@@ -2738,7 +2864,10 @@
     "effet",
     "image",
     "nom officiel à confirmer"
-   ]
+   ],
+   "cookie": "iris-cookie",
+   "cookieConfidence": "to confirm",
+   "square": true
   },
   {
    "id": "gauntlets-imbued-with-the-wind",
@@ -2747,7 +2876,7 @@
    "nameFrStatus": "à fournir",
    "category": "arme",
    "effect": null,
-   "image": null,
+   "image": "/assets/weapons/gauntlets-imbued-with-the-wind.webp",
    "sources": [
     "src-user-namu"
    ],
@@ -2755,7 +2884,10 @@
     "effet",
     "image",
     "nom officiel à confirmer"
-   ]
+   ],
+   "cookie": "wind-asparagus-cookie",
+   "cookieConfidence": "sure",
+   "square": true
   },
   {
    "id": "black-ripe-black-barley-shotgun",
@@ -2764,7 +2896,7 @@
    "nameFrStatus": "à fournir",
    "category": "arme",
    "effect": null,
-   "image": null,
+   "image": "/assets/weapons/black-ripe-black-barley-shotgun.webp",
    "sources": [
     "src-user-namu"
    ],
@@ -2772,7 +2904,10 @@
     "effet",
     "image",
     "nom officiel à confirmer"
-   ]
+   ],
+   "cookie": "black-barley-cookie",
+   "cookieConfidence": "sure",
+   "square": true
   },
   {
    "id": "spotted-oblivion-vacuum-cleaner",
@@ -2781,7 +2916,7 @@
    "nameFrStatus": "à fournir",
    "category": "arme",
    "effect": null,
-   "image": null,
+   "image": "/assets/weapons/spotted-oblivion-vacuum-cleaner.webp",
    "sources": [
     "src-user-namu"
    ],
@@ -2789,7 +2924,10 @@
     "effet",
     "image",
     "nom officiel à confirmer"
-   ]
+   ],
+   "cookie": "stained-nougat-cookie",
+   "cookieConfidence": "to confirm",
+   "square": true
   },
   {
    "id": "sweet-and-bloody-necrocide",
@@ -2798,7 +2936,7 @@
    "nameFrStatus": "à fournir",
    "category": "arme",
    "effect": null,
-   "image": null,
+   "image": "/assets/weapons/sweet-and-bloody-necrocide.webp",
    "sources": [
     "src-user-namu"
    ],
@@ -2806,7 +2944,10 @@
     "effet",
     "image",
     "nom officiel à confirmer"
-   ]
+   ],
+   "cookie": "melanchream-cookie",
+   "cookieConfidence": "sure",
+   "square": true
   },
   {
    "id": "precarious-needle-fly",
@@ -2815,7 +2956,7 @@
    "nameFrStatus": "à fournir",
    "category": "arme",
    "effect": null,
-   "image": null,
+   "image": "/assets/weapons/precarious-needle-fly.webp",
    "sources": [
     "src-user-namu"
    ],
@@ -2823,7 +2964,10 @@
     "effet",
     "image",
     "nom officiel à confirmer"
-   ]
+   ],
+   "cookie": "shallot-cookie",
+   "cookieConfidence": "to confirm",
+   "square": true
   },
   {
    "id": "colorful-berry-shine-sword",
@@ -2832,7 +2976,7 @@
    "nameFrStatus": "à fournir",
    "category": "arme",
    "effect": null,
-   "image": null,
+   "image": "/assets/weapons/colorful-berry-shine-sword.webp",
    "sources": [
     "src-user-namu"
    ],
@@ -2840,7 +2984,10 @@
     "effet",
     "image",
     "nom officiel à confirmer"
-   ]
+   ],
+   "cookie": "marbleberry-cookie",
+   "cookieConfidence": "to confirm",
+   "square": true
   },
   {
    "id": "dazzling-meow-tablet",
@@ -2849,7 +2996,7 @@
    "nameFrStatus": "à fournir",
    "category": "arme",
    "effect": null,
-   "image": null,
+   "image": "/assets/weapons/dazzling-meow-tablet.webp",
    "sources": [
     "src-user-namu"
    ],
@@ -2857,7 +3004,10 @@
     "effet",
     "image",
     "nom officiel à confirmer"
-   ]
+   ],
+   "cookie": "shiningberry-cookie",
+   "cookieConfidence": "to confirm",
+   "square": true
   },
   {
    "id": "blooming-passion-line",
@@ -2866,7 +3016,7 @@
    "nameFrStatus": "à fournir",
    "category": "arme",
    "effect": null,
-   "image": null,
+   "image": "/assets/weapons/blooming-passion-line.webp",
    "sources": [
     "src-user-namu"
    ],
@@ -2874,7 +3024,10 @@
     "effet",
     "image",
     "nom officiel à confirmer"
-   ]
+   ],
+   "cookie": "phoenix-pepper-cookie",
+   "cookieConfidence": "to confirm",
+   "square": true
   },
   {
    "id": "heart-chain-reached-the-peak",
@@ -2883,7 +3036,7 @@
    "nameFrStatus": "à fournir",
    "category": "arme",
    "effect": null,
-   "image": null,
+   "image": "/assets/weapons/heart-chain-reached-the-peak.webp",
    "sources": [
     "src-user-namu"
    ],
@@ -2891,7 +3044,10 @@
     "effet",
     "image",
     "nom officiel à confirmer"
-   ]
+   ],
+   "cookie": "greenbell-cookie",
+   "cookieConfidence": "to confirm",
+   "square": true
   },
   {
    "id": "bubbly-cherry-carbonated-double-sword",
@@ -2900,7 +3056,7 @@
    "nameFrStatus": "à fournir",
    "category": "arme",
    "effect": null,
-   "image": null,
+   "image": "/assets/weapons/bubbly-cherry-carbonated-double-sword.webp",
    "sources": [
     "src-user-namu"
    ],
@@ -2908,7 +3064,10 @@
     "effet",
     "image",
     "nom officiel à confirmer"
-   ]
+   ],
+   "cookie": "cherry-cola-cookie",
+   "cookieConfidence": "sure",
+   "square": true
   },
   {
    "id": "elegant-book-of-royal-crimea",
@@ -2917,7 +3076,7 @@
    "nameFrStatus": "à fournir",
    "category": "arme",
    "effect": null,
-   "image": null,
+   "image": "/assets/weapons/elegant-book-of-royal-crimea.webp",
    "sources": [
     "src-user-namu"
    ],
@@ -2925,7 +3084,10 @@
     "effet",
     "image",
     "nom officiel à confirmer"
-   ]
+   ],
+   "cookie": "blue-mallow-cookie",
+   "cookieConfidence": "sure",
+   "square": true
   },
   {
    "id": "a-dream-wand-that-opens-illusions",
@@ -2934,7 +3096,7 @@
    "nameFrStatus": "à fournir",
    "category": "arme",
    "effect": null,
-   "image": null,
+   "image": "/assets/weapons/a-dream-wand-that-opens-illusions.webp",
    "sources": [
     "src-user-namu"
    ],
@@ -2942,7 +3104,10 @@
     "effet",
     "image",
     "nom officiel à confirmer"
-   ]
+   ],
+   "cookie": "moonlight-cookie",
+   "cookieConfidence": "to confirm",
+   "square": true
   },
   {
    "id": "flowing-milky-way-vuvuzela",
@@ -2951,7 +3116,7 @@
    "nameFrStatus": "à fournir",
    "category": "arme",
    "effect": null,
-   "image": null,
+   "image": "/assets/weapons/flowing-milky-way-vuvuzela.webp",
    "sources": [
     "src-user-namu"
    ],
@@ -2959,7 +3124,10 @@
     "effet",
     "image",
     "nom officiel à confirmer"
-   ]
+   ],
+   "cookie": "milky-way-cookie",
+   "cookieConfidence": "sure",
+   "square": true
   },
   {
    "id": "orbiting-starlight",
@@ -2968,7 +3136,7 @@
    "nameFrStatus": "à fournir",
    "category": "arme",
    "effect": null,
-   "image": null,
+   "image": "/assets/weapons/orbiting-starlight.webp",
    "sources": [
     "src-user-namu"
    ],
@@ -2976,7 +3144,10 @@
     "effet",
     "image",
     "nom officiel à confirmer"
-   ]
+   ],
+   "cookie": "stardust-cookie",
+   "cookieConfidence": "sure",
+   "square": true
   },
   {
    "id": "exhilarating-fruit-gunblade",
@@ -2985,7 +3156,7 @@
    "nameFrStatus": "à fournir",
    "category": "arme",
    "effect": null,
-   "image": null,
+   "image": "/assets/weapons/exhilarating-fruit-gunblade.webp",
    "sources": [
     "src-user-namu"
    ],
@@ -2993,7 +3164,10 @@
     "effet",
     "image",
     "nom officiel à confirmer"
-   ]
+   ],
+   "cookie": "jackfruit-cookie",
+   "cookieConfidence": "sure",
+   "square": true
   },
   {
    "id": "meticulous-miscarriage",
@@ -3002,7 +3176,7 @@
    "nameFrStatus": "à fournir",
    "category": "arme",
    "effect": null,
-   "image": null,
+   "image": "/assets/weapons/meticulous-miscarriage.webp",
    "sources": [
     "src-user-namu"
    ],
@@ -3010,7 +3184,10 @@
     "effet",
     "image",
     "nom officiel à confirmer"
-   ]
+   ],
+   "cookie": "sancho-cookie",
+   "cookieConfidence": "sure",
+   "square": true
   },
   {
    "id": "ruthless-oversyrup-dose",
@@ -3019,7 +3196,7 @@
    "nameFrStatus": "à fournir",
    "category": "arme",
    "effect": null,
-   "image": null,
+   "image": "/assets/weapons/ruthless-oversyrup-dose.webp",
    "sources": [
     "src-user-namu"
    ],
@@ -3027,7 +3204,10 @@
     "effet",
     "image",
     "nom officiel à confirmer"
-   ]
+   ],
+   "cookie": "mad-syrup-cookie",
+   "cookieConfidence": "sure",
+   "square": true
   },
   {
    "id": "sticky-vinegar-armor",
@@ -3036,7 +3216,7 @@
    "nameFrStatus": "à fournir",
    "category": "arme",
    "effect": null,
-   "image": null,
+   "image": "/assets/weapons/sticky-vinegar-armor.webp",
    "sources": [
     "src-user-namu"
    ],
@@ -3044,7 +3224,10 @@
     "effet",
     "image",
     "nom officiel à confirmer"
-   ]
+   ],
+   "cookie": "vinaigrette-cookie",
+   "cookieConfidence": "sure",
+   "square": true
   },
   {
    "id": "sweet-and-bittersweet-diva-mike",
@@ -3053,7 +3236,7 @@
    "nameFrStatus": "à fournir",
    "category": "arme",
    "effect": null,
-   "image": null,
+   "image": "/assets/weapons/sweet-and-bittersweet-diva-mike.webp",
    "sources": [
     "src-user-namu"
    ],
@@ -3061,7 +3244,10 @@
     "effet",
     "image",
     "nom officiel à confirmer"
-   ]
+   ],
+   "cookie": "opera-cake-cookie",
+   "cookieConfidence": "sure",
+   "square": true
   }
  ],
  "seasonites": [
@@ -3445,7 +3631,7 @@
    "color": "rouge",
    "symbol": "A8",
    "rarity": "super épique",
-   "image": "/assets/seasonites/sea-10.png",
+   "image": "/assets/seasonites/sea-10.webp",
    "square": true,
    "cookies": [],
    "note": "Icône fournie par l'éditeur (capture : tuile assombrie en jeu, éclaircie ici).",

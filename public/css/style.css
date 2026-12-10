@@ -124,12 +124,32 @@ html:has(body[class^=th-]){background:var(--bg1)}
 .sea-group{margin-top:22px}.sea-group[hidden]{display:none}
 
 /* Couleur d'ambiance par page */
-html[data-page=personnages]{--night:#2e1420;--night2:#4a1f33;--dusk:#9a3f66;--card:#4a1d30;--line:#83385a;--mute:#d8a3bb;--glow:#f0508a55;--deep:#1c0a12;--top:#1e0a13ee}
+html[data-page=cookies]{--night:#2e1420;--night2:#4a1f33;--dusk:#9a3f66;--card:#4a1d30;--line:#83385a;--mute:#d8a3bb;--glow:#f0508a55;--deep:#1c0a12;--top:#1e0a13ee}
 html[data-page=artefacts]{--night:#16281a;--night2:#24402a;--dusk:#5c9a5e;--card:#22402a;--line:#4a7a4e;--mute:#a9d2a8;--glow:#6fcf6b44;--deep:#0c180e;--top:#0d1a0fee}
 html[data-page=seasonites]{--night:#0f2a2d;--night2:#17444a;--dusk:#2f9aa3;--card:#15414a;--line:#2e7a82;--mute:#9fd4d6;--glow:#3fd2d355;--deep:#08181a;--top:#08191bee}
+html[data-page=armes]{--night:#2c1c10;--night2:#4b3018;--dusk:#c9812a;--card:#4a2f19;--line:#9a6428;--mute:#e8c08e;--glow:#ffa83a55;--deep:#1a0f07;--top:#1c1008ee}
+html[data-page=sets]{--night:#1f2133;--night2:#33375a;--dusk:#7d84d1;--card:#2f3355;--line:#5c639e;--mute:#bcc2ee;--glow:#8a92ff44;--deep:#10111d;--top:#11121eee}
 html[data-page=modes]{--night:#33190a;--night2:#52290f;--dusk:#c9712a;--card:#52290f;--line:#a0561f;--mute:#e3b48a;--glow:#ff8a2a55;--deep:#1e0e05;--top:#210f05ee}
 html[data-page=team-builder]{--night:#2a1636;--night2:#43224f;--dusk:#9a5bb5;--card:#41214e;--line:#7d4691;--mute:#cfa6de;--glow:#c25cf055;--deep:#170a1e;--top:#190b20ee}
-html[data-page=guildes]{--night:#2f2610;--night2:#4a3b14;--dusk:#b8922c;--card:#4a3b14;--line:#9a7a22;--mute:#e6d08a;--glow:#ffd84a44;--deep:#1b1507;--top:#1c1608ee}
+html[data-page=credits]{--night:#2f2610;--night2:#4a3b14;--dusk:#b8922c;--card:#4a3b14;--line:#9a7a22;--mute:#e6d08a;--glow:#ffd84a44;--deep:#1b1507;--top:#1c1608ee}
 html[data-page=nouveautes]{--night:#35191a;--night2:#54272a;--dusk:#cc5f5a;--card:#54272a;--line:#a14f4f;--mute:#e6a9a6;--glow:#ff6f6a44;--deep:#1f0d0d;--top:#210e0eee}
-html[data-page=personnages] .top,html[data-page] .top{transition:background .3s}
+html[data-page=cookies] .top,html[data-page] .top{transition:background .3s}
 html[data-page=seasonites] .tag.site{color:#f3e0ff}
+
+/* ---- logo, accueil, cartes d'objets ---- */
+.brand-logo{width:40px;height:40px;flex:none;filter:drop-shadow(0 2px 4px #0008)}
+.g3{grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}
+.tile{text-decoration:none;color:inherit;transition:transform .15s,border-color .15s}.tile:hover{transform:translateY(-3px);border-color:var(--gold)}
+.chip-rar.rar-common[aria-pressed=true]{background:#9aa3ad;color:#1b1f24}.chip-rar.rar-rare[aria-pressed=true]{background:#4aa3ff;color:#06182b}.chip-rar.rar-epic[aria-pressed=true]{background:#b66bff;color:#1e0840}.chip-rar.rar-legend[aria-pressed=true]{background:linear-gradient(#ffe38a,#e8a712);color:#3a2300}
+.item-card .art-img{width:100%;max-width:150px;height:120px;object-fit:contain;margin:0 auto 6px;display:block}
+.item-card .wcookie{display:flex;align-items:center;justify-content:center;gap:6px;margin-top:6px}.item-card .wcookie .portrait{width:30px;height:30px;margin:0}
+.art-big{display:block;max-width:min(300px,80%);height:auto;margin:10px 0;border-radius:14px}
+/* ---- Seasonites : boutons ---- */
+.sea-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(78px,1fr));gap:8px;margin-top:14px}
+.sea-btn{display:flex;flex-direction:column;align-items:center;gap:2px;padding:8px 4px;border-radius:14px;border:1px solid var(--line);background:var(--card);color:var(--cream);cursor:pointer;font:inherit;font-size:.72rem;min-height:44px;transition:transform .12s,border-color .12s,box-shadow .12s}
+.sea-btn[hidden]{display:none}.sea-btn img{width:56px;height:56px;object-fit:contain}.sea-btn:hover{transform:translateY(-2px);border-color:var(--gold)}
+.sea-btn[aria-pressed=true]{border-color:var(--gold);box-shadow:0 0 0 2px var(--gold),0 0 18px var(--glow);background:color-mix(in srgb,var(--card) 70%,var(--gold) 30%)}
+.sea-detail{margin-top:14px;scroll-margin-top:90px}.sea-panel{display:grid;grid-template-columns:96px 1fr;gap:16px;align-items:start}.sea-panel h2{margin:0 0 6px}.sea-panel h3{margin:14px 0 6px;font-size:1.05rem}
+@media(max-width:560px){.sea-panel{grid-template-columns:1fr}.sea-panel>img{width:72px;height:72px}}
+.member.best{border-color:var(--gold)}
+.team .member{text-decoration:none;color:inherit}.bestmark{color:var(--gold)}

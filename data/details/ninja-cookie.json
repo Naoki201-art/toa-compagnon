@@ -12,42 +12,37 @@
  "skills": null,
  "skillLevels": null,
  "skillPlan": {
-  "firstTarget": "Niveau 9 : choix alternatif marqué d'un pouce levé sur la fiche.",
-  "investMore": "Niveau 12 : marqué « Best » sur la fiche. Le gain chiffré n'est pas indiqué.",
-  "kind": "recommandation"
+  "kind": "recommandation",
+  "levels": [
+   {
+    "level": 9,
+    "best": false
+   },
+   {
+    "level": 12,
+    "best": true
+   }
+  ]
  },
  "promotions": [
   {
-   "star": 2,
-   "text": "Effet non lisible sur la fiche (icône : silhouette qui court)."
+   "star": 2
   },
   {
-   "star": 3,
-   "text": "Effet non lisible sur la fiche (icône : silhouette + flèches)."
+   "star": 3
   },
   {
-   "star": 4,
-   "text": "Effet non lisible sur la fiche (icône : shuriken + flèche)."
+   "star": 4
   },
   {
    "star": 5,
-   "text": "Effet non lisible sur la fiche (icône : cible).",
-   "rating": "meilleur"
+   "best": true
   }
  ],
  "affection": {
-  "current": null,
-  "favorites": [
-   "objet 1 (icône : roche sombre) — nom à fournir",
-   "objet 2 (icône : cristal de glace) — nom à fournir",
-   "objet 3 (icône : sucette rose) — nom à fournir"
-  ],
-  "likes": [],
-  "dislikes": [
-   "objet (icône : écharpe blanche à motifs verts) — nom à fournir"
-  ],
+  "title": null,
   "bonuses": [],
-  "title": null
+  "images": true
  },
  "sesamites": {
   "kind": "recommandation",
@@ -59,8 +54,6 @@
   "preferred": [
    {
     "name": "Rose",
-    "why": "Marquée « BEST » sur la fiche ; symbole Σ.",
-    "stats": null,
     "ids": [
      "sea-41"
     ]
@@ -69,26 +62,23 @@
   "alternatives": [
    {
     "name": "Jaune",
-    "why": "Listée sur la fiche sans précision (symbole Ψ : à confirmer).",
     "ids": [
      "sea-24"
     ]
    },
    {
     "name": "Rouge",
-    "why": "Listée sur la fiche sans précision (symbole 9 : à confirmer).",
     "ids": [
      "sea-7"
     ]
    }
-  ],
-  "note": "Symboles affichés : Σ, Ψ et 9."
+  ]
  },
  "builds": [
   {
    "name": "Build",
-   "setLabel": "Set chapeau de sorcier étoilé (nom à fournir)",
-   "weaponLabel": "Shuriken (nom à fournir)",
+   "setLabel": "Set chapeau de sorcier étoilé",
+   "weaponLabel": "Shuriken",
    "seasonite": "Rose",
    "seasoniteId": "sea-41",
    "stats": [
@@ -108,37 +98,26 @@
    "id": "training-path"
   }
  ],
- "buildNote": "Les stats viennent des builds de la fiche (le chiffre est le nombre de lignes de sous-stats visées). Noms d'armes et de sets non lisibles : décrits par leur icône, à fournir. Pierres rattachées au catalogue d'après leur symbole : à confirmer.",
  "teams": [
   {
    "mode": null,
-   "label": "Équipe de la fiche",
+   "label": "Équipe type",
    "members": [
     "roasted-bacon-cookie",
     "ninja-cookie",
     "greenbell-cookie"
    ],
-   "role": "Composition de la fiche : le Cookie présenté tient son propre slot, les autres sont les choix « BEST ».",
-   "synergies": [
-    "Synergies non précisées sur la fiche."
-   ],
    "substitutes": [
     {
      "replace": "roasted-bacon-cookie",
-     "with": "rye-cookie",
-     "why": "Alternative listée sur la fiche (slot Fighter)"
+     "with": "rye-cookie"
     },
     {
      "replace": "roasted-bacon-cookie",
-     "with": "basil-pesto-cookie",
-     "why": "Alternative listée sur la fiche (slot Fighter)"
+     "with": "basil-pesto-cookie"
     }
    ],
-   "why": "Équipe identifiée par comparaison d’icônes : à confirmer.",
-   "kind": "recommandation",
-   "sources": [
-    "src-user-sheets-1"
-   ]
+   "kind": "recommandation"
   }
  ],
  "theme": {

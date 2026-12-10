@@ -3,7 +3,7 @@
  "updated": "2026-12-08",
  "overview": {
   "quote": "« It's time to spice this party up! »",
-  "usage": "Fighter Feu (icônes de la fiche) : builds PV, buffs et boucliers.",
+  "usage": "Fighter Feu : builds PV, buffs et boucliers.",
   "usageKind": "recommandation",
   "strengths": [],
   "limits": []
@@ -12,42 +12,37 @@
  "skills": null,
  "skillLevels": null,
  "skillPlan": {
-  "firstTarget": "Niveau 10 : choix alternatif marqué d'un pouce levé sur la fiche.",
-  "investMore": "Niveau 12 : marqué « Best » sur la fiche. Le gain chiffré n'est pas indiqué.",
-  "kind": "recommandation"
+  "kind": "recommandation",
+  "levels": [
+   {
+    "level": 10,
+    "best": false
+   },
+   {
+    "level": 12,
+    "best": true
+   }
+  ]
  },
  "promotions": [
   {
-   "star": 2,
-   "text": "Effet non lisible sur la fiche (icône : bouclier + flèche)."
+   "star": 2
   },
   {
-   "star": 3,
-   "text": "Effet non lisible sur la fiche (icône : silhouette + flèche)."
+   "star": 3
   },
   {
-   "star": 4,
-   "text": "Effet non lisible sur la fiche (icône : flamme)."
+   "star": 4
   },
   {
    "star": 5,
-   "text": "Effet non lisible sur la fiche (icône : lames rouges).",
-   "rating": "meilleur"
+   "best": true
   }
  ],
  "affection": {
-  "current": null,
-  "favorites": [
-   "objet 1 (icône : barre de chocolat) — nom à fournir",
-   "objet 2 (icône : brioche à la cannelle) — nom à fournir",
-   "objet 3 (icône : biscuit en forme de singe) — nom à fournir"
-  ],
-  "likes": [],
-  "dislikes": [
-   "objet (icône : cristal de glace) — nom à fournir"
-  ],
+  "title": null,
   "bonuses": [],
-  "title": null
+  "images": true
  },
  "sesamites": {
   "kind": "recommandation",
@@ -58,8 +53,6 @@
   "preferred": [
    {
     "name": "Verte",
-    "why": "Marquée « BEST » sur la fiche ; utilisée dans le build TBD (symbole non identifié : à confirmer).",
-    "stats": null,
     "ids": [
      "sea-45"
     ]
@@ -68,19 +61,17 @@
   "alternatives": [
    {
     "name": "Turquoise",
-    "why": "Utilisée dans le build Forgotten (symbole ▽).",
     "ids": [
      "sea-59"
     ]
    }
-  ],
-  "note": "Symboles affichés : un glyphe « 2 », ▽ et « a »."
+  ]
  },
  "builds": [
   {
    "name": "Build TBD",
-   "setLabel": "Set givré à capuche cornue (nom à fournir)",
-   "weaponLabel": "Pierre rouge dorée (nom à fournir)",
+   "setLabel": "Set givré à capuche cornue",
+   "weaponLabel": "Pierre rouge dorée",
    "seasonite": "Verte",
    "seasoniteId": "sea-45",
    "stats": [
@@ -91,8 +82,8 @@
   },
   {
    "name": "Build Forgotten",
-   "setLabel": "Set couronne dorée (nom à fournir)",
-   "weaponLabel": "Pierre rouge dorée (nom à fournir)",
+   "setLabel": "Set couronne dorée",
+   "weaponLabel": "Pierre rouge dorée",
    "seasonite": "Turquoise",
    "seasoniteId": "sea-59",
    "stats": [
@@ -111,25 +102,16 @@
    "id": "spicy-mania"
   }
  ],
- "buildNote": "Les stats viennent des builds de la fiche (le chiffre est le nombre de lignes de sous-stats visées). Noms d'armes et de sets non lisibles : décrits par leur icône, à fournir. Pierres rattachées au catalogue d'après leur symbole : à confirmer.",
  "teams": [
   {
    "mode": null,
-   "label": "Équipe de la fiche",
+   "label": "Équipe type",
    "members": [
     "mala-longxia-cookie",
     "crushed-pepper-cookie"
    ],
-   "role": "Composition de la fiche : le Cookie présenté tient son propre slot, les autres sont les choix « BEST ».",
-   "synergies": [
-    "Synergies non précisées sur la fiche."
-   ],
    "substitutes": [],
-   "why": "Équipe identifiée par comparaison d’icônes : à confirmer. Sur la fiche, Crushed Pepper occupe le slot Support alors que ses icônes d’en-tête indiquent un Fighter (marteau) : rôle à vérifier. La phrase est identique à celle de Mala Sauce (erreur possible de la fiche). Le Fighter « BEST » n’est pas identifié ; le Tagger « BEST » est probablement Mala Longxia (même élément) : à confirmer. Autres Cookies listés pour un slot sans « BEST » identifié : jalapeno-cookie, chili-pepper-cookie, strawberry-mochi-cookie, cherry-cookie, mala-sauce-cookie.",
-   "kind": "recommandation",
-   "sources": [
-    "src-user-sheets-2"
-   ]
+   "kind": "recommandation"
   }
  ],
  "theme": {

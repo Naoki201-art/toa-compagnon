@@ -3,7 +3,7 @@
  "updated": "2026-12-06",
  "overview": {
   "quote": "« Let's show them how it's done! »",
-  "usage": "Fighter Terre (Smash) : Cookie de dégâts. Les builds de la fiche misent sur l'attaque Terre, le taux et les dégâts critiques.",
+  "usage": "Fighter Terre (Smash) : Cookie de dégâts. Les builds misent sur l'attaque Terre, le taux et les dégâts critiques.",
   "usageKind": "recommandation",
   "strengths": [],
   "limits": []
@@ -12,43 +12,23 @@
  "skills": null,
  "skillLevels": null,
  "skillPlan": {
-  "firstTarget": "Niveau 9 : choix alternatif marqué d'un pouce levé sur la fiche.",
-  "investMore": "Niveau 12 : marqué « Best » sur la fiche. Le gain chiffré n'est pas indiqué.",
-  "kind": "recommandation"
+  "kind": "recommandation",
+  "levels": [
+   {
+    "level": 9,
+    "best": false
+   },
+   {
+    "level": 12,
+    "best": true
+   }
+  ]
  },
- "promotions": [
-  {
-   "star": 2,
-   "text": "Effet non lisible sur la fiche.",
-   "rating": "bon choix"
-  },
-  {
-   "star": 3,
-   "text": "Effet non lisible sur la fiche."
-  },
-  {
-   "star": 4,
-   "text": "Effet non lisible sur la fiche."
-  },
-  {
-   "star": 5,
-   "text": "Effet non lisible sur la fiche.",
-   "rating": "meilleur"
-  }
- ],
+ "promotions": [],
  "affection": {
-  "current": null,
-  "favorites": [
-   "objet 1 (icône : gâteau brun) — nom à fournir",
-   "objet 2 (icône : broche à gemme verte) — nom à fournir",
-   "objet 3 (icône : ruban rouge) — nom à fournir"
-  ],
-  "likes": [],
-  "dislikes": [
-   "objet (icône : sucette en spirale rose) — nom à fournir"
-  ],
+  "title": null,
   "bonuses": [],
-  "title": null
+  "images": false
  },
  "sesamites": {
   "kind": "recommandation",
@@ -60,8 +40,6 @@
   "preferred": [
    {
     "name": "Rouge",
-    "why": "Marquée « Best » sur la fiche ; utilisée dans le build TBD (symbole A10).",
-    "stats": null,
     "ids": [
      "sea-12"
     ]
@@ -70,17 +48,14 @@
   "alternatives": [
    {
     "name": "Bleue",
-    "why": "Utilisée dans le build Forgotten (symbole A6).",
     "ids": [
      "sea-18"
     ]
    },
    {
-    "name": "Jaune",
-    "why": "Listée sur la fiche sans précision."
+    "name": "Jaune"
    }
-  ],
-  "note": "Trois symboles sont affichés sous les Sésamites sur la fiche : A10, A7 et A6 (voir le catalogue des Seasonites pour leurs effets)."
+  ]
  },
  "builds": [
   {
@@ -95,7 +70,9 @@
     "1 dégâts critiques"
    ],
    "kind": "recommandation",
-   "seasoniteId": "sea-12"
+   "seasoniteId": "sea-12",
+   "setLabel": null,
+   "weaponLabel": null
   },
   {
    "name": "Build Forgotten",
@@ -108,38 +85,32 @@
     "3 dégâts critiques"
    ],
    "kind": "recommandation",
-   "seasoniteId": "sea-18"
+   "seasoniteId": "sea-18",
+   "setLabel": null,
+   "weaponLabel": null
   }
  ],
- "buildNote": "« TBD » désigne le Time Management Bureau Uniform Set (précision de l'éditeur). L'arme est identifiée comme Brave Candy Cane d'après son icône : à confirmer. Les deux artefacts de la fiche sont identifiés par leur illustration dans la liste des artefacts ; le premier est marqué « Best ».",
  "teams": [
   {
    "mode": null,
-   "label": "Équipe de la fiche",
+   "label": "Équipe type",
    "members": [
     "gingerbrave",
     "stained-nougat-cookie",
     "honeybear-cookie"
    ],
    "role": "Fighter, DPS principal de l'équipe.",
-   "synergies": [
-    "Les trois Cookies sont de l'élément Terre (données du site). Autres synergies non précisées sur la fiche."
-   ],
    "substitutes": [
     {
      "replace": "stained-nougat-cookie",
-     "with": "candy-drop-cookie",
-     "why": "Tagger alternatif listé sur la fiche"
+     "with": "candy-drop-cookie"
     },
     {
      "replace": "stained-nougat-cookie",
-     "with": "twisted-donut-cookie",
-     "why": "Tagger alternatif listé sur la fiche"
+     "with": "twisted-donut-cookie"
     }
    ],
-   "why": "Sur la fiche, le deuxième Tagger (Stained Nougat) est marqué « Best » ; Honeybear est le Support.",
-   "kind": "recommandation",
-   "reference": "Fiche Gingerbrave de l'éditeur — mode et date non précisés"
+   "kind": "recommandation"
   }
  ],
  "equipment": {

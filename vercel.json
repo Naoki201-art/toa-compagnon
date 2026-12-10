@@ -1,0 +1,12 @@
+{
+  "framework": null,
+  "buildCommand": "node scripts/build-data.js",
+  "outputDirectory": "public",
+  "cleanUrls": false,
+  "rewrites": [
+    { "source": "/((?!assets/|css/|js/|i18n/|data\\.json|favicon).*)", "destination": "/index.html" }
+  ],
+  "headers": [
+    { "source": "/assets/(.*)", "headers": [{ "key": "Cache-Control", "value": "public, max-age=86400" }] }
+  ]
+}

@@ -12,43 +12,37 @@
  "skills": null,
  "skillLevels": null,
  "skillPlan": {
-  "firstTarget": "Niveau 10 : choix alternatif marqué d'un pouce levé sur la fiche.",
-  "investMore": "Niveau 12 : marqué « Best » sur la fiche. Le gain chiffré n'est pas indiqué.",
-  "kind": "recommandation"
+  "kind": "recommandation",
+  "levels": [
+   {
+    "level": 10,
+    "best": false
+   },
+   {
+    "level": 12,
+    "best": true
+   }
+  ]
  },
  "promotions": [
   {
-   "star": 2,
-   "text": "Effet non lisible sur la fiche (icône : chat).",
-   "rating": "bon choix"
+   "star": 2
   },
   {
-   "star": 3,
-   "text": "Effet non lisible sur la fiche (icône non décrite)."
+   "star": 3
   },
   {
    "star": 4,
-   "text": "Effet non lisible sur la fiche (icône : lunettes).",
-   "rating": "meilleur"
+   "best": true
   },
   {
-   "star": 5,
-   "text": "Effet non lisible sur la fiche (icône : silhouette + flèche)."
+   "star": 5
   }
  ],
  "affection": {
-  "current": null,
-  "favorites": [
-   "objet 1 (icône : parfum vert) — nom à fournir",
-   "objet 2 (icône : gemme turquoise) — nom à fournir",
-   "objet 3 (icône : sucette) — nom à fournir"
-  ],
-  "likes": [],
-  "dislikes": [
-   "objet (icône : parchemin) — nom à fournir"
-  ],
+  "title": null,
   "bonuses": [],
-  "title": null
+  "images": true
  },
  "sesamites": {
   "kind": "recommandation",
@@ -59,25 +53,21 @@
   "preferred": [
    {
     "name": "Verte",
-    "why": "Marquée « BEST » sur la fiche ; symbole carré (rattachement à confirmer).",
-    "stats": null,
     "ids": []
    }
   ],
   "alternatives": [
    {
     "name": "Turquoise",
-    "why": "Listée sur la fiche sans précision.",
     "ids": []
    }
-  ],
-  "note": "Symboles affichés : carré, Ψ et 2."
+  ]
  },
  "builds": [
   {
    "name": "Build",
-   "setLabel": "Set chapeau haut-de-forme violet (nom à fournir)",
-   "weaponLabel": "Téléphone-chat (nom à fournir)",
+   "setLabel": "Set chapeau haut-de-forme violet",
+   "weaponLabel": "Téléphone-chat",
    "seasonite": "Verte",
    "seasoniteId": null,
    "stats": [
@@ -89,31 +79,21 @@
   }
  ],
  "artifacts": [],
- "buildNote": "Les stats viennent des builds de la fiche (le chiffre est le nombre de lignes de sous-stats visées). Noms d'armes et de sets non lisibles : décrits par leur icône, à fournir. Pierres rattachées au catalogue d'après leur symbole : à confirmer.",
  "teams": [
   {
    "mode": null,
-   "label": "Équipe de la fiche",
+   "label": "Équipe type",
    "members": [
     "shiningberry-cookie",
     "neon-danish-cookie"
    ],
-   "role": "Composition de la fiche : le Cookie présenté tient son propre slot, les autres sont les choix « BEST ».",
-   "synergies": [
-    "Synergies non précisées sur la fiche."
-   ],
    "substitutes": [
     {
      "replace": "shiningberry-cookie",
-     "with": "buttermilk-cookie",
-     "why": "Alternative listée sur la fiche (slot Fighter)"
+     "with": "buttermilk-cookie"
     }
    ],
-   "why": "Équipe identifiée par comparaison d’icônes : à confirmer. Le Fighter « BEST » (Shiningberry) est un rapprochement probable ; le Tagger « BEST » n’est pas identifié. L’artefact « BEST » n’a pas pu être identifié dans le catalogue (visuel propre au Cookie) : à fournir. Autres Cookies listés pour un slot sans « BEST » identifié : wizard-cookie.",
-   "kind": "recommandation",
-   "sources": [
-    "src-user-sheets-5-6"
-   ]
+   "kind": "recommandation"
   }
  ],
  "theme": {

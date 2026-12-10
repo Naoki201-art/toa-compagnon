@@ -92,7 +92,7 @@ html{scroll-behavior:auto}
 .reclvl .big{font:700 2.2rem Georgia,serif;color:var(--acc);min-width:2.2ch;text-align:center}.reclvl.none{border-style:dashed;border-color:var(--bad)}.reclvl.none .big{color:var(--bad)}
 .lvl td,.lvl th{padding:5px 8px}
 .promos{list-style:none;padding:0!important;display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:8px}
-.promos li{display:flex;gap:10px;align-items:center;flex-wrap:wrap;background:#0003;border:1px solid var(--edge);border-radius:12px;padding:8px 12px}.promos .stars{font-weight:700;color:var(--acc)}
+.promos li{display:flex;gap:10px;align-items:center;flex-wrap:wrap;background:#0003;border:1px solid var(--edge);border-radius:12px;padding:8px 12px}.promos .pstars{font-weight:700;color:var(--acc)}
 
 /* ---- Accordéons ---- */
 .more{margin:12px 0;border:1px solid var(--edge);border-radius:14px;background:#0002}
@@ -209,3 +209,29 @@ html{scroll-behavior:auto}
 @media(prefers-reduced-motion:reduce){.lg .hero2::before,.lg-phoenix-pepper .hero2::after{animation:none}}
 .hero2>.lg-orn{position:absolute;inset:0;z-index:3;pointer-events:none}
 .hero2>.lg-ribbon{position:absolute}
+
+/* ---- Promotions : image seule + rang + meilleure ---- */
+.promos{list-style:none;padding:0!important;display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:12px;max-width:620px}
+.promos li.promo{display:flex;flex-direction:column;align-items:center;gap:6px;padding:12px 8px 10px;background:#0003;border:1px solid var(--edge);border-radius:16px}
+.promos li.is-best{border-color:var(--acc);box-shadow:0 0 0 1px var(--acc),0 0 22px var(--glow)}
+.pimg{position:relative;display:block;width:112px;height:112px}.pimg img{width:100%;height:100%;object-fit:contain;display:block}
+.promos .pstars{font-weight:700;color:#ffd24a;letter-spacing:1px;font-size:1rem;text-shadow:0 1px 3px #0009}
+.bestlogo{position:absolute;top:-6px;right:-6px;width:34px;height:34px;display:grid;place-items:center;border-radius:50%;background:radial-gradient(circle at 35% 30%,#fff1a8,#f1b21c 60%,#b8780a);color:#7a4a00;border:2px solid #fff6d0;box-shadow:0 2px 8px #0009}
+.bestlogo svg{width:20px;height:20px}.bestlogo.sm{position:static;display:inline-grid;width:22px;height:22px;margin-left:4px;vertical-align:middle}.bestlogo.sm svg{width:13px;height:13px}
+.plan{display:flex;flex-wrap:wrap;align-items:center;gap:10px;padding:10px 14px;border-radius:14px;margin-bottom:12px}
+.planlv{display:flex;gap:8px;flex-wrap:wrap}.planchip{display:inline-flex;align-items:center;min-width:40px;justify-content:center;padding:4px 12px;border-radius:999px;border:1px solid var(--edge);background:var(--tint);font-size:1.05rem}.planchip.best{border-color:var(--acc);box-shadow:0 0 12px var(--glow)}
+/* ---- Niveaux de compétence 1–12 ---- */
+.lvls{margin-top:16px}.lvlbtns{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:6px;max-width:640px}
+.lvlbtn{min-height:44px;border-radius:12px;border:1px solid var(--edge);background:var(--tint);color:inherit;font:inherit;font-weight:700;cursor:pointer}
+.lvlbtn:hover{border-color:var(--acc)}.lvlbtn[aria-pressed=true]{background:var(--acc);color:#1b1208;border-color:var(--acc);box-shadow:0 0 14px var(--glow)}
+@media(max-width:560px){.lvlbtns{grid-template-columns:repeat(6,minmax(0,1fr))}}
+.lvlcmp{margin-top:10px;display:grid;gap:8px}.lvlcmp:empty{display:none}
+.cmprow{display:flex;flex-wrap:wrap;align-items:center;gap:10px;padding:10px 12px;border-radius:12px;background:#0003;border:1px solid var(--edge)}
+.cmplabel{flex:1 1 100%;font-weight:700;color:var(--acc)}
+.cmpprev,.cmpnext{display:flex;flex-direction:column;align-items:center;min-width:64px}.cmpprev small,.cmpnext small{font-size:.7rem;color:var(--mute)}.cmpprev b{opacity:.75}.cmpnext b{font-size:1.15rem}
+.cmparrow{color:var(--acc);font-size:1.3rem}
+.cmpdelta{padding:3px 10px;border-radius:999px;font-weight:700;font-size:.9rem}.cmpdelta.up{background:#2f9d5a33;color:#7ff0a8;border:1px solid #2f9d5a}.cmpdelta.down{background:#c2384a33;color:#ffb0ba;border:1px solid #c2384a}
+/* ---- Goûts : images ---- */
+.tastes{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;margin-bottom:14px}.taste{border-radius:14px;padding:10px 14px;background:#0003;border:1px solid var(--edge)}
+.tlabel{display:block;font-weight:700;margin-bottom:6px}.taste.fav .tlabel{color:#ff8fc2}.taste.dis .tlabel{color:#ff8a7a}.taste.fav{border-color:#ff8fc2aa}.taste.dis{border-color:#ff6a55aa}
+.titems{display:flex;gap:10px;align-items:center;flex-wrap:wrap}.titems img{height:64px;width:auto;max-width:84px;object-fit:contain;filter:drop-shadow(0 2px 4px #0008)}.titems img.big{height:84px;max-width:110px}

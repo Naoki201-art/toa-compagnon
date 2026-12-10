@@ -1,12 +1,14 @@
 {
   "name": "toa-compagnon",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "private": true,
-  "description": "Site compagnon francophone (fan-site non officiel) pour CookieRun: Tower of Adventures",
+  "description": "Fan companion site for CookieRun: Tower of Adventures (unofficial)",
   "type": "module",
-  "engines": { "node": ">=22.5" },
+  "engines": { "node": ">=20" },
   "scripts": {
-    "start": "node --disable-warning=ExperimentalWarning server.js",
-    "test": "node --disable-warning=ExperimentalWarning --test \"test/*.test.js\""
+    "build": "node scripts/build-data.js",
+    "start": "node dev-server.js",
+    "dev": "node dev-server.js",
+    "test": "node --test \"test/*.test.js\""
   }
 }

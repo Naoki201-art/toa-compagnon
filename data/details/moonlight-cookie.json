@@ -12,43 +12,37 @@
  "skills": null,
  "skillLevels": null,
  "skillPlan": {
-  "firstTarget": "Niveau 8 : choix alternatif marqué d'un pouce levé sur la fiche.",
-  "investMore": "Niveau 11 : marqué « Best » sur la fiche. Le gain chiffré n'est pas indiqué.",
-  "kind": "recommandation"
+  "kind": "recommandation",
+  "levels": [
+   {
+    "level": 8,
+    "best": false
+   },
+   {
+    "level": 11,
+    "best": true
+   }
+  ]
  },
  "promotions": [
   {
-   "star": 2,
-   "text": "Effet non lisible sur la fiche (icône : comète).",
-   "rating": "bon choix"
+   "star": 2
   },
   {
-   "star": 3,
-   "text": "Effet non lisible sur la fiche (icône : constellation)."
+   "star": 3
   },
   {
    "star": 4,
-   "text": "Effet non lisible sur la fiche (icône : lune).",
-   "rating": "meilleur"
+   "best": true
   },
   {
-   "star": 5,
-   "text": "Effet non lisible sur la fiche (icône : silhouette + flèche)."
+   "star": 5
   }
  ],
  "affection": {
-  "current": null,
-  "favorites": [
-   "objet 1 (icône : tube vert) — nom à fournir",
-   "objet 2 (icône : gemme turquoise) — nom à fournir",
-   "objet 3 (icône : pierre violette) — nom à fournir"
-  ],
-  "likes": [],
-  "dislikes": [
-   "objet (icône : parfum vert) — nom à fournir"
-  ],
+  "title": null,
   "bonuses": [],
-  "title": null
+  "images": true
  },
  "sesamites": {
   "kind": "recommandation",
@@ -59,25 +53,21 @@
   "preferred": [
    {
     "name": "Violette",
-    "why": "Marquée « BEST » sur la fiche ; symboles « a », « 2 » et « + » listés (rattachement à confirmer).",
-    "stats": null,
     "ids": []
    }
   ],
   "alternatives": [
    {
     "name": "Turquoise",
-    "why": "Listée sur la fiche sans précision.",
     "ids": []
    }
-  ],
-  "note": "Pierre violette non rattachée au catalogue : à confirmer."
+  ]
  },
  "builds": [
   {
    "name": "Support Build",
-   "setLabel": "Set chapeau de sorcier bleu étoilé (nom à fournir) ou version 2ᵉ rang (noms à fournir)",
-   "weaponLabel": "Clé étoile-lune (nom à fournir)",
+   "setLabel": "Set chapeau de sorcier bleu étoilé ou version 2ᵉ rang",
+   "weaponLabel": "Clé étoile-lune",
    "seasonite": "Violette",
    "seasoniteId": null,
    "stats": [
@@ -89,8 +79,8 @@
   },
   {
    "name": "DPS Build",
-   "setLabel": "Set sombre vert et or (nom à fournir)",
-   "weaponLabel": "Clé étoile-lune (nom à fournir)",
+   "setLabel": "Set sombre vert et or",
+   "weaponLabel": "Clé étoile-lune",
    "seasonite": "Violette",
    "seasoniteId": null,
    "stats": [
@@ -111,31 +101,21 @@
    "id": "an-extraordinary-birth"
   }
  ],
- "buildNote": "Les stats viennent des builds de la fiche (le chiffre est le nombre de lignes de sous-stats visées). Noms d'armes et de sets non lisibles : décrits par leur icône, à fournir. Pierres rattachées au catalogue d'après leur symbole : à confirmer.",
  "teams": [
   {
    "mode": null,
-   "label": "Équipe de la fiche",
+   "label": "Équipe type",
    "members": [
     "wind-asparagus-cookie",
     "moonlight-cookie"
    ],
-   "role": "Composition de la fiche : le Cookie présenté tient son propre slot, les autres sont les choix « BEST ».",
-   "synergies": [
-    "Synergies non précisées sur la fiche."
-   ],
    "substitutes": [
     {
      "replace": "moonlight-cookie",
-     "with": "dew-cookie",
-     "why": "Alternative listée sur la fiche (slot Support)"
+     "with": "dew-cookie"
     }
    ],
-   "why": "Équipe identifiée par comparaison d’icônes : à confirmer. Sur la fiche, la première rangée place Moonlight dans le slot Fighter (rôle à vérifier) ; la seconde rangée est l’équipe conseillée avec Moonlight en Support. Autres Cookies listés pour un slot sans « BEST » identifié : phoenix-pepper-cookie, melanchream-cookie.",
-   "kind": "recommandation",
-   "sources": [
-    "src-user-sheets-5-6"
-   ]
+   "kind": "recommandation"
   }
  ],
  "theme": {

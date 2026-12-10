@@ -12,42 +12,37 @@
  "skills": null,
  "skillLevels": null,
  "skillPlan": {
-  "firstTarget": "Niveau 10 : choix alternatif marqué d'un pouce levé sur la fiche.",
-  "investMore": "Niveau 11 : marqué « Best » sur la fiche. Le gain chiffré n'est pas indiqué.",
-  "kind": "recommandation"
+  "kind": "recommandation",
+  "levels": [
+   {
+    "level": 10,
+    "best": false
+   },
+   {
+    "level": 11,
+    "best": true
+   }
+  ]
  },
  "promotions": [
   {
-   "star": 2,
-   "text": "Effet non lisible sur la fiche (icône : crâne XX + flèches)."
+   "star": 2
   },
   {
-   "star": 3,
-   "text": "Effet non lisible sur la fiche (icône : silhouette + flèche)."
+   "star": 3
   },
   {
-   "star": 4,
-   "text": "Effet non lisible sur la fiche (icône : bâton + flèche)."
+   "star": 4
   },
   {
    "star": 5,
-   "text": "Effet non lisible sur la fiche (icône : tête d'ours + flèche).",
-   "rating": "meilleur"
+   "best": true
   }
  ],
  "affection": {
-  "current": null,
-  "favorites": [
-   "objet 1 (icône : brioche à la cannelle) — nom à fournir",
-   "objet 2 (icône : tissu violet) — nom à fournir",
-   "objet 3 (icône : ruban rouge) — nom à fournir"
-  ],
-  "likes": [],
-  "dislikes": [
-   "objet (icône : cristal de glace) — nom à fournir"
-  ],
+  "title": null,
   "bonuses": [],
-  "title": null
+  "images": true
  },
  "sesamites": {
   "kind": "recommandation",
@@ -59,8 +54,6 @@
   "preferred": [
    {
     "name": "Violette",
-    "why": "Marquée « BEST » sur la fiche ; symbole Z (rattachement à confirmer).",
-    "stats": null,
     "ids": [
      "sea-51"
     ]
@@ -69,22 +62,19 @@
   "alternatives": [
    {
     "name": "Turquoise",
-    "why": "Listée sur la fiche sans précision.",
     "ids": []
    },
    {
     "name": "Verte",
-    "why": "Listée sur la fiche sans précision.",
     "ids": []
    }
-  ],
-  "note": "Symboles affichés : Z, ▽ et S."
+  ]
  },
  "builds": [
   {
    "name": "Build",
-   "setLabel": "Set chapeau de sorcier bleu étoilé (nom à fournir)",
-   "weaponLabel": "Bâton de miel (nom à fournir)",
+   "setLabel": "Set chapeau de sorcier bleu étoilé",
+   "weaponLabel": "Bâton de miel",
    "seasonite": "Violette",
    "seasoniteId": "sea-51",
    "stats": [
@@ -95,42 +85,30 @@
   }
  ],
  "artifacts": [],
- "buildNote": "Les stats viennent des builds de la fiche (le chiffre est le nombre de lignes de sous-stats visées). Noms d'armes et de sets non lisibles : décrits par leur icône, à fournir. Pierres rattachées au catalogue d'après leur symbole : à confirmer.",
  "teams": [
   {
    "mode": null,
-   "label": "Équipe de la fiche",
+   "label": "Équipe type",
    "members": [
     "black-barley-cookie",
     "stained-nougat-cookie",
     "honeybear-cookie"
    ],
-   "role": "Composition de la fiche : le Cookie présenté tient son propre slot, les autres sont les choix « BEST ».",
-   "synergies": [
-    "Synergies non précisées sur la fiche."
-   ],
    "substitutes": [
     {
      "replace": "black-barley-cookie",
-     "with": "frostrock-cookie",
-     "why": "Alternative listée sur la fiche (slot Fighter)"
+     "with": "frostrock-cookie"
     },
     {
      "replace": "stained-nougat-cookie",
-     "with": "twisted-donut-cookie",
-     "why": "Alternative listée sur la fiche (slot Tagger)"
+     "with": "twisted-donut-cookie"
     },
     {
      "replace": "stained-nougat-cookie",
-     "with": "candy-drop-cookie",
-     "why": "Alternative listée sur la fiche (slot Tagger)"
+     "with": "candy-drop-cookie"
     }
    ],
-   "why": "Équipe identifiée par comparaison d’icônes : à confirmer. L’artefact (illustration chambre au miel) n’est pas reconnu dans le catalogue.",
-   "kind": "recommandation",
-   "sources": [
-    "src-user-sheets-4"
-   ]
+   "kind": "recommandation"
   }
  ],
  "theme": {

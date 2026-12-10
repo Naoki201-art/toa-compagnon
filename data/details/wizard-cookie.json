@@ -12,42 +12,37 @@
  "skills": null,
  "skillLevels": null,
  "skillPlan": {
-  "firstTarget": "Niveau 10 : choix alternatif marqué d'un pouce levé sur la fiche.",
-  "investMore": "Niveau 12 : marqué « Best » sur la fiche. Le gain chiffré n'est pas indiqué.",
-  "kind": "recommandation"
+  "kind": "recommandation",
+  "levels": [
+   {
+    "level": 10,
+    "best": false
+   },
+   {
+    "level": 12,
+    "best": true
+   }
+  ]
  },
  "promotions": [
   {
-   "star": 2,
-   "text": "Effet non lisible sur la fiche (icône : éclair)."
+   "star": 2
   },
   {
-   "star": 3,
-   "text": "Effet non lisible sur la fiche (icône : silhouette + flèche)."
+   "star": 3
   },
   {
-   "star": 4,
-   "text": "Effet non lisible sur la fiche (icône : boussole + flèche)."
+   "star": 4
   },
   {
    "star": 5,
-   "text": "Effet non lisible sur la fiche (icône : crâne + éclair).",
-   "rating": "meilleur"
+   "best": true
   }
  ],
  "affection": {
-  "current": null,
-  "favorites": [
-   "objet 1 (icône : sucette) — nom à fournir",
-   "objet 2 (icône : pierre violette) — nom à fournir",
-   "objet 3 (icône : cloche blanche et or) — nom à fournir"
-  ],
-  "likes": [],
-  "dislikes": [
-   "objet (icône : biscuit en forme de singe) — nom à fournir"
-  ],
+  "title": null,
   "bonuses": [],
-  "title": null
+  "images": true
  },
  "sesamites": {
   "kind": "recommandation",
@@ -58,8 +53,6 @@
   "preferred": [
    {
     "name": "Rose",
-    "why": "Marquée « BEST » sur la fiche ; symbole Σ.",
-    "stats": null,
     "ids": [
      "sea-41"
     ]
@@ -68,21 +61,19 @@
   "alternatives": [
    {
     "name": "Jaune",
-    "why": "Listée sur la fiche sans précision.",
     "ids": []
    }
-  ],
-  "note": "Symboles affichés : Σ, Ψ et 9."
+  ]
  },
  "builds": [
   {
    "name": "Build",
-   "setLabel": "Set chapeau de sorcier étoilé (nom à fournir)",
-   "weaponLabel": "Bâton-sucre d'orge (nom à fournir)",
+   "setLabel": "Set chapeau de sorcier étoilé",
+   "weaponLabel": "Bâton-sucre d'orge",
    "seasonite": "Rose",
    "seasoniteId": "sea-41",
    "stats": [
-    "2 attaque Ombre (lu ainsi sur la fiche ; Cookie Lumière : à vérifier)",
+    "2 attaque Ombre",
     "2 attaque %",
     "4 amplification des débuffs"
    ],
@@ -98,47 +89,34 @@
    "id": "secrets-of-the-forgotten-spellbook"
   }
  ],
- "buildNote": "Les stats viennent des builds de la fiche (le chiffre est le nombre de lignes de sous-stats visées). Noms d'armes et de sets non lisibles : décrits par leur icône, à fournir. Pierres rattachées au catalogue d'après leur symbole : à confirmer.",
  "teams": [
   {
    "mode": null,
-   "label": "Équipe de la fiche",
+   "label": "Équipe type",
    "members": [
     "shiningberry-cookie",
     "wizard-cookie",
     "neon-danish-cookie"
    ],
-   "role": "Composition de la fiche : le Cookie présenté tient son propre slot, les autres sont les choix « BEST ».",
-   "synergies": [
-    "Synergies non précisées sur la fiche."
-   ],
    "substitutes": [
     {
      "replace": "shiningberry-cookie",
-     "with": "sugar-globe-cookie",
-     "why": "Alternative listée sur la fiche (slot Fighter)"
+     "with": "sugar-globe-cookie"
     },
     {
      "replace": "shiningberry-cookie",
-     "with": "buttermilk-cookie",
-     "why": "Alternative listée sur la fiche (slot Fighter)"
+     "with": "buttermilk-cookie"
     },
     {
      "replace": "shiningberry-cookie",
-     "with": "lemon-zest-cookie",
-     "why": "Alternative listée sur la fiche (slot Fighter)"
+     "with": "lemon-zest-cookie"
     },
     {
      "replace": "neon-danish-cookie",
-     "with": "lemon-cookie",
-     "why": "Alternative listée sur la fiche (slot Support)"
+     "with": "lemon-cookie"
     }
    ],
-   "why": "Équipe identifiée par comparaison d’icônes : à confirmer. Les Cookies « BEST » (Shiningberry, Neon Danish) sont des rapprochements probables.",
-   "kind": "recommandation",
-   "sources": [
-    "src-user-sheets-2"
-   ]
+   "kind": "recommandation"
   }
  ],
  "theme": {

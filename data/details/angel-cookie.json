@@ -12,43 +12,37 @@
  "skills": null,
  "skillLevels": null,
  "skillPlan": {
-  "firstTarget": "Niveau 10 : choix alternatif marqué d'un pouce levé sur la fiche.",
-  "investMore": "Niveau 12 : marqué « Best » sur la fiche. Le gain chiffré n'est pas indiqué.",
-  "kind": "recommandation"
+  "kind": "recommandation",
+  "levels": [
+   {
+    "level": 10,
+    "best": false
+   },
+   {
+    "level": 12,
+    "best": true
+   }
+  ]
  },
  "promotions": [
   {
-   "star": 2,
-   "text": "Effet non lisible sur la fiche (icône : étoile + baguette)."
+   "star": 2
   },
   {
-   "star": 3,
-   "text": "Effet non lisible sur la fiche (icône : silhouette + flèche)."
+   "star": 3
   },
   {
-   "star": 4,
-   "text": "Effet non lisible sur la fiche (icône : étoile + flèche).",
-   "rating": "bon choix"
+   "star": 4
   },
   {
    "star": 5,
-   "text": "Effet non lisible sur la fiche (icône : 3 silhouettes).",
-   "rating": "meilleur"
+   "best": true
   }
  ],
  "affection": {
-  "current": null,
-  "favorites": [
-   "objet 1 (icône : brioche à la cannelle) — nom à fournir",
-   "objet 2 (icône : tissu violet) — nom à fournir",
-   "objet 3 (icône : pochette verte) — nom à fournir"
-  ],
-  "likes": [],
-  "dislikes": [
-   "objet (icône : tampon brun) — nom à fournir"
-  ],
+  "title": null,
   "bonuses": [],
-  "title": null
+  "images": true
  },
  "sesamites": {
   "kind": "recommandation",
@@ -59,8 +53,6 @@
   "preferred": [
    {
     "name": "Verte",
-    "why": "Marquée « BEST » sur la fiche ; utilisée dans le build Buffs (symbole R).",
-    "stats": null,
     "ids": [
      "sea-45"
     ]
@@ -69,19 +61,17 @@
   "alternatives": [
    {
     "name": "Turquoise",
-    "why": "Utilisée dans le build Soins (symbole à 4 carrés).",
     "ids": [
      "sea-56"
     ]
    }
-  ],
-  "note": "Trois symboles affichés ; le troisième n'est pas rattaché à une pierre."
+  ]
  },
  "builds": [
   {
    "name": "Build Soins",
-   "setLabel": "Set couronne dorée (nom à fournir) + set forêt (noms à fournir)",
-   "weaponLabel": "Baguette étoile verte (nom à fournir)",
+   "setLabel": "Set couronne dorée + set forêt",
+   "weaponLabel": "Baguette étoile verte",
    "seasonite": "Turquoise",
    "seasoniteId": "sea-56",
    "stats": [
@@ -93,8 +83,8 @@
   },
   {
    "name": "Build Buffs",
-   "setLabel": "Set chapeau de magicien violet (nom à fournir)",
-   "weaponLabel": "Baguette étoile verte (nom à fournir)",
+   "setLabel": "Set chapeau de magicien violet",
+   "weaponLabel": "Baguette étoile verte",
    "seasonite": "Verte",
    "seasoniteId": "sea-45",
    "stats": [
@@ -117,42 +107,30 @@
    "id": "sacred-halo"
   }
  ],
- "buildNote": "Les stats viennent des builds de la fiche (le chiffre est le nombre de lignes de sous-stats visées). Noms d'armes et de sets non lisibles : décrits par leur icône, à fournir. Pierres rattachées au catalogue d'après leur symbole : à confirmer.",
  "teams": [
   {
    "mode": null,
-   "label": "Équipe de la fiche",
+   "label": "Équipe type",
    "members": [
     "shiningberry-cookie",
     "banana-roti-cookie",
     "angel-cookie"
    ],
-   "role": "Composition de la fiche : le Cookie présenté tient son propre slot, les autres sont les choix « BEST ».",
-   "synergies": [
-    "Synergies non précisées sur la fiche."
-   ],
    "substitutes": [
     {
      "replace": "shiningberry-cookie",
-     "with": "lemon-zest-cookie",
-     "why": "Alternative listée sur la fiche (slot Fighter)"
+     "with": "lemon-zest-cookie"
     },
     {
      "replace": "shiningberry-cookie",
-     "with": "buttermilk-cookie",
-     "why": "Alternative listée sur la fiche (slot Fighter)"
+     "with": "buttermilk-cookie"
     },
     {
      "replace": "banana-roti-cookie",
-     "with": "wizard-cookie",
-     "why": "Alternative listée sur la fiche (slot Tagger)"
+     "with": "wizard-cookie"
     }
    ],
-   "why": "Équipe identifiée par comparaison d’icônes : à confirmer.",
-   "kind": "recommandation",
-   "sources": [
-    "src-user-sheets-1"
-   ]
+   "kind": "recommandation"
   }
  ],
  "theme": {

@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="Compagnon de la Tour"><rect x="6" y="6" width="108" height="108" rx="26" fill="#4a2c1a" stroke="#c98a14" stroke-width="3"/>
+<g stroke="#5a3318" stroke-width="3" stroke-linejoin="round"><rect x="36" y="84" width="48" height="16" rx="8" fill="#e3a25a"/><rect x="40" y="66" width="40" height="16" rx="8" fill="#f0b86a"/><rect x="44" y="48" width="32" height="16" rx="8" fill="#ffc857"/><rect x="48" y="30" width="24" height="16" rx="8" fill="#ffd978"/></g>
+<g fill="#5a3318"><circle cx="48" cy="92" r="2.4"/><circle cx="64" cy="93" r="2.4"/><circle cx="74" cy="91" r="2.4"/><circle cx="52" cy="74" r="2.2"/><circle cx="68" cy="75" r="2.2"/><circle cx="58" cy="56" r="2"/></g>
+<path d="M60 8l4 9 9.5 1-7 6.5 2 9.5L60 29l-8.5 5 2-9.5-7-6.5 9.5-1z" fill="#fff6e0" stroke="#c98a14" stroke-width="2" stroke-linejoin="round" transform="translate(0 -3) scale(.95) translate(3 1)"/></svg>

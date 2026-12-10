@@ -12,42 +12,37 @@
  "skills": null,
  "skillLevels": null,
  "skillPlan": {
-  "firstTarget": "Niveau 10 : choix alternatif marqué d'un pouce levé sur la fiche.",
-  "investMore": "Niveau 12 : marqué « Best » sur la fiche. Le gain chiffré n'est pas indiqué.",
-  "kind": "recommandation"
+  "kind": "recommandation",
+  "levels": [
+   {
+    "level": 10,
+    "best": false
+   },
+   {
+    "level": 12,
+    "best": true
+   }
+  ]
  },
  "promotions": [
   {
-   "star": 2,
-   "text": "Effet non lisible sur la fiche (icône : crâne XX + flèche)."
+   "star": 2
   },
   {
-   "star": 3,
-   "text": "Effet non lisible sur la fiche (icône : marteau + flèche)."
+   "star": 3
   },
   {
    "star": 4,
-   "text": "Effet non lisible sur la fiche (icône : sillage + flèche).",
-   "rating": "meilleur"
+   "best": true
   },
   {
-   "star": 5,
-   "text": "Effet non lisible sur la fiche (icône : silhouette + flèche)."
+   "star": 5
   }
  ],
  "affection": {
-  "current": null,
-  "favorites": [
-   "objet 1 (icône : chocolat) — nom à fournir",
-   "objet 2 (icône : écharpe blanche à motifs) — nom à fournir",
-   "objet 3 (icône : lapin rose) — nom à fournir"
-  ],
-  "likes": [],
-  "dislikes": [
-   "objet (icône : ruban rouge) — nom à fournir"
-  ],
+  "title": null,
   "bonuses": [],
-  "title": null
+  "images": true
  },
  "sesamites": {
   "kind": "recommandation",
@@ -59,8 +54,6 @@
   "preferred": [
    {
     "name": "Rose",
-    "why": "Marquée « BEST » sur la fiche ; symbole Σ.",
-    "stats": null,
     "ids": [
      "sea-41"
     ]
@@ -69,24 +62,21 @@
   "alternatives": [
    {
     "name": "Blanche",
-    "why": "Listée sur la fiche sans précision.",
     "ids": []
    },
    {
     "name": "Jaune",
-    "why": "Listée sur la fiche sans précision (symbole Ψ : à confirmer).",
     "ids": [
      "sea-24"
     ]
    }
-  ],
-  "note": "Symboles affichés : Σ et Ψ."
+  ]
  },
  "builds": [
   {
    "name": "Build Sustained",
-   "setLabel": "Set lanterne dorée (nom à fournir)",
-   "weaponLabel": "Marteau orange (nom à fournir)",
+   "setLabel": "Set lanterne dorée",
+   "weaponLabel": "Marteau orange",
    "seasonite": "Rose",
    "seasoniteId": "sea-41",
    "stats": [
@@ -99,8 +89,8 @@
   },
   {
    "name": "Build Burst",
-   "setLabel": "Set chapeau de sorcier bleu étoilé (nom à fournir)",
-   "weaponLabel": "Marteau orange (nom à fournir)",
+   "setLabel": "Set chapeau de sorcier bleu étoilé",
+   "weaponLabel": "Marteau orange",
    "seasonite": "Rose",
    "seasoniteId": "sea-41",
    "stats": [
@@ -112,37 +102,26 @@
   }
  ],
  "artifacts": [],
- "buildNote": "Les stats viennent des builds de la fiche (le chiffre est le nombre de lignes de sous-stats visées). Noms d'armes et de sets non lisibles : décrits par leur icône, à fournir. Pierres rattachées au catalogue d'après leur symbole : à confirmer.",
  "teams": [
   {
    "mode": null,
-   "label": "Équipe de la fiche",
+   "label": "Équipe type",
    "members": [
     "shiningberry-cookie",
     "banana-roti-cookie",
     "neon-danish-cookie"
    ],
-   "role": "Composition de la fiche : le Cookie présenté tient son propre slot, les autres sont les choix « BEST ».",
-   "synergies": [
-    "Synergies non précisées sur la fiche."
-   ],
    "substitutes": [
     {
      "replace": "shiningberry-cookie",
-     "with": "buttermilk-cookie",
-     "why": "Alternative listée sur la fiche (slot Fighter)"
+     "with": "buttermilk-cookie"
     },
     {
      "replace": "neon-danish-cookie",
-     "with": "lemon-cookie",
-     "why": "Alternative listée sur la fiche (slot Support)"
+     "with": "lemon-cookie"
     }
    ],
-   "why": "Équipe identifiée par comparaison d’icônes : à confirmer. L’artefact (illustration scène orange) n’est pas reconnu dans le catalogue.",
-   "kind": "recommandation",
-   "sources": [
-    "src-user-sheets-4"
-   ]
+   "kind": "recommandation"
   }
  ],
  "theme": {

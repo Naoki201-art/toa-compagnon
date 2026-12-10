@@ -12,42 +12,37 @@
  "skills": null,
  "skillLevels": null,
  "skillPlan": {
-  "firstTarget": "Niveau 9 : choix alternatif marqué d'un pouce levé sur la fiche.",
-  "investMore": "Niveau 12 : marqué « Best » sur la fiche. Le gain chiffré n'est pas indiqué.",
-  "kind": "recommandation"
+  "kind": "recommandation",
+  "levels": [
+   {
+    "level": 9,
+    "best": false
+   },
+   {
+    "level": 12,
+    "best": true
+   }
+  ]
  },
  "promotions": [
   {
-   "star": 2,
-   "text": "Effet non lisible sur la fiche (icône non décrite)."
+   "star": 2
   },
   {
-   "star": 3,
-   "text": "Effet non lisible sur la fiche (icône non décrite)."
+   "star": 3
   },
   {
-   "star": 4,
-   "text": "Effet non lisible sur la fiche (icône non décrite)."
+   "star": 4
   },
   {
    "star": 5,
-   "text": "Effet non lisible sur la fiche (icône non décrite).",
-   "rating": "meilleur"
+   "best": true
   }
  ],
  "affection": {
-  "current": null,
-  "favorites": [
-   "objet 1 (icône : gemme turquoise) — nom à fournir",
-   "objet 2 (icône : bouclier turquoise) — nom à fournir",
-   "objet 3 (icône : tube vert) — nom à fournir"
-  ],
-  "likes": [],
-  "dislikes": [
-   "objet (icône : lapin rose) — nom à fournir"
-  ],
+  "title": null,
   "bonuses": [],
-  "title": null
+  "images": true
  },
  "sesamites": {
   "kind": "recommandation",
@@ -57,21 +52,18 @@
   "preferred": [
    {
     "name": "Rouge",
-    "why": "Marquée « BEST » sur la fiche ; seule pierre listée (symbole Z).",
-    "stats": null,
     "ids": [
      "sea-12"
     ]
    }
   ],
-  "alternatives": [],
-  "note": "Symboles affichés : Z, carré et ◁."
+  "alternatives": []
  },
  "builds": [
   {
    "name": "Build",
-   "setLabel": "Set ailes blanches (nom à fournir)",
-   "weaponLabel": "Lames ailes de chauve-souris (nom à fournir)",
+   "setLabel": "Set ailes blanches",
+   "weaponLabel": "Lames ailes de chauve-souris",
    "seasonite": "Rouge",
    "seasoniteId": "sea-12",
    "stats": [
@@ -88,26 +80,17 @@
    "rating": "meilleur"
   }
  ],
- "buildNote": "Les stats viennent des builds de la fiche (le chiffre est le nombre de lignes de sous-stats visées). Noms d'armes et de sets non lisibles : décrits par leur icône, à fournir. Pierres rattachées au catalogue d'après leur symbole : à confirmer.",
  "teams": [
   {
    "mode": null,
-   "label": "Équipe de la fiche",
+   "label": "Équipe type",
    "members": [
     "chili-pepper-cookie",
     "mala-longxia-cookie",
     "peach-cookie"
    ],
-   "role": "Composition de la fiche : le Cookie présenté tient son propre slot, les autres sont les choix « BEST ».",
-   "synergies": [
-    "Synergies non précisées sur la fiche."
-   ],
    "substitutes": [],
-   "why": "Équipe identifiée par comparaison d’icônes : à confirmer. Le Tagger « BEST » (rouge sombre) est probablement Mala Longxia (même élément) : à confirmer. Artefact reconnu avec une faible confiance : à confirmer. Autres Cookies listés pour un slot sans « BEST » identifié : cherry-cookie, mala-sauce-cookie.",
-   "kind": "recommandation",
-   "sources": [
-    "src-user-sheets-2"
-   ]
+   "kind": "recommandation"
   }
  ],
  "theme": {

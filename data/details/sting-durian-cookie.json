@@ -12,43 +12,37 @@
  "skills": null,
  "skillLevels": null,
  "skillPlan": {
-  "firstTarget": "Niveau 10 : choix alternatif marqué d'un pouce levé sur la fiche.",
-  "investMore": "Niveau 12 : marqué « Best » sur la fiche. Le gain chiffré n'est pas indiqué.",
-  "kind": "recommandation"
+  "kind": "recommandation",
+  "levels": [
+   {
+    "level": 10,
+    "best": false
+   },
+   {
+    "level": 12,
+    "best": true
+   }
+  ]
  },
  "promotions": [
   {
-   "star": 2,
-   "text": "Effet non lisible sur la fiche (icône : crâne + flèche).",
-   "rating": "bon choix"
+   "star": 2
   },
   {
-   "star": 3,
-   "text": "Effet non lisible sur la fiche (icône : silhouette + flèche)."
+   "star": 3
   },
   {
-   "star": 4,
-   "text": "Effet non lisible sur la fiche (icône : étoile)."
+   "star": 4
   },
   {
    "star": 5,
-   "text": "Effet non lisible sur la fiche (icône : cône vert).",
-   "rating": "meilleur"
+   "best": true
   }
  ],
  "affection": {
-  "current": null,
-  "favorites": [
-   "objet 1 (icône : barre de chocolat) — nom à fournir",
-   "objet 2 (icône : bouclier turquoise) — nom à fournir",
-   "objet 3 (icône : biscuit en forme de singe) — nom à fournir"
-  ],
-  "likes": [],
-  "dislikes": [
-   "objet (icône : tissu violet) — nom à fournir"
-  ],
+  "title": null,
   "bonuses": [],
-  "title": null
+  "images": true
  },
  "sesamites": {
   "kind": "recommandation",
@@ -60,8 +54,6 @@
   "preferred": [
    {
     "name": "Blanche",
-    "why": "Marquée « BEST » sur la fiche ; symbole Z (rattachement à confirmer).",
-    "stats": null,
     "ids": [
      "sea-70"
     ]
@@ -70,22 +62,19 @@
   "alternatives": [
    {
     "name": "Jaune",
-    "why": "Listée sur la fiche sans précision.",
     "ids": []
    },
    {
     "name": "Rouge",
-    "why": "Listée sur la fiche sans précision.",
     "ids": []
    }
-  ],
-  "note": "Symboles affichés : Z, S et ◁. Pierre du build affichée en gris translucide sur la fiche."
+  ]
  },
  "builds": [
   {
    "name": "Build",
-   "setLabel": "Set sombre vert et or (nom à fournir)",
-   "weaponLabel": "Canon-durian (nom à fournir)",
+   "setLabel": "Set sombre vert et or",
+   "weaponLabel": "Canon-durian",
    "seasonite": "Blanche",
    "seasoniteId": "sea-70",
    "stats": [
@@ -103,37 +92,26 @@
    "rating": "meilleur"
   }
  ],
- "buildNote": "Les stats viennent des builds de la fiche (le chiffre est le nombre de lignes de sous-stats visées). Noms d'armes et de sets non lisibles : décrits par leur icône, à fournir. Pierres rattachées au catalogue d'après leur symbole : à confirmer.",
  "teams": [
   {
    "mode": null,
-   "label": "Équipe de la fiche",
+   "label": "Équipe type",
    "members": [
     "sting-durian-cookie",
     "stained-nougat-cookie",
     "honeybear-cookie"
    ],
-   "role": "Composition de la fiche : le Cookie présenté tient son propre slot, les autres sont les choix « BEST ».",
-   "synergies": [
-    "Synergies non précisées sur la fiche."
-   ],
    "substitutes": [
     {
      "replace": "stained-nougat-cookie",
-     "with": "twisted-donut-cookie",
-     "why": "Alternative listée sur la fiche (slot Tagger)"
+     "with": "twisted-donut-cookie"
     },
     {
      "replace": "stained-nougat-cookie",
-     "with": "candy-drop-cookie",
-     "why": "Alternative listée sur la fiche (slot Tagger)"
+     "with": "candy-drop-cookie"
     }
    ],
-   "why": "Équipe identifiée par comparaison d’icônes : à confirmer. Le Tagger « BEST » (Stained Nougat) est un rapprochement probable. La phrase est identique à celle de Candy Drop (erreur possible de la fiche). Artefact reconnu avec une faible confiance : à confirmer.",
-   "kind": "recommandation",
-   "sources": [
-    "src-user-sheets-2"
-   ]
+   "kind": "recommandation"
   }
  ],
  "theme": {

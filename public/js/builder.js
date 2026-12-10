@@ -18,7 +18,7 @@ export function effectCounts(effect, targetElement) {
 }
 
 export function evaluateTeam(members, ctx) {
-  const { effects = {}, modeId = null, progress = {} } = ctx;
+  const { effects = {}, modeId = null } = ctx;
   const notes = []; const warnings = []; let score = 0;
   const known = members.filter((m) => m.element && m.role);
   const unknown = members.filter((m) => !(m.element && m.role));
@@ -50,11 +50,6 @@ export function evaluateTeam(members, ctx) {
       else { warnings.push(`${s.nameEn} : bonus limité aux éléments ${e.scope.elements.join('/')} — ne compte pas pour un DPS ${mainEl}.`); }
     }
   }
-  // Progression saisie
-  let owned = 0, lv = 0, n = 0;
-  for (const m of members) { const p = progress[m.id]; if (p?.level) { lv += p.level; n++; } owned++; }
-  if (n) { score += Math.round(lv / n / 10); notes.push(`Niveau moyen saisi : ${Math.round(lv / n)}.`); }
-  if (n < members.length) warnings.push('Niveaux non saisis pour certains Cookies : estimation sans la puissance.');
   return { valid: true, score, notes, warnings, members, mainElement: mainEl };
 }
 

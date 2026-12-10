@@ -169,49 +169,35 @@
   ]
  },
  "skillPlan": {
-  "firstTarget": "Niveau 9 : choix alternatif marqué d'un pouce levé sur la fiche.",
-  "investMore": "Niveau 12 : marqué « Best » sur la fiche. Le gain chiffré n'est pas indiqué.",
-  "kind": "recommandation"
+  "kind": "recommandation",
+  "levels": [
+   {
+    "level": 9,
+    "best": false
+   },
+   {
+    "level": 12,
+    "best": true
+   }
+  ]
  },
  "promotions": [
   {
-   "star": 1,
-   "text": "Vitesse d'attaque de la théière +33 %."
+   "star": 2
   },
   {
-   "star": 2,
-   "text": "ATK, DEF, PV +8 %.",
-   "rating": "bon choix"
+   "star": 3
   },
   {
-   "star": 3,
-   "text": "Soins +20 % sous 50 % de PV."
-  },
-  {
-   "star": 4,
-   "text": "Chamomile Breeze ressuscite un allié à 10 % de PV. Recharge 300 s."
+   "star": 4
   },
   {
    "star": 5,
-   "text": "Effet non lisible sur la fiche (icône non décrite) : à fournir.",
-   "rating": "meilleur"
+   "best": true
   }
  ],
  "affection": {
-  "current": null,
-  "favorites": [
-   "Soft Cinnamon Roll",
-   "Soft Jelly Muffler",
-   "Fresh Mint Biscuit"
-  ],
-  "likes": [
-   "Fresh Herbal Perfume",
-   "Wobbly Toy Bunny",
-   "Gold-Embroidered Gloves"
-  ],
-  "dislikes": [
-   "Frozen Snowflake Decoration"
-  ],
+  "title": "Tea Enjoyer (niveau 10)",
   "bonuses": [
    {
     "level": 3,
@@ -232,7 +218,7 @@
     "def": 33
    }
   ],
-  "title": "Tea Enjoyer (niveau 10)"
+  "images": true
  },
  "sesamites": {
   "kind": "recommandation",
@@ -242,44 +228,31 @@
   "preferred": [
    {
     "name": "Turquoise",
-    "why": "Marquée « BEST » sur la fiche ; seule pierre listée (rattachement au catalogue à confirmer).",
-    "stats": null,
     "ids": []
    }
   ],
-  "alternatives": [],
-  "note": "Symboles affichés : carré, Ψ et Z."
+  "alternatives": []
  },
  "teams": [
   {
    "mode": null,
-   "label": "Équipe de la fiche",
+   "label": "Équipe type",
    "members": [
     "roasted-bacon-cookie",
     "wind-asparagus-cookie",
     "chamomile-cookie"
    ],
-   "role": "Composition de la fiche : le Cookie présenté tient son propre slot, les autres sont les choix « BEST ».",
-   "synergies": [
-    "Synergies non précisées sur la fiche."
-   ],
    "substitutes": [
     {
      "replace": "roasted-bacon-cookie",
-     "with": "basil-pesto-cookie",
-     "why": "Alternative listée sur la fiche (slot Fighter)"
+     "with": "basil-pesto-cookie"
     },
     {
      "replace": "wind-asparagus-cookie",
-     "with": "plantain-cookie",
-     "why": "Alternative listée sur la fiche (slot Tagger)"
+     "with": "plantain-cookie"
     }
    ],
-   "why": "Équipe identifiée par comparaison d’icônes : à confirmer. Le Fighter « BEST » (cheveux rouges, yeux turquoise) est un rapprochement visuel : à confirmer. Artefact reconnu avec une faible confiance : à confirmer.",
-   "kind": "recommandation",
-   "sources": [
-    "src-user-sheets-2"
-   ]
+   "kind": "recommandation"
   }
  ],
  "equipment": {
@@ -300,8 +273,8 @@
  "builds": [
   {
    "name": "Build",
-   "setLabel": "Set couronne dorée à gemme bleue (nom à fournir) ou set feuillage sombre (nom à fournir)",
-   "weaponLabel": "Miroir doré (nom à fournir)",
+   "setLabel": "Set couronne dorée à gemme bleue ou set feuillage sombre",
+   "weaponLabel": "Miroir doré",
    "seasonite": "Turquoise",
    "seasoniteId": null,
    "stats": [
@@ -316,7 +289,5 @@
    "id": "afternoon-tea",
    "rating": "meilleur"
   }
- ],
- "buildNote": "Les stats viennent des builds de la fiche (le chiffre est le nombre de lignes de sous-stats visées). Noms d'armes et de sets non lisibles : décrits par leur icône, à fournir. Pierres rattachées au catalogue d'après leur symbole : à confirmer. Fiche reçue : le détail des promotions ★2 à ★4 et l’affection ci-dessus viennent de la source existante, non de la fiche.",
- "sheetSource": "src-user-sheets-2"
+ ]
 }

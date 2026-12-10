@@ -12,43 +12,37 @@
  "skills": null,
  "skillLevels": null,
  "skillPlan": {
-  "firstTarget": "Niveau 10 : choix alternatif marqué d'un pouce levé sur la fiche.",
-  "investMore": "Niveau 12 : marqué « Best » sur la fiche. Le gain chiffré n'est pas indiqué.",
-  "kind": "recommandation"
+  "kind": "recommandation",
+  "levels": [
+   {
+    "level": 10,
+    "best": false
+   },
+   {
+    "level": 12,
+    "best": true
+   }
+  ]
  },
  "promotions": [
   {
-   "star": 2,
-   "text": "Effet non lisible sur la fiche (icône : bulles).",
-   "rating": "bon choix"
+   "star": 2
   },
   {
-   "star": 3,
-   "text": "Effet non lisible sur la fiche (icône : cœur)."
+   "star": 3
   },
   {
    "star": 4,
-   "text": "Effet non lisible sur la fiche (icône : bulle rouge).",
-   "rating": "meilleur"
+   "best": true
   },
   {
-   "star": 5,
-   "text": "Effet non lisible sur la fiche (icône : silhouette + flèche)."
+   "star": 5
   }
  ],
  "affection": {
-  "current": null,
-  "favorites": [
-   "objet 1 (icône : barre de chocolat) — nom à fournir",
-   "objet 2 (icône : orbe jaune) — nom à fournir",
-   "objet 3 (icône : cristal de glace) — nom à fournir"
-  ],
-  "likes": [],
-  "dislikes": [
-   "objet (icône : bouclier turquoise) — nom à fournir"
-  ],
+  "title": null,
   "bonuses": [],
-  "title": null
+  "images": true
  },
  "sesamites": {
   "kind": "recommandation",
@@ -60,8 +54,6 @@
   "preferred": [
    {
     "name": "Rose",
-    "why": "Marquée « BEST » sur la fiche ; symbole Σ.",
-    "stats": null,
     "ids": [
      "sea-41"
     ]
@@ -70,22 +62,19 @@
   "alternatives": [
    {
     "name": "Bleue",
-    "why": "Listée sur la fiche sans précision.",
     "ids": []
    },
    {
     "name": "Jaune",
-    "why": "Listée sur la fiche sans précision.",
     "ids": []
    }
-  ],
-  "note": "Symboles affichés : Σ et Ψ."
+  ]
  },
  "builds": [
   {
    "name": "Build 1",
-   "setLabel": "Set couronne dorée à gemmes (nom à fournir)",
-   "weaponLabel": "Épées jumelles rouges (nom à fournir)",
+   "setLabel": "Set couronne dorée à gemmes",
+   "weaponLabel": "Épées jumelles rouges",
    "seasonite": "Rose",
    "seasoniteId": "sea-41",
    "stats": [
@@ -98,8 +87,8 @@
   },
   {
    "name": "Build 2",
-   "setLabel": "Set chapeau de sorcier bleu étoilé (nom à fournir)",
-   "weaponLabel": "Épées jumelles rouges (nom à fournir)",
+   "setLabel": "Set chapeau de sorcier bleu étoilé",
+   "weaponLabel": "Épées jumelles rouges",
    "seasonite": "Rose",
    "seasoniteId": "sea-41",
    "stats": [
@@ -118,42 +107,30 @@
    "id": "splendid-appearance"
   }
  ],
- "buildNote": "Les stats viennent des builds de la fiche (le chiffre est le nombre de lignes de sous-stats visées). Noms d'armes et de sets non lisibles : décrits par leur icône, à fournir. Pierres rattachées au catalogue d'après leur symbole : à confirmer.",
  "teams": [
   {
    "mode": null,
-   "label": "Équipe de la fiche",
+   "label": "Équipe type",
    "members": [
     "blue-mallow-cookie",
     "cherry-cola-cookie",
     "dew-cookie"
    ],
-   "role": "Composition de la fiche : le Cookie présenté tient son propre slot, les autres sont les choix « BEST ».",
-   "synergies": [
-    "Synergies non précisées sur la fiche."
-   ],
    "substitutes": [
     {
      "replace": "blue-mallow-cookie",
-     "with": "iris-cookie",
-     "why": "Alternative listée sur la fiche (slot Fighter)"
+     "with": "iris-cookie"
     },
     {
      "replace": "blue-mallow-cookie",
-     "with": "ice-mint-cookie",
-     "why": "Alternative listée sur la fiche (slot Fighter)"
+     "with": "ice-mint-cookie"
     },
     {
      "replace": "blue-mallow-cookie",
-     "with": "cream-soda-cookie",
-     "why": "Alternative listée sur la fiche (slot Fighter)"
+     "with": "cream-soda-cookie"
     }
    ],
-   "why": "Équipe identifiée par comparaison d’icônes : à confirmer. Le Fighter « BEST » (Guimauve bleue) est un rapprochement probable. L’artefact « BEST » n’a pas pu être identifié dans le catalogue (visuel propre au Cookie) : à fournir.",
-   "kind": "recommandation",
-   "sources": [
-    "src-user-sheets-5-6"
-   ]
+   "kind": "recommandation"
   }
  ],
  "theme": {
